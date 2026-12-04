@@ -1,6 +1,6 @@
 services:
   comfyui-server:
-    image: comfyui-server:1.12.3
+    image: comfyui-server:1.13.0
     build:
       context: .
       dockerfile: Dockerfile
