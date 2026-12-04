@@ -67,6 +67,7 @@ const router = createRouter({
     { path: '/submit', component: () => import('../views/DirectSubmitView.vue') },
     // 外部平台同步：单条录入别家生成的图 + 提示词
     { path: '/external', component: () => import('../views/ExternalImportView.vue') },
+    { path: '/series', component: () => import('../views/SeriesView.vue') },
     { path: '/prompts', component: () => import('../views/PromptsView.vue') },
     { path: '/prompts/new', component: () => import('../views/PromptEditView.vue') },
     { path: '/prompts/:id', component: () => import('../views/PromptDetailView.vue') },

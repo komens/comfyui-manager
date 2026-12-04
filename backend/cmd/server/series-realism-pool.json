@@ -1,0 +1,1408 @@
+{
+  "nsfwPoses": {},
+  "nsfwNegative": "",
+  "negative": "watermark, logo, signature, lowres, worst quality, bad anatomy, bad hands, extra fingers, fused fingers, extra limbs, text, subject out of focus, face out of focus, freckles, pores, oily skin, sweat, blemishes, acne, sunburn, uneven skin tone, anime, cartoon, illustration, 2d, 3d render, cgi, plastic skin",
+  "faces": [
+    {
+      "id": "young-oval",
+      "label": "年轻鹅蛋脸",
+      "variants": [
+        "an East Asian face with a soft oval shape, delicate features and a softly defined jawline"
+      ],
+      "eyes": "dark eyes",
+      "hair": "long natural black hair in soft waves, with a few strands framing her cheek"
+    }
+  ],
+  "skin": [
+    "a fair neutral complexion",
+    "a warm ivory complexion",
+    "a natural light beige complexion",
+    "a light wheat-toned complexion"
+  ],
+  "bodies": [
+    {
+      "id": "balanced",
+      "label": "自然",
+      "variants": [
+        "Her bust is moderately full, her waist gently defined, with rounded hips and evenly shaped legs. Her waist curves inward between her bust and hips."
+      ],
+      "waistUp": "Her bust is moderately full, with a gently defined waist that curves inward below it."
+    },
+    {
+      "id": "full",
+      "label": "丰满",
+      "variants": [
+        "Her bust is full, her waist softly defined, with rounded hips and full thighs. The line at her waist narrows gently before widening through the hips."
+      ],
+      "waistUp": "A full bust above a softly defined waist. The waist curves inward beneath the bust as her clothing follows the contour."
+    },
+    {
+      "id": "defined-hourglass",
+      "label": "沙漏",
+      "variants": [
+        "A clearly defined hourglass figure with a full bust, narrow waist, broad rounded hips and full thighs. Her waist is visibly narrower than her bust and hips."
+      ],
+      "waistUp": "A full bust above a distinctly narrow waist. The waist is clearly narrower than the bust, with a clean curve under the bust line."
+    },
+    {
+      "id": "hourglass",
+      "label": "极致沙漏",
+      "variants": [
+        "Extremely voluptuous hourglass figure, very large full breasts, a sharply defined narrow waist, wide hips and long full legs. Her waist is the thinnest part of her body, visibly narrower than her bust and hips. Her full breasts rest low and close, with the cloth dipping softly between them."
+      ],
+      "waistUp": "Extremely voluptuous upper body with very large full breasts and a sharply narrow waist. Her waist is visibly narrower than her bust. Her full breasts rest low and close, with the cloth dipping softly between them."
+    },
+    {
+      "id": "surreal-bust",
+      "label": "超现实",
+      "variants": [
+        "A clearly defined hourglass figure with a surreal, exceptionally large and heavy bust whose outer curves extend well beyond her shoulder line, narrow waist, broad rounded hips and full thighs. Her waist is visibly narrower than her bust and hips. The fabric pulls taut over the bust, with folds radiating outward at both sides."
+      ],
+      "waistUp": "A surreal, exceptionally large and heavy bust whose outer curves extend well beyond her shoulder line, above a distinctly narrow waist. The waist is clearly narrower than the bust, with a clean curve under the bust line. The fabric pulls taut over the bust, with folds radiating outward at both sides."
+    }
+  ],
+  "looks": [
+    {
+      "id": "street-casual",
+      "label": "街边休闲",
+      "kind": "outfit",
+      "wardrobe": "street-casual",
+      "defaultScene": "bakery-front",
+      "scenes": [
+        "bakery-front",
+        "neighborhood-bench",
+        "greenhouse-walk",
+        "gallery-visit",
+        "museum-textiles",
+        "market-stall",
+        "riverside-bridge",
+        "harbor-walk",
+        "convenience-store-run",
+        "art-room-sketch",
+        "botanical-path"
+      ]
+    },
+    {
+      "id": "home-layers",
+      "label": "居家开衫与叠穿",
+      "kind": "outfit",
+      "wardrobe": "home-layers",
+      "defaultScene": "balcony-door",
+      "scenes": [
+        "balcony-door",
+        "home-dining",
+        "greenhouse-walk",
+        "library-window-table",
+        "workshop-table",
+        "art-room-sketch",
+        "botanical-path"
+      ]
+    },
+    {
+      "id": "rain-commute",
+      "label": "雨天通勤",
+      "kind": "outfit",
+      "wardrobe": "rain-commute",
+      "defaultScene": "office-rain",
+      "scenes": [
+        "office-rain",
+        "covered-bus-stop",
+        "station-platform"
+      ]
+    },
+    {
+      "id": "cafe-workwear",
+      "label": "咖啡店工作装",
+      "kind": "outfit",
+      "wardrobe": "cafe-workwear",
+      "defaultScene": "cafe-pickup",
+      "scenes": [
+        "cafe-pickup",
+        "cafe-prep",
+        "cafe-side-door"
+      ]
+    },
+    {
+      "id": "night-street",
+      "label": "夜街飞行夹克",
+      "kind": "outfit",
+      "wardrobe": "night-street",
+      "defaultScene": "night-vending",
+      "scenes": [
+        "night-vending",
+        "after-hours-aquarium",
+        "festival-wheel",
+        "by-street-lamp",
+        "convenience-store-run"
+      ]
+    },
+    {
+      "id": "night-silk",
+      "label": "夜街丝衫与铅笔裙",
+      "kind": "outfit",
+      "wardrobe": "night-silk",
+      "defaultScene": "night-shopfront",
+      "scenes": [
+        "night-shopfront",
+        "after-hours-aquarium",
+        "warm-theater-foyer",
+        "riverside-bridge",
+        "harbor-walk",
+        "evening-fountain",
+        "by-street-lamp"
+      ]
+    },
+    {
+      "id": "window-portrait",
+      "label": "丝绒外套与百褶裙",
+      "kind": "outfit",
+      "wardrobe": "window-portrait",
+      "defaultScene": "dusk-window",
+      "scenes": [
+        "dusk-window",
+        "gallery-visit",
+        "museum-textiles",
+        "riverside-bridge",
+        "library-window-table"
+      ]
+    },
+    {
+      "id": "studio-look",
+      "label": "棚拍剪裁与材质",
+      "kind": "outfit",
+      "wardrobe": "studio-look",
+      "defaultScene": "studio-gray",
+      "scenes": [
+        "studio-gray",
+        "studio-charcoal",
+        "workshop-table"
+      ]
+    },
+    {
+      "id": "cafe-staff",
+      "label": "咖啡店员",
+      "kind": "occupation",
+      "wardrobe": "cafe-workwear",
+      "defaultScene": "cafe-pickup",
+      "scenes": [
+        "cafe-pickup",
+        "cafe-prep",
+        "cafe-side-door"
+      ]
+    },
+    {
+      "id": "office-staff",
+      "label": "办公室职员",
+      "kind": "occupation",
+      "wardrobe": "rain-commute",
+      "defaultScene": "office-rain",
+      "scenes": [
+        "office-rain",
+        "covered-bus-stop",
+        "station-platform",
+        "library-window-table"
+      ]
+    },
+    {
+      "id": "evening",
+      "label": "晚宴礼服",
+      "kind": "outfit",
+      "wardrobe": "rq-08",
+      "defaultScene": "hotel-lounge",
+      "scenes": [
+        "hotel-lounge",
+        "studio-gray",
+        "studio-charcoal",
+        "warm-theater-foyer",
+        "evening-fountain"
+      ]
+    },
+    {
+      "id": "mini-skirt",
+      "label": "超短裙",
+      "kind": "outfit",
+      "wardrobe": "mini-skirt",
+      "defaultScene": "bakery-front",
+      "scenes": [
+        "bakery-front",
+        "neighborhood-bench",
+        "night-shopfront",
+        "greenhouse-walk",
+        "gallery-visit",
+        "market-stall",
+        "after-hours-aquarium",
+        "festival-wheel",
+        "convenience-store-run",
+        "botanical-path"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "bakery-front",
+      "label": "生活照 · 街角面包店",
+      "style": "An unposed smartphone snapshot, slightly off-center framing, sharp on her face.",
+      "setting": "a neighborhood bakery doorway, with a folded paper bag in the foreground and a handwritten price card in focus beside the display",
+      "lighting": "bakery-front",
+      "poses": [
+        "She pauses at the doorway while folding the top of a paper bag.",
+        "She shifts the paper bag into her left arm as she steps forward."
+      ],
+      "expressions": [
+        "She glances down at the bag.",
+        "Mid-step, she gives the camera a small natural smile."
+      ],
+      "visibleText": true
+    },
+    {
+      "id": "neighborhood-bench",
+      "label": "生活照 · 社区长凳",
+      "style": "An unposed smartphone snapshot, slightly off-center framing, sharp on her face.",
+      "setting": "a quiet path, with the slats at the near end of a park bench and two fallen leaves in focus to the left",
+      "lighting": "neighborhood-bench",
+      "poses": [
+        "She rests her left hand on the end of the bench.",
+        "She straightens after picking up a paper shopping bag from the bench."
+      ],
+      "expressions": [
+        "She looks briefly toward the path.",
+        "A small smile as she turns toward the camera."
+      ]
+    },
+    {
+      "id": "balcony-door",
+      "label": "生活照 · 居家门口",
+      "style": "An unposed smartphone snapshot, slightly off-center framing, sharp on her face.",
+      "setting": "a sliding door between the dining room and balcony, with a folded paper bag in focus below the door track",
+      "lighting": "balcony-door",
+      "poses": [
+        "Her left hand rests against the doorframe as she turns her head back toward the room.",
+        "She steadies the half-open door with her right hand and looks back into the room."
+      ],
+      "expressions": [
+        "She glances back into the room mid-turn.",
+        "She looks back with a small, relaxed smile."
+      ]
+    },
+    {
+      "id": "home-dining",
+      "label": "生活照 · 家中餐桌",
+      "style": "An unposed smartphone snapshot, slightly off-center framing, sharp on her face.",
+      "setting": "a dining nook, with a cup and a wet ring in focus near the left edge of the wooden table",
+      "lighting": "home-dining",
+      "poses": [
+        "Her left hand curls around a paper cup resting on the table.",
+        "She pulls a chair out slightly with her right hand."
+      ],
+      "expressions": [
+        "She glances down at the table.",
+        "She pauses mid-motion with a small natural smile."
+      ]
+    },
+    {
+      "id": "office-rain",
+      "label": "生活照 · 雨中办公楼门口",
+      "style": "An unposed smartphone snapshot, slightly off-center framing, sharp on her face.",
+      "setting": "an office entrance, with the wet edge of the doormat and raindrops on the near glass door in focus",
+      "lighting": "office-rain",
+      "poses": [
+        "She holds a clear umbrella in her right hand, its rim angled over her right shoulder.",
+        "She shakes a few drops off the umbrella at the threshold."
+      ],
+      "expressions": [
+        "She glances toward the threshold.",
+        "She looks briefly toward the camera, with a small natural smile."
+      ]
+    },
+    {
+      "id": "covered-bus-stop",
+      "label": "生活照 · 雨天公交站",
+      "style": "An unposed smartphone snapshot, slightly off-center framing, sharp on her face.",
+      "setting": "a covered curbside bus stop, with beads of rain on the near glass panel and a route sign in focus beyond her shoulder",
+      "lighting": "covered-bus-stop",
+      "poses": [
+        "She holds the handle of a folded umbrella at her right side.",
+        "She steps farther under the shelter, gripping the umbrella handle in her left hand."
+      ],
+      "expressions": [
+        "She watches the road from under the shelter.",
+        "Her eyes lift toward the arriving bus."
+      ],
+      "visibleText": true
+    },
+    {
+      "id": "cafe-pickup",
+      "label": "生活照 · 咖啡店取餐台",
+      "style": "An unposed smartphone snapshot, slightly off-center framing, sharp on her face.",
+      "setting": "a café pickup counter, with a folded receipt at the left and a cup-bottom ring in focus near the tray",
+      "lighting": "cafe-pickup",
+      "poses": [
+        "She carries a small tray at waist height, with one hand under each end.",
+        "She slides a paper cup across the counter with her right hand."
+      ],
+      "expressions": [
+        "She looks down at the counter mid-motion.",
+        "A small natural smile as she looks up from the counter."
+      ]
+    },
+    {
+      "id": "cafe-prep",
+      "label": "生活照 · 咖啡店备餐台",
+      "style": "An unposed smartphone snapshot, slightly off-center framing, sharp on her face.",
+      "setting": "a café prep counter, with a stack of paper cups on the left and a folded cloth in focus beside the register",
+      "lighting": "cafe-prep",
+      "poses": [
+        "She lifts a clean cup from the stack with her right hand.",
+        "She places a small tray on the counter with one hand under each end."
+      ],
+      "expressions": [
+        "Her eyes follow her hand at the counter.",
+        "She gives a brief, relaxed glance toward the camera."
+      ]
+    },
+    {
+      "id": "night-vending",
+      "label": "氛围写真 · 夜街贩卖机",
+      "style": "An atmospheric photographic portrait, with restrained color and softly defined shadows.",
+      "setting": "a wet streetside alcove beside a vending machine, with faint blue shop reflections on the pavement",
+      "lighting": "night-vending",
+      "poses": [
+        "She bends slightly to retrieve a can from the lower slot with her right hand, her left hand steadying the bag at her hip.",
+        "She holds a cold can just below her waist, with the machine beside her shoulder."
+      ],
+      "expressions": [
+        "Her gaze drops toward the lower vending slot.",
+        "Her eyes follow the light reflected in the glass as she straightens."
+      ]
+    },
+    {
+      "id": "night-shopfront",
+      "label": "氛围写真 · 夜街橱窗",
+      "style": "An atmospheric photographic portrait, with restrained color and softly defined shadows.",
+      "setting": "a shop window beneath a narrow awning on a wet evening street",
+      "lighting": "night-shopfront",
+      "poses": [
+        "She rests her left hand lightly on the window frame.",
+        "She turns her shoulders toward the glass, one hand relaxed at her side."
+      ],
+      "expressions": [
+        "She looks past the reflection in the shop window.",
+        "Her gaze drifts toward the edge of the awning."
+      ]
+    },
+    {
+      "id": "dusk-window",
+      "label": "氛围写真 · 暮光落地窗",
+      "style": "An atmospheric photographic portrait, with restrained color and softly defined shadows.",
+      "setting": "a tall window beside a plain wooden chair at dusk",
+      "lighting": "dusk-window",
+      "poses": [
+        "She looks toward the window with one hand on the chair back.",
+        "She pauses beside the window, her near shoulder tipped toward the light."
+      ],
+      "expressions": [
+        "She studies the evening light through the window.",
+        "A quietly thoughtful look, with her gaze just off camera."
+      ]
+    },
+    {
+      "id": "studio-gray",
+      "label": "棚拍 · 灰底柔光棚",
+      "style": "A controlled studio fashion portrait, with clear fabric texture and a natural expression.",
+      "setting": "a studio with a seamless mid-gray paper backdrop",
+      "lighting": "studio-gray",
+      "poses": [
+        "She turns three quarters toward the lens with both arms relaxed.",
+        "She lets one hand rest at her hip, her shoulders slightly angled."
+      ],
+      "expressions": [
+        "Her expression is relaxed, her gaze slightly off camera.",
+        "She meets the lens with a small natural smile."
+      ]
+    },
+    {
+      "id": "studio-charcoal",
+      "label": "棚拍 · 炭灰侧光棚",
+      "style": "A controlled studio fashion portrait, with clear fabric texture and a natural expression.",
+      "setting": "a studio with a charcoal seamless paper backdrop",
+      "lighting": "studio-charcoal",
+      "poses": [
+        "She stands with one shoulder toward the camera and both hands by her sides.",
+        "She turns her face a little toward the key light."
+      ],
+      "expressions": [
+        "Her expression is relaxed, her gaze slightly off camera.",
+        "She meets the lens with a small natural smile."
+      ]
+    },
+    {
+      "id": "hotel-lounge",
+      "label": "氛围写真 · 夜间酒店酒廊",
+      "style": "An atmospheric evening fashion portrait, with restrained color and softly defined shadows.",
+      "setting": "a hotel lounge at night, with a velvet chair and warm light reflected in the dark glass",
+      "lighting": "hotel-lounge",
+      "poses": [
+        "She pauses beside a velvet chair with her shoulders angled toward the window.",
+        "Her fingertips rest on the chair back as she turns toward the lounge."
+      ],
+      "expressions": [
+        "Her gaze follows the reflection across the room.",
+        "A composed expression with her gaze just off camera."
+      ]
+    },
+    {
+      "id": "greenhouse-walk",
+      "label": "生活照 · 植物温室",
+      "setting": "a greenhouse aisle with a watering can and a plant label in focus",
+      "poses": [
+        "She cups a fallen leaf in her left palm.",
+        "She carries a small basket at her right side.",
+        "She rests one forearm on the near railing."
+      ],
+      "expressions": [
+        "A gentle, small smile.",
+        "A relaxed expression, with her gaze off camera."
+      ],
+      "lighting": "greenhouse-walk",
+      "_imgprompt": {
+        "environment": [
+          "greenhouse"
+        ],
+        "actions": [
+          "holding_leaf",
+          "holding_basket",
+          "leaning_on_object"
+        ],
+        "expressions": [
+          "kind_smile",
+          "peaceful"
+        ]
+      },
+      "style": "An unposed smartphone snapshot, slightly off-center framing, sharp on her face.",
+      "visibleText": true
+    },
+    {
+      "id": "gallery-visit",
+      "label": "生活照 · 美术馆走廊",
+      "setting": "an art gallery corridor with a wall label and the bench edge in focus",
+      "poses": [
+        "She turns a printed card with her left hand.",
+        "She lowers her glasses in one hand.",
+        "She turns her head back toward the display."
+      ],
+      "expressions": [
+        "A focused look, eyes lowered.",
+        "A quiet look with her gaze drifting to the side."
+      ],
+      "lighting": "gallery-visit",
+      "_imgprompt": {
+        "environment": [
+          "art gallery"
+        ],
+        "actions": [
+          "holding_card",
+          "holding_eyewear",
+          "looking_back"
+        ],
+        "expressions": [
+          "serious",
+          "serene"
+        ]
+      },
+      "style": "An unposed smartphone snapshot, slightly off-center framing, sharp on her face.",
+      "visibleText": true
+    },
+    {
+      "id": "museum-textiles",
+      "label": "生活照 · 博物馆织物展厅",
+      "setting": "a textile gallery with a framed fabric panel and a bench in focus",
+      "poses": [
+        "She turns a printed card with her left hand.",
+        "She lowers her glasses in one hand.",
+        "She steadies a bag at her hip."
+      ],
+      "expressions": [
+        "A quiet look with her gaze drifting to the side.",
+        "A small natural smile."
+      ],
+      "lighting": "museum-textiles",
+      "_imgprompt": {
+        "environment": [
+          "museum"
+        ],
+        "actions": [
+          "holding_card",
+          "holding_eyewear",
+          "holding_bag"
+        ],
+        "expressions": [
+          "serene",
+          "smile"
+        ]
+      },
+      "style": "An unposed smartphone snapshot, slightly off-center framing, sharp on her face."
+    },
+    {
+      "id": "station-platform",
+      "label": "生活照 · 火车站站台",
+      "setting": "a covered train platform with puddles at the edge and a timetable in focus",
+      "poses": [
+        "She lowers her phone to waist level.",
+        "She steadies a bag at her hip.",
+        "She carries a folded umbrella at her right side."
+      ],
+      "expressions": [
+        "A focused look, eyes lowered.",
+        "A quiet look with her gaze drifting to the side."
+      ],
+      "lighting": "station-platform",
+      "_imgprompt": {
+        "environment": [
+          "train station"
+        ],
+        "actions": [
+          "holding_phone",
+          "holding_bag",
+          "holding_umbrella"
+        ],
+        "expressions": [
+          "serious",
+          "serene"
+        ]
+      },
+      "style": "An unposed smartphone snapshot, slightly off-center framing, sharp on her face.",
+      "visibleText": true
+    },
+    {
+      "id": "market-stall",
+      "label": "生活照 · 街边市集摊位",
+      "setting": "a market stall with a fruit crate and paper price tag in focus",
+      "poses": [
+        "She carries a small basket at her right side.",
+        "She reaches toward the front crate with her right hand.",
+        "She steadies a bag at her hip."
+      ],
+      "expressions": [
+        "Her expression brightens in mid-motion.",
+        "A focused look, eyes lowered."
+      ],
+      "lighting": "market-stall",
+      "_imgprompt": {
+        "environment": [
+          "market stall"
+        ],
+        "actions": [
+          "holding_basket",
+          "shopping",
+          "holding_bag"
+        ],
+        "expressions": [
+          "cheerful",
+          "serious"
+        ]
+      },
+      "style": "An unposed smartphone snapshot, slightly off-center framing, sharp on her face.",
+      "visibleText": true
+    },
+    {
+      "id": "after-hours-aquarium",
+      "label": "氛围写真 · 蓝光水族馆",
+      "setting": "a dim aquarium walkway with blue tank reflections on the floor",
+      "poses": [
+        "She rests a shoulder lightly against the glass.",
+        "She lowers her phone to waist level.",
+        "She tucks a strand behind her right ear."
+      ],
+      "expressions": [
+        "Her eyes widen briefly as her gaze lifts.",
+        "A quiet look with her gaze drifting to the side."
+      ],
+      "lighting": "after-hours-aquarium",
+      "_imgprompt": {
+        "environment": [
+          "aquarium"
+        ],
+        "actions": [
+          "against_glass",
+          "holding_phone",
+          "hair_tucking"
+        ],
+        "expressions": [
+          "surprised",
+          "serene"
+        ]
+      },
+      "style": "An atmospheric photographic portrait, with restrained color and softly defined shadows."
+    },
+    {
+      "id": "warm-theater-foyer",
+      "label": "氛围写真 · 剧院门厅",
+      "setting": "a theater foyer with velvet drapes, amber wall lamps and a polished rail",
+      "poses": [
+        "She turns a printed card with her left hand.",
+        "She steadies a bouquet against her left hip.",
+        "She rests one forearm on the near railing."
+      ],
+      "expressions": [
+        "A gentle, small smile.",
+        "A quiet look with her gaze drifting to the side."
+      ],
+      "lighting": "warm-theater-foyer",
+      "_imgprompt": {
+        "environment": [
+          "theater"
+        ],
+        "actions": [
+          "holding_card",
+          "holding_bouquet",
+          "leaning_on_object"
+        ],
+        "expressions": [
+          "kind_smile",
+          "serene"
+        ]
+      },
+      "style": "An atmospheric photographic portrait, with restrained color and softly defined shadows."
+    },
+    {
+      "id": "festival-wheel",
+      "label": "氛围写真 · 摩天轮广场",
+      "setting": "a plaza beneath a ferris wheel, colored bulbs reflected in damp pavement",
+      "poses": [
+        "She steadies a compact camera by its strap.",
+        "She holds a chilled can at waist height.",
+        "She takes a short step beside the path."
+      ],
+      "expressions": [
+        "She glances aside with a quiet laugh.",
+        "Her eyes lift with an alert, eager expression."
+      ],
+      "lighting": "festival-wheel",
+      "_imgprompt": {
+        "environment": [
+          "ferris wheel"
+        ],
+        "actions": [
+          "holding_camera",
+          "holding_can",
+          "walking"
+        ],
+        "expressions": [
+          "giggling",
+          "excited"
+        ]
+      },
+      "style": "An atmospheric photographic portrait, with restrained color and softly defined shadows."
+    },
+    {
+      "id": "riverside-bridge",
+      "label": "氛围写真 · 傍晚河桥",
+      "setting": "a riverside bridge with a dark railing and glints on the water below",
+      "poses": [
+        "She rests one forearm on the near railing.",
+        "She steadies a bag at her hip.",
+        "She takes a short step beside the path."
+      ],
+      "expressions": [
+        "A relaxed expression, with her gaze off camera.",
+        "A quiet look with her gaze drifting to the side."
+      ],
+      "lighting": "riverside-bridge",
+      "_imgprompt": {
+        "environment": [
+          "bridge"
+        ],
+        "actions": [
+          "leaning_on_object",
+          "holding_bag",
+          "walking"
+        ],
+        "expressions": [
+          "peaceful",
+          "serene"
+        ]
+      },
+      "style": "An atmospheric photographic portrait, with restrained color and softly defined shadows."
+    },
+    {
+      "id": "harbor-walk",
+      "label": "氛围写真 · 港口木栈道",
+      "setting": "a harbor boardwalk with mooring ropes and reflections between the boats",
+      "poses": [
+        "She steadies a compact camera by its strap.",
+        "She steadies a bag at her hip.",
+        "She tucks a strand behind her right ear."
+      ],
+      "expressions": [
+        "A quiet look with her gaze drifting to the side.",
+        "A relaxed expression, with her gaze off camera."
+      ],
+      "lighting": "harbor-walk",
+      "_imgprompt": {
+        "environment": [
+          "harbor"
+        ],
+        "actions": [
+          "holding_camera",
+          "holding_bag",
+          "hair_tucking"
+        ],
+        "expressions": [
+          "serene",
+          "peaceful"
+        ]
+      },
+      "style": "An atmospheric photographic portrait, with restrained color and softly defined shadows."
+    },
+    {
+      "id": "evening-fountain",
+      "label": "氛围写真 · 喷泉台阶",
+      "setting": "fountain steps with droplets along a reflective stone rim",
+      "poses": [
+        "She turns a single flower between her fingers.",
+        "She steadies a bouquet against her left hip.",
+        "She takes a short step beside the path."
+      ],
+      "expressions": [
+        "A small natural smile.",
+        "Her eyes widen briefly as her gaze lifts."
+      ],
+      "lighting": "evening-fountain",
+      "_imgprompt": {
+        "environment": [
+          "fountain"
+        ],
+        "actions": [
+          "holding_flower",
+          "holding_bouquet",
+          "walking"
+        ],
+        "expressions": [
+          "smile",
+          "surprised"
+        ]
+      },
+      "style": "An atmospheric photographic portrait, with restrained color and softly defined shadows."
+    },
+    {
+      "id": "library-window-table",
+      "label": "生活照 · 图书馆窗边桌",
+      "setting": "a library window table with an open book and pencil in focus",
+      "poses": [
+        "She supports the open book with her left hand.",
+        "She looks down and turns a page.",
+        "She makes a short note with her right hand."
+      ],
+      "expressions": [
+        "A focused look, eyes lowered.",
+        "A quiet look with her gaze drifting to the side."
+      ],
+      "lighting": "library-window-table",
+      "_imgprompt": {
+        "environment": [
+          "library"
+        ],
+        "actions": [
+          "holding_book",
+          "reading",
+          "writing"
+        ],
+        "expressions": [
+          "serious",
+          "serene"
+        ]
+      },
+      "style": "An unposed smartphone snapshot, slightly off-center framing, sharp on her face."
+    },
+    {
+      "id": "by-street-lamp",
+      "label": "氛围写真 · 夜街路灯下",
+      "setting": "a narrow street with one lamp and blue reflections in shallow puddles",
+      "poses": [
+        "She steadies a bag at her hip.",
+        "She tucks a strand behind her right ear.",
+        "She holds a chilled can at waist height."
+      ],
+      "expressions": [
+        "A quiet look with her gaze drifting to the side.",
+        "One corner of her mouth lifts as she looks aside."
+      ],
+      "lighting": "by-street-lamp",
+      "_imgprompt": {
+        "environment": [
+          "street lamp"
+        ],
+        "actions": [
+          "holding_bag",
+          "hair_tucking",
+          "holding_can"
+        ],
+        "expressions": [
+          "serene",
+          "smirk"
+        ]
+      },
+      "style": "An atmospheric photographic portrait, with restrained color and softly defined shadows."
+    },
+    {
+      "id": "workshop-table",
+      "label": "生活照 · 手作工作室",
+      "setting": "a workshop table with a pencil, ruler and fabric offcuts in focus",
+      "poses": [
+        "She holds a pencil above her open notes.",
+        "She makes a short note with her right hand.",
+        "She turns a printed card with her left hand."
+      ],
+      "expressions": [
+        "A focused look, eyes lowered.",
+        "A small natural smile."
+      ],
+      "lighting": "workshop-table",
+      "_imgprompt": {
+        "environment": [
+          "workshop"
+        ],
+        "actions": [
+          "holding_pen",
+          "writing",
+          "holding_card"
+        ],
+        "expressions": [
+          "serious",
+          "smile"
+        ]
+      },
+      "style": "An unposed smartphone snapshot, slightly off-center framing, sharp on her face."
+    },
+    {
+      "id": "convenience-store-run",
+      "label": "生活照 · 便利店冰柜前",
+      "setting": "an aisle with a cold can and a shelf price tag in focus by the cooler",
+      "poses": [
+        "She holds a chilled can at waist height.",
+        "She carries a small basket at her right side.",
+        "She reaches toward the front row with one hand."
+      ],
+      "expressions": [
+        "A small natural smile.",
+        "A focused look, eyes lowered."
+      ],
+      "lighting": "convenience-store-run",
+      "_imgprompt": {
+        "environment": [
+          "convenience store"
+        ],
+        "actions": [
+          "holding_can",
+          "holding_basket",
+          "reaching"
+        ],
+        "expressions": [
+          "smile",
+          "serious"
+        ]
+      },
+      "style": "An unposed smartphone snapshot, slightly off-center framing, sharp on her face.",
+      "visibleText": true
+    },
+    {
+      "id": "art-room-sketch",
+      "label": "生活照 · 画室素描台",
+      "setting": "an art room with a sketchbook and pencil in focus at the table edge",
+      "poses": [
+        "She holds a pencil above her open notes.",
+        "She makes a short note with her right hand.",
+        "She lowers her glasses in one hand."
+      ],
+      "expressions": [
+        "A focused look, eyes lowered.",
+        "A gentle, small smile."
+      ],
+      "lighting": "art-room-sketch",
+      "_imgprompt": {
+        "environment": [
+          "art room"
+        ],
+        "actions": [
+          "holding_pen",
+          "writing",
+          "holding_eyewear"
+        ],
+        "expressions": [
+          "serious",
+          "kind_smile"
+        ]
+      },
+      "style": "An unposed smartphone snapshot, slightly off-center framing, sharp on her face."
+    },
+    {
+      "id": "cafe-side-door",
+      "label": "生活照 · 咖啡馆侧门",
+      "setting": "a café side door with a menu card and folded napkins in focus",
+      "poses": [
+        "She balances a small tray at waist height.",
+        "She sets a cup down with her right hand.",
+        "She turns a printed card with her left hand."
+      ],
+      "expressions": [
+        "A gentle, small smile.",
+        "A focused look, eyes lowered."
+      ],
+      "lighting": "cafe-side-door",
+      "_imgprompt": {
+        "environment": [
+          "cafe"
+        ],
+        "actions": [
+          "holding_tray",
+          "holding_cup",
+          "holding_card"
+        ],
+        "expressions": [
+          "kind_smile",
+          "serious"
+        ]
+      },
+      "style": "An unposed smartphone snapshot, slightly off-center framing, sharp on her face.",
+      "visibleText": true
+    },
+    {
+      "id": "botanical-path",
+      "label": "生活照 · 植物园步道",
+      "setting": "a botanical garden path with two labeled planters and a low rail in focus",
+      "poses": [
+        "She cups a fallen leaf in her left palm.",
+        "She turns a single flower between her fingers.",
+        "She takes a short step beside the path."
+      ],
+      "expressions": [
+        "Her expression brightens in mid-motion.",
+        "A relaxed expression, with her gaze off camera."
+      ],
+      "lighting": "botanical-path",
+      "_imgprompt": {
+        "environment": [
+          "botanical garden"
+        ],
+        "actions": [
+          "holding_leaf",
+          "holding_flower",
+          "walking"
+        ],
+        "expressions": [
+          "cheerful",
+          "peaceful"
+        ]
+      },
+      "style": "An unposed smartphone snapshot, slightly off-center framing, sharp on her face.",
+      "visibleText": true
+    }
+  ],
+  "lighting": {
+    "bakery-front": [
+      "Overcast light reflected from the open pavement lays a soft-edged highlight across her cheek.",
+      "Daylight from the front window lays a soft strip across her near cheek."
+    ],
+    "neighborhood-bench": [
+      "Overcast daylight from the open path leaves a soft shadow just beneath her cheekbone.",
+      "Pale daylight bounced from the path softly lights the near side of her face."
+    ],
+    "balcony-door": [
+      "Daylight from the balcony lays a soft-edged stripe across her cheek.",
+      "The upright doorframe casts a soft stripe of shade onto her sleeve and near cheek."
+    ],
+    "home-dining": [
+      "Soft daylight from the side window falls across her cheek and the tabletop.",
+      "The side window lays a soft-edged patch of light across her cheek."
+    ],
+    "office-rain": [
+      "Overcast light reflected from the wet sidewalk softens the shadow beneath her chin.",
+      "Daylight from the open doorway grazes the near cheek and the damp shoulder of the coat."
+    ],
+    "covered-bus-stop": [
+      "Gray daylight from the road softly lights her cheek beneath the shelter roof.",
+      "The pale pavement reflects overcast light into the shadow under her chin."
+    ],
+    "cafe-pickup": [
+      "Side window light lays a soft-edged stripe of light across her cheek and the counter.",
+      "The café window leaves a soft band of shade on her far cheek."
+    ],
+    "cafe-prep": [
+      "The front windows light her cheek and leave a soft shadow below her chin.",
+      "White light reflected off the display glass softly lights one side of her face."
+    ],
+    "night-vending": [
+      "The vending machine panel lights her face from one side, with blue shop light reflected on the pavement.",
+      "Cool light from the vending machine softens the shadow on her cheek while a warm doorway light catches her sleeve."
+    ],
+    "night-shopfront": [
+      "Cool white light from the shop falls across her face, with pink neon reflected along one edge of the rain-damp glass.",
+      "A blue sign across the street lights her far cheek; magenta reflections stretch across the wet pavement."
+    ],
+    "dusk-window": [
+      "Low amber light from the window traces the velvet nap along her near sleeve, with a little dust lit beside the glass.",
+      "Cool evening fill from the window catches her cheek, with warm residual light on the folds of her sleeve."
+    ],
+    "studio-gray": [
+      "A strip softbox at camera right lights one side of her face, with weak white-card fill at a 4:1 key-to-fill ratio.",
+      "A large octabox above camera left and a white bounce card create a 2:1 key-to-fill ratio."
+    ],
+    "studio-charcoal": [
+      "A gridded softbox high at camera left makes a small triangle of light on her far cheek, with a 4:1 key-to-fill ratio.",
+      "A large softbox at 45 degrees camera left grazes the sleeves, with a white bounce card at a 3:1 key-to-fill ratio."
+    ],
+    "hotel-lounge": [
+      "Warm light from a shaded table lamp catches the folds at her shoulder, with cool reflections in the glass behind her.",
+      "Amber wall lights skim the side of her face, with soft warm reflections across the dark window."
+    ],
+    "greenhouse-walk": [
+      "Diffuse daylight through the glass roof draws a soft band across her cheek."
+    ],
+    "gallery-visit": [
+      "Indirect ceiling light washes the wall and leaves a soft shadow along her jaw."
+    ],
+    "museum-textiles": [
+      "Light reflected from the display wall fills the soft shadow beneath her chin."
+    ],
+    "station-platform": [
+      "Gray daylight from the platform edge softly lights one side of her face."
+    ],
+    "market-stall": [
+      "Soft daylight through the awning lights her cheek and the front crate."
+    ],
+    "after-hours-aquarium": [
+      "Blue tank light ripples across the glass and falls over the near side of her face."
+    ],
+    "warm-theater-foyer": [
+      "Amber wall light reflects in the stair rail, with cool shadows beyond the doors."
+    ],
+    "festival-wheel": [
+      "Pink and blue wheel bulbs reflect in the pavement while warm booth light reaches her cheek."
+    ],
+    "riverside-bridge": [
+      "Low amber light catches the railing and her loose hair while cool dusk fills her far cheek."
+    ],
+    "harbor-walk": [
+      "Low golden light grazes her sleeve and flickers in the water between the boats."
+    ],
+    "evening-fountain": [
+      "Warm side lights make the spray glow above the cool reflection on the stone."
+    ],
+    "library-window-table": [
+      "Side window light lays a soft-edged stripe across her cheek and the open page."
+    ],
+    "by-street-lamp": [
+      "An amber street lamp lights her shoulder above the cool blue puddle reflections."
+    ],
+    "workshop-table": [
+      "Side window light draws a soft strip across her hand and cheek."
+    ],
+    "convenience-store-run": [
+      "White cooler light lays a soft-edged stripe across her cheek and keeps the shelf readable."
+    ],
+    "art-room-sketch": [
+      "Daylight falls across the paper and leaves a soft stripe of shade under her jaw."
+    ],
+    "cafe-side-door": [
+      "Window light beside the door catches the cup and leaves a soft stripe across her cheek."
+    ],
+    "botanical-path": [
+      "Pale overcast light reflected from the path fills the shadow below her chin."
+    ]
+  },
+  "framings": [
+    {
+      "text": "A full-length portrait from head to toe.",
+      "waistUp": false
+    },
+    {
+      "text": "Framed from mid-thigh to the top of her head.",
+      "waistUp": false
+    },
+    {
+      "text": "A waist-up portrait at her eye level.",
+      "waistUp": true
+    }
+  ],
+  "tierLabels": {
+    "露": "露肤档",
+    "半": "半遮档",
+    "包": "包裹档"
+  },
+  "closers": [
+    "Natural skin texture, defined light-to-shadow modeling, crisp subject-to-background separation.",
+    "Natural skin texture, clear facial contours and soft shadow transitions."
+  ],
+  "_wardrobeExamples": {
+    "street-casual": [
+      {
+        "level": "包",
+        "name": "街边休闲",
+        "text": "a gray cotton raglan sweatshirt with the cuffs bunched at her wrists, moss-green fine-wale corduroy trousers creased at the knees, and brown loafers",
+        "waistUp": "a gray cotton raglan sweatshirt with ribbed cuffs bunched at her wrists"
+      }
+    ],
+    "home-layers": [
+      {
+        "level": "包",
+        "name": "居家开衫",
+        "text": "an oatmeal ribbed cardigan with cuffs bunched at her wrists, a long indigo denim skirt, and canvas slippers",
+        "waistUp": "an oatmeal ribbed cardigan with cuffs bunched at her wrists"
+      },
+      {
+        "level": "包",
+        "name": "棉质背带裙",
+        "text": "a rust cotton pinafore dress over an ivory long-sleeve blouse, the skirt gathered into the waist seam in short vertical folds",
+        "waistUp": "a rust cotton pinafore over an ivory long-sleeve blouse, with the pinafore gathered into its waist seam"
+      }
+    ],
+    "rain-commute": [
+      {
+        "level": "包",
+        "name": "雨天通勤",
+        "text": "an olive trench belted over a white button-up shirt, its collar turned up and rain beading where the sleeves crease at the elbows",
+        "waistUp": "an olive trench belted over a white button-up shirt, its collar turned up and rain beading in the elbow folds"
+      },
+      {
+        "level": "包",
+        "name": "双排扣通勤风衣",
+        "text": "a belted charcoal double-breasted trench over a white work shirt, with the belt drawing short folds into the waist and rain darkening the shoulders",
+        "waistUp": "a belted charcoal double-breasted trench over a white work shirt, with rain darkening the shoulders"
+      }
+    ],
+    "cafe-workwear": [
+      {
+        "level": "包",
+        "name": "咖啡店工作装",
+        "text": "a striped cotton shirt with both sleeves rolled to the elbows and bunched just below them, a tan canvas apron tied at the waist, and straight indigo jeans",
+        "waistUp": "a striped cotton shirt with both sleeves rolled to the elbows and the top edge of a tan canvas apron at her waist"
+      },
+      {
+        "level": "包",
+        "name": "罗纹上衣与腰围裙",
+        "text": "a gray ribbed knit top tucked into dark straight jeans, with a tan canvas waist apron creased under its ties",
+        "waistUp": "a gray ribbed knit top tucked behind the gathered ties of a tan canvas waist apron"
+      }
+    ],
+    "night-street": [
+      {
+        "level": "包",
+        "name": "飞行夹克与斜挎包",
+        "text": "a short navy bomber over an ivory ribbed top and straight indigo jeans, a crossbody bag resting at her left hip",
+        "waistUp": "a short navy bomber over an ivory ribbed top, a crossbody strap running across her chest"
+      }
+    ],
+    "window-portrait": [
+      {
+        "level": "包",
+        "name": "丝绒外套与百褶裙",
+        "text": "a plum velvet jacket over a charcoal pleated skirt",
+        "waistUp": "a plum velvet jacket, open enough to reveal the top of a charcoal pleated skirt"
+      }
+    ],
+    "studio-look": [
+      {
+        "level": "包",
+        "name": "短泡袖与箱褶裙",
+        "text": "an ivory silk blouse with short puff sleeves gathered at the cuffs, tucked into a charcoal skirt with pressed box pleats",
+        "waistUp": "an ivory silk blouse with short puff sleeves gathered at the cuffs and a neatly tucked hem"
+      },
+      {
+        "level": "包",
+        "name": "羊绒高领与灯芯绒",
+        "text": "an oatmeal cashmere turtleneck with ribbed cuffs and rust corduroy trousers",
+        "waistUp": "an oatmeal cashmere turtleneck with ribbed cuffs and a hem resting at her waist"
+      }
+    ],
+    "night-silk": [
+      {
+        "level": "包",
+        "name": "丝衫与铅笔裙",
+        "text": "a cream silk blouse tucked into a charcoal pencil skirt",
+        "waistUp": "a cream silk blouse tucked into the waistband of a charcoal skirt"
+      }
+    ],
+    "evening": [
+      {
+        "level": "露",
+        "name": "黑缎深领露背礼服",
+        "text": "a black satin deep-V gown with a low back and stiletto heels",
+        "waistUp": "a black satin gown with a deep V-neck and thin shoulder straps"
+      },
+      {
+        "level": "露",
+        "name": "钴蓝斜裁长裙",
+        "text": "a cobalt-blue bias-cut satin gown with one bare shoulder and a thigh slit",
+        "waistUp": "a cobalt-blue bias-cut satin gown with one bare shoulder and a folded side seam"
+      },
+      {
+        "level": "露",
+        "name": "酒红抹胸鸡尾酒裙",
+        "text": "a burgundy velvet strapless cocktail dress with an above-knee skirt and matte gold cuffs",
+        "waistUp": "a burgundy velvet strapless dress with a folded neckline and matte gold cuffs"
+      },
+      {
+        "level": "露",
+        "name": "象牙白挂脖露背裙",
+        "text": "an ivory silk halter gown with an open back and pearl drop earrings",
+        "waistUp": "an ivory silk halter gown with narrow ties and pearl drop earrings"
+      },
+      {
+        "level": "半",
+        "name": "祖母绿单肩礼服",
+        "text": "an emerald-green crepe one-shoulder midi gown, closed at the back, with silver sandals",
+        "waistUp": "an emerald-green crepe one-shoulder dress with a folded shoulder edge and a covered back"
+      },
+      {
+        "level": "半",
+        "name": "石榴红方领裙",
+        "text": "a pomegranate velvet square-neck midi dress with elbow sleeves and black pumps",
+        "waistUp": "a pomegranate velvet square-neck dress with fitted elbow sleeves"
+      },
+      {
+        "level": "半",
+        "name": "雾蓝披肩礼服",
+        "text": "a powder-blue ankle-length gown with a shallow sweetheart neckline and a short organza capelet",
+        "waistUp": "a powder-blue gown with a shallow sweetheart neckline and a short organza capelet"
+      },
+      {
+        "level": "半",
+        "name": "淡金荷叶袖礼服",
+        "text": "a pale-gold silk midi gown with a modest V-neck, sheer flutter sleeves and a softly pleated skirt",
+        "waistUp": "a pale-gold silk gown with a modest V-neck, sheer flutter sleeves and gathers at the waist"
+      },
+      {
+        "level": "包",
+        "name": "香槟长袖船领礼服",
+        "text": "a champagne satin floor-length gown with a boat neckline, long sleeves and a pearl clasp clutch",
+        "waistUp": "a champagne satin long-sleeve gown with a boat neckline and a narrow waist sash"
+      },
+      {
+        "level": "包",
+        "name": "墨绿立领鱼尾礼服",
+        "text": "a forest-green brocade stand-collar gown with tapered long sleeves and a flared hem",
+        "waistUp": "a forest-green brocade gown with a stand collar, tapered sleeves and a fitted waist"
+      },
+      {
+        "level": "包",
+        "name": "烟紫长袖百褶裙",
+        "text": "a high-neck smoke-purple gown with long sleeves, pressed pleats and matching ankle-strap shoes",
+        "waistUp": "a high-neck smoke-purple gown with long sleeves and pressed pleats beginning at the waist"
+      },
+      {
+        "level": "包",
+        "name": "银灰双排扣礼服裙",
+        "text": "a silver-gray double-breasted tuxedo midi dress with covered buttons and long sleeves",
+        "waistUp": "a silver-gray double-breasted tuxedo dress with covered buttons and long sleeves"
+      },
+      {
+        "level": "露",
+        "name": "绯红挂脖鱼尾裙",
+        "text": "a scarlet silk halter mermaid gown with an open back, flared hem and a fine gold cuff",
+        "waistUp": "a scarlet silk halter gown with narrow neck ties and a fine gold cuff"
+      },
+      {
+        "level": "露",
+        "name": "铜金交叉吊带裙",
+        "text": "a copper beaded gown with crossed thin straps, a low open back and a slim clutch",
+        "waistUp": "a copper beaded gown with thin crossed shoulder straps and a gently draped neckline"
+      },
+      {
+        "level": "露",
+        "name": "李紫抹胸短礼服",
+        "text": "a plum taffeta strapless cocktail dress with an above-knee tulip skirt and plum heels",
+        "waistUp": "a plum taffeta strapless cocktail dress with a crisp folded neckline"
+      },
+      {
+        "level": "露",
+        "name": "青玉深领垂褶裙",
+        "text": "a jade silk gown with a plunging V-neck, diagonal waist drape and pointed black heels",
+        "waistUp": "a jade silk gown with a plunging V-neck and diagonal folds meeting at the waist"
+      },
+      {
+        "level": "露",
+        "name": "银灰露背缎裙",
+        "text": "a silver-gray satin gown with slim straps, an open back and brushed silver earrings",
+        "waistUp": "a silver-gray satin gown with slim straps, a draped neckline and brushed silver earrings"
+      },
+      {
+        "level": "露",
+        "name": "珊瑚斜肩开衩礼服",
+        "text": "a coral crepe one-shoulder column gown with an angled thigh slit and a matte bronze cuff",
+        "waistUp": "a coral crepe one-shoulder gown with folded shoulder fabric and a matte bronze cuff"
+      },
+      {
+        "level": "半",
+        "name": "青铜单肩鸡尾酒裙",
+        "text": "a bronze crepe cocktail dress with one bare shoulder, a knee-length hem and a gathered side seam",
+        "waistUp": "a bronze crepe cocktail dress with one bare shoulder and angled gathers at the waist"
+      },
+      {
+        "level": "半",
+        "name": "淡紫高挂脖百褶裙",
+        "text": "a lilac high-halter ankle gown with a covered back and a softly pleated skirt",
+        "waistUp": "a lilac high-halter gown with a covered back and pleats beginning below its waist tie"
+      },
+      {
+        "level": "半",
+        "name": "墨蓝心形中长裙",
+        "text": "an ink-blue sweetheart midi dress with short puff sleeves and a folded satin waistband",
+        "waistUp": "an ink-blue sweetheart dress with short puff sleeves and a folded satin waistband"
+      },
+      {
+        "level": "半",
+        "name": "灰绿船领叠纱裙",
+        "text": "a sage sleeveless layered tulle midi with a bateau neckline and pale-gold pumps",
+        "waistUp": "a sage sleeveless bateau-neck dress with layered tulle gathered at the waist"
+      },
+      {
+        "level": "半",
+        "name": "砖红露肩绉纱裙",
+        "text": "a brick-red off-shoulder crepe midi dress with fitted three-quarter sleeves and low heels",
+        "waistUp": "a brick-red off-shoulder crepe dress with fitted three-quarter sleeves and a narrow belt"
+      },
+      {
+        "level": "半",
+        "name": "象牙方领及踝裙",
+        "text": "an ivory square-neck ankle gown with lightly gathered elbow sleeves and a thin black belt",
+        "waistUp": "an ivory square-neck gown with lightly gathered elbow sleeves and a thin black belt"
+      },
+      {
+        "level": "包",
+        "name": "海军蓝长袖裹身礼服",
+        "text": "a navy long-sleeve wrap gown with a modest crossover collar and a soft waist knot",
+        "waistUp": "a navy long-sleeve wrap gown with a modest crossover collar and a soft waist knot"
+      },
+      {
+        "level": "包",
+        "name": "酒红披袖长裙",
+        "text": "a burgundy crepe gown with a high round neckline, long cape sleeves and pointed heels",
+        "waistUp": "a burgundy crepe gown with a high round neckline and long cape sleeves"
+      },
+      {
+        "level": "包",
+        "name": "墨色绣边立领裙",
+        "text": "a black velvet stand-collar gown with long sleeves and a narrow embroidered hem",
+        "waistUp": "a black velvet stand-collar gown with long sleeves and a fine embroidered collar edge"
+      },
+      {
+        "level": "包",
+        "name": "铜棕船领钟形裙",
+        "text": "a copper-brown boat-neck midi dress with full sleeves and a structured bell skirt",
+        "waistUp": "a copper-brown boat-neck dress with full sleeves and a fitted seam at the waist"
+      },
+      {
+        "level": "包",
+        "name": "深蓝高领直筒礼服",
+        "text": "a navy high-neck column gown with long pleated sleeves and matching closed-toe pumps",
+        "waistUp": "a navy high-neck gown with long pressed-pleat sleeves and a matte collar"
+      },
+      {
+        "level": "包",
+        "name": "暖灰长袖披肩礼服",
+        "text": "a warm-gray ankle-length gown with a high neckline, full sleeves and a short fitted capelet",
+        "waistUp": "a warm-gray high-neck gown with full sleeves and a short fitted capelet"
+      }
+    ]
+  }
+}

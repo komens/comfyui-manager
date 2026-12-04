@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue'
 import { RouterLink, RouterView } from 'vue-router'
-import { DataBoard, Delete, Document, EditPen, Files, Link, List, Monitor, Picture, SetUp, Setting, Tools } from '@element-plus/icons-vue'
+import { DataBoard, Delete, Document, EditPen, Files, Link, List, Monitor, Picture, SetUp, Setting, Tickets, Tools } from '@element-plus/icons-vue'
 import { api } from '../api/client'
 
 const sidebarOpen = ref(false)
@@ -38,6 +38,7 @@ const baseItems = [
   { path: '/', label: '概览', icon: DataBoard },
   { path: '/submit', label: '直接提交', icon: EditPen },
   { path: '/external', label: '平台同步', icon: Link },
+  { path: '/series', label: '系列生成', icon: Tickets },
   { path: '/prompts', label: '提示词库', icon: Document },
   { path: '/json-files', label: 'JSON 文件', icon: Files },
   { path: '/workflows', label: '工作流', icon: SetUp },

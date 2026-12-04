@@ -153,6 +153,10 @@ func main() {
 	mux.HandleFunc("POST /api/prompts/batch-run", a.batchRunPrompts)
 	mux.HandleFunc("POST /api/prompts/group-run", a.groupRunPrompts)
 	mux.HandleFunc("POST /api/prompts/{id}/run", a.runPrompt)
+	mux.HandleFunc("GET /api/series/options", a.seriesOptions)
+	mux.HandleFunc("POST /api/series/preview", a.previewSeries)
+	mux.HandleFunc("POST /api/series/triggers", a.saveSeriesTrigger)
+	mux.HandleFunc("DELETE /api/series/triggers/{id}", a.deleteSeriesTrigger)
 	mux.HandleFunc("GET /api/json-files", a.listJSONFiles)
 	mux.HandleFunc("POST /api/json-files/upload", a.uploadJSON)
 	mux.HandleFunc("POST /api/json-files/import-text", a.importJSONText)
@@ -292,6 +296,11 @@ CREATE TABLE IF NOT EXISTS settings (
   key TEXT PRIMARY KEY,
   value TEXT NOT NULL,
   updated_at DATETIME NOT NULL
+);
+CREATE TABLE IF NOT EXISTS series_triggers (
+  id INTEGER PRIMARY KEY,
+  name TEXT NOT NULL,
+  text TEXT NOT NULL UNIQUE
 );
 CREATE TABLE IF NOT EXISTS workflows (
   id INTEGER PRIMARY KEY AUTOINCREMENT,

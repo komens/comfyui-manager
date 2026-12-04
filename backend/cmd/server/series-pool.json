@@ -1,0 +1,6293 @@
+{
+  "nsfwPoses": {},
+  "nsfwNegative": "",
+  "people": [
+    {
+      "id": "adult-east-asian-woman",
+      "label": "25 岁东亚女性",
+      "text": "She is a beautiful 25-year-old Korean woman",
+      "defaultFaceId": "young-oval"
+    },
+    {
+      "id": "married-woman",
+      "label": "人妻",
+      "text": "She is a married East-Asian woman in her early thirties, a grown adult",
+      "accessory": "a slim wedding ring on her left hand"
+    }
+  ],
+  "style": "anime screencap, cel shading, flat anime coloring, soft airbrushed gradients, soft-edged shadow transitions, clean continuous lineart, glossy highlights on hair and eyes.",
+  "negative": "watermark, logo, signature, lowres, worst quality, bad anatomy, bad hands, extra fingers, fused fingers, extra limbs, text, blurry, out of focus, photorealistic, realistic skin texture, photograph, pores, film grain, depth of field, 3d render, cgi, plastic, sketch, unfinished",
+  "faces": [
+    {
+      "id": "young-oval",
+      "label": "年轻鹅蛋脸",
+      "variants": [
+        "a soft oval face and a one-stroke nose"
+      ],
+      "eyes": "almond eyes with an amber iris gradient",
+      "hair": "black hair with a clean highlight band"
+    },
+    {
+      "id": "oval",
+      "label": "柔和鹅蛋脸",
+      "variants": [
+        "a soft oval face with delicate straight brows, a gentle rounded nose and full lips",
+        "a petite oval face with thin refined brows, a tiny rounded nose and soft bow-shaped lips",
+        "a sculpted oval face with sharply arched brows, a strong straight nose and defined lips",
+        "a soft oval face with low curved brows, a rounded nose tip and full lips",
+        "a slim oval face with thin angled brows, a high narrow nose and gentle narrow lips"
+      ]
+    },
+    {
+      "id": "round",
+      "label": "柔和圆脸",
+      "variants": [
+        "a rounded face with softly curved brows, a small button nose and plump lips",
+        "a delicate round face with softly arched brows, an upturned nose and full pouty lips",
+        "a soft-featured round face with full brows, a button nose and wide gentle lips",
+        "a plush round face with soft full brows, a button nose and wide plump lips"
+      ]
+    },
+    {
+      "id": "heart",
+      "label": "精致心形脸",
+      "variants": [
+        "a heart-shaped face with fine angled brows, a narrow upturned nose and a defined cupid's bow",
+        "an elegant heart-shaped face with fine straight brows, a narrow bridge and a gentle bow lip",
+        "a youthful heart-shaped face with fine arched brows, a small upturned nose and plump lips"
+      ]
+    },
+    {
+      "id": "long",
+      "label": "清冷长脸",
+      "variants": [
+        "a slender long face with straight soft brows, a refined nose and gentle wide lips",
+        "a gentle long face with soft angled brows, a slender rounded nose and full lips"
+      ]
+    },
+    {
+      "id": "square",
+      "label": "柔和方脸",
+      "variants": [
+        "a softly square-jawed face with full natural brows, a straight nose and a fuller lower lip",
+        "a refined soft-square face with straight brows, a narrow straight nose and a defined cupid's bow"
+      ]
+    }
+  ],
+  "hair": [
+    "long straight black hair with a glossy sheen",
+    "a soft blue-black low bun",
+    "loose dark-brown waves over one shoulder",
+    "a refined cool-brown updo with a hairpin",
+    "shoulder-length chestnut hair with gentle waves",
+    "long milk-tea-brown hair swept to one side",
+    "a warm honey-blonde half-updo",
+    "a neat ash-blonde side-parted bob",
+    "a dark-grey streaked elegant clip",
+    "long wavy brunette hair",
+    "a warm brown side bun with loose strands",
+    "soft caramel waves",
+    "a high dark ponytail with strands at her nape",
+    "natural black hair pinned up with loose nape strands",
+    "a sleek low chestnut ponytail",
+    "twin-tailed dark-brown hair with soft bangs",
+    "a dark hime-cut with blunt straight bangs",
+    "a tousled ash-brown bun",
+    "long wavy wine-red hair over one shoulder",
+    "a soft foggy-blue low ponytail",
+    "a lavender-brown half-updo",
+    "sakura-pink-tinted shoulder waves",
+    "a silver-white elegant updo with a hairpin",
+    "a deep forest-green sleek bob"
+  ],
+  "eyes": [
+    "gentle half-lidded warm brown eyes",
+    "soft dark-brown almond eyes",
+    "refined black onyx eyes",
+    "warm hazel eyes",
+    "honey-brown eyes with a soft glint",
+    "clear inner-double dark eyes",
+    "alluring deep-brown upturned eyes",
+    "calm chestnut-brown eyes",
+    "soft amber eyes",
+    "deep chestnut monolid eyes",
+    "bright warm-brown doe eyes",
+    "muted grey-blue eyes",
+    "quiet deep-green eyes",
+    "faint violet-tinted dark eyes"
+  ],
+  "skin": [
+    "fair cool-toned skin with a light blush",
+    "soft warm ivory skin",
+    "porcelain skin flushed at the cheeks",
+    "natural light beige skin",
+    "milky pale skin",
+    "soft wheat-toned skin",
+    "smooth warm-toned fair skin"
+  ],
+  "bodies": [
+    {
+      "id": "balanced",
+      "label": "自然",
+      "variants": [
+        "A balanced silhouette with a moderately full bust, a gently defined waist, rounded hips and long legs."
+      ]
+    },
+    {
+      "id": "full",
+      "label": "丰满",
+      "variants": [
+        "An hourglass silhouette with a full bust, a softly defined waist, rounded hips and full thighs. Her waist is the narrowest point, with gentle curves from the waist through her hips."
+      ]
+    },
+    {
+      "id": "defined-hourglass",
+      "label": "沙漏",
+      "variants": [
+        "An hourglass silhouette with a prominent bust, a clearly narrow waist, wide hips and softly full thighs. Her waist is the narrowest point of the outline, clearly narrower than her bust and hips."
+      ]
+    },
+    {
+      "id": "hourglass",
+      "label": "极致沙漏",
+      "variants": [
+        "An extremely voluptuous hourglass silhouette with huge soft breasts straining her outfit, each full and heavy, resting low and close together so the fabric dips between them, a dramatically narrow pinched waist, very wide rounded hips and long full thighs, her waist the narrowest point of the whole outline.",
+        "An extremely voluptuous hourglass silhouette with huge heavy breasts resting low on her chest, their undersides pressing soft creases into the skin beneath them, a sharply cinched narrow waist visibly thinner than both her bust and her hips, very wide soft hips and thick rounded thighs, her waist the narrowest point of her whole figure."
+      ]
+    },
+    {
+      "id": "surreal-bust",
+      "label": "超现实",
+      "variants": [
+        "An hourglass silhouette with a surreal, immense bust whose outer curves extend well beyond her shoulder line, a clearly narrow waist, wide hips and softly full thighs. Her waist is the narrowest point of the outline, clearly narrower than her bust and hips. Fold lines radiate outward from the taut fabric across her bust."
+      ]
+    }
+  ],
+  "looks": [
+    {
+      "id": "home",
+      "label": "家居便装",
+      "kind": "outfit",
+      "wardrobe": "rq-01",
+      "defaultScene": "home",
+      "scenes": [
+        "home",
+        "home-dining",
+        "home-reading",
+        "home-laundry"
+      ]
+    },
+    {
+      "id": "commute",
+      "label": "通勤装",
+      "kind": "outfit",
+      "wardrobe": "rq-04",
+      "defaultScene": "entryway",
+      "scenes": [
+        "entryway",
+        "office-lobby",
+        "commute-rain",
+        "station-platform",
+        "convenience-store-run"
+      ]
+    },
+    {
+      "id": "evening",
+      "label": "晚宴礼服",
+      "kind": "outfit",
+      "wardrobe": "rq-08",
+      "defaultScene": "lounge",
+      "scenes": [
+        "lounge",
+        "hotel-banquet",
+        "hotel-foyer",
+        "after-hours-aquarium",
+        "warm-theater-foyer",
+        "by-street-lamp"
+      ]
+    },
+    {
+      "id": "crew",
+      "label": "空乘",
+      "kind": "occupation",
+      "wardrobe": "zy-01",
+      "defaultScene": "terminal",
+      "scenes": [
+        "terminal",
+        "aircraft-cabin",
+        "crew-lounge"
+      ]
+    },
+    {
+      "id": "ct-01",
+      "label": "传统·旗袍",
+      "kind": "outfit",
+      "wardrobe": "ct-01",
+      "defaultScene": "ct-01",
+      "scenes": [
+        "ct-01"
+      ]
+    },
+    {
+      "id": "ct-02",
+      "label": "传统·秀禾唐装",
+      "kind": "outfit",
+      "wardrobe": "ct-02",
+      "defaultScene": "ct-02",
+      "scenes": [
+        "ct-02"
+      ]
+    },
+    {
+      "id": "ct-03",
+      "label": "传统·汉服",
+      "kind": "outfit",
+      "wardrobe": "ct-03",
+      "defaultScene": "ct-03",
+      "scenes": [
+        "ct-03",
+        "museum-textiles"
+      ]
+    },
+    {
+      "id": "ct-04",
+      "label": "传统·韩服",
+      "kind": "outfit",
+      "wardrobe": "ct-04",
+      "defaultScene": "ct-04",
+      "scenes": [
+        "ct-04",
+        "museum-textiles"
+      ]
+    },
+    {
+      "id": "ct-05",
+      "label": "传统·敬酒服",
+      "kind": "outfit",
+      "wardrobe": "ct-05",
+      "defaultScene": "ct-05",
+      "scenes": [
+        "ct-05"
+      ]
+    },
+    {
+      "id": "ey-01",
+      "label": "异域·纱丽",
+      "kind": "outfit",
+      "wardrobe": "ey-01",
+      "defaultScene": "ey-01",
+      "scenes": [
+        "ey-01",
+        "market-stall"
+      ]
+    },
+    {
+      "id": "ey-02",
+      "label": "异域·奥黛",
+      "kind": "outfit",
+      "wardrobe": "ey-02",
+      "defaultScene": "ey-02",
+      "scenes": [
+        "ey-02",
+        "riverside-bridge"
+      ]
+    },
+    {
+      "id": "ey-03",
+      "label": "异域·弗拉门戈",
+      "kind": "outfit",
+      "wardrobe": "ey-03",
+      "defaultScene": "ey-03",
+      "scenes": [
+        "ey-03"
+      ]
+    },
+    {
+      "id": "ey-04",
+      "label": "异域·肚皮舞",
+      "kind": "outfit",
+      "wardrobe": "ey-04",
+      "defaultScene": "ey-04",
+      "scenes": [
+        "ey-04"
+      ]
+    },
+    {
+      "id": "ey-05",
+      "label": "异域·部落公主",
+      "kind": "outfit",
+      "wardrobe": "ey-05",
+      "defaultScene": "ey-05",
+      "scenes": [
+        "ey-05"
+      ]
+    },
+    {
+      "id": "fc-01",
+      "label": "反差·性感校服",
+      "kind": "outfit",
+      "wardrobe": "fc-01",
+      "defaultScene": "fc-01",
+      "scenes": [
+        "fc-01"
+      ]
+    },
+    {
+      "id": "fc-02",
+      "label": "反差·拉拉队服",
+      "kind": "outfit",
+      "wardrobe": "fc-02",
+      "defaultScene": "fc-02",
+      "scenes": [
+        "fc-02"
+      ]
+    },
+    {
+      "id": "fc-03",
+      "label": "反差·女仆装",
+      "kind": "outfit",
+      "wardrobe": "fc-03",
+      "defaultScene": "fc-03",
+      "scenes": [
+        "fc-03"
+      ]
+    },
+    {
+      "id": "fc-04",
+      "label": "反差·学校泳装居家版",
+      "kind": "outfit",
+      "wardrobe": "fc-04",
+      "defaultScene": "fc-04",
+      "scenes": [
+        "fc-04"
+      ]
+    },
+    {
+      "id": "fc-05",
+      "label": "反差·网球裙",
+      "kind": "outfit",
+      "wardrobe": "fc-05",
+      "defaultScene": "fc-05",
+      "scenes": [
+        "fc-05"
+      ]
+    },
+    {
+      "id": "fc-06",
+      "label": "反差·偶像打歌服",
+      "kind": "outfit",
+      "wardrobe": "fc-06",
+      "defaultScene": "fc-06",
+      "scenes": [
+        "fc-06",
+        "warm-theater-foyer"
+      ]
+    },
+    {
+      "id": "fc-07",
+      "label": "反差·兔女郎",
+      "kind": "outfit",
+      "wardrobe": "fc-07",
+      "defaultScene": "fc-07",
+      "scenes": [
+        "fc-07"
+      ]
+    },
+    {
+      "id": "fc-08",
+      "label": "反差·居家护士装",
+      "kind": "outfit",
+      "wardrobe": "fc-08",
+      "defaultScene": "fc-08",
+      "scenes": [
+        "fc-08"
+      ]
+    },
+    {
+      "id": "fc-09",
+      "label": "反差·海边比基尼",
+      "kind": "outfit",
+      "wardrobe": "fc-09",
+      "defaultScene": "fc-09",
+      "scenes": [
+        "fc-09",
+        "fc-09-2"
+      ]
+    },
+    {
+      "id": "fc-10",
+      "label": "激进·雨中夕阳海滩",
+      "kind": "outfit",
+      "wardrobe": "fc-10",
+      "defaultScene": "fc-10",
+      "scenes": [
+        "fc-10"
+      ]
+    },
+    {
+      "id": "fc-11",
+      "label": "激进·私宅夜泳池",
+      "kind": "outfit",
+      "wardrobe": "fc-11",
+      "defaultScene": "fc-11",
+      "scenes": [
+        "fc-11",
+        "fc-11-2"
+      ]
+    },
+    {
+      "id": "fc-12",
+      "label": "激进·温泉瀑布",
+      "kind": "outfit",
+      "wardrobe": "fc-12",
+      "defaultScene": "fc-12",
+      "scenes": [
+        "fc-12"
+      ]
+    },
+    {
+      "id": "hm-01",
+      "label": "烹饪烘焙",
+      "kind": "outfit",
+      "wardrobe": "hm-01",
+      "defaultScene": "hm-01",
+      "scenes": [
+        "hm-01",
+        "home-dining",
+        "market-stall",
+        "cafe-side-door"
+      ]
+    },
+    {
+      "id": "hm-02",
+      "label": "园艺",
+      "kind": "outfit",
+      "wardrobe": "hm-02",
+      "defaultScene": "hm-02",
+      "scenes": [
+        "hm-02",
+        "garden-path",
+        "greenhouse-walk",
+        "botanical-path"
+      ]
+    },
+    {
+      "id": "hm-03",
+      "label": "缝纫手作",
+      "kind": "outfit",
+      "wardrobe": "hm-03",
+      "defaultScene": "hm-03",
+      "scenes": [
+        "hm-03",
+        "museum-textiles",
+        "workshop-table",
+        "art-room-sketch"
+      ]
+    },
+    {
+      "id": "na-01",
+      "label": "独守空屋",
+      "kind": "outfit",
+      "wardrobe": "na-01",
+      "defaultScene": "na-01",
+      "scenes": [
+        "na-01"
+      ]
+    },
+    {
+      "id": "na-02",
+      "label": "门口送别",
+      "kind": "outfit",
+      "wardrobe": "na-02",
+      "defaultScene": "na-02",
+      "scenes": [
+        "na-02"
+      ]
+    },
+    {
+      "id": "na-03",
+      "label": "浴后待客",
+      "kind": "outfit",
+      "wardrobe": "na-03",
+      "defaultScene": "na-03",
+      "scenes": [
+        "na-03"
+      ]
+    },
+    {
+      "id": "na-04",
+      "label": "夜晚阳台",
+      "kind": "outfit",
+      "wardrobe": "na-04",
+      "defaultScene": "na-04",
+      "scenes": [
+        "na-04",
+        "by-street-lamp"
+      ]
+    },
+    {
+      "id": "na-05",
+      "label": "窗边等待",
+      "kind": "outfit",
+      "wardrobe": "na-05",
+      "defaultScene": "na-05",
+      "scenes": [
+        "na-05"
+      ]
+    },
+    {
+      "id": "ok-01",
+      "label": "旅馆女将",
+      "kind": "occupation",
+      "wardrobe": "ok-01",
+      "defaultScene": "ok-01",
+      "scenes": [
+        "ok-01",
+        "inn-guest-corridor",
+        "inn-courtyard"
+      ]
+    },
+    {
+      "id": "ok-02",
+      "label": "居酒屋老板娘",
+      "kind": "occupation",
+      "wardrobe": "ok-02",
+      "defaultScene": "ok-02",
+      "scenes": [
+        "ok-02",
+        "izakaya-entrance",
+        "izakaya-booth"
+      ]
+    },
+    {
+      "id": "ok-03",
+      "label": "酒吧经理",
+      "kind": "occupation",
+      "wardrobe": "ok-03",
+      "defaultScene": "ok-03",
+      "scenes": [
+        "ok-03",
+        "bar-booth",
+        "bar-host-stand"
+      ]
+    },
+    {
+      "id": "rq-02",
+      "label": "和服",
+      "kind": "outfit",
+      "wardrobe": "rq-02",
+      "defaultScene": "rq-02",
+      "scenes": [
+        "rq-02",
+        "museum-textiles"
+      ]
+    },
+    {
+      "id": "rq-03",
+      "label": "温泉旅馆",
+      "kind": "outfit",
+      "wardrobe": "rq-03",
+      "defaultScene": "rq-03",
+      "scenes": [
+        "rq-03"
+      ]
+    },
+    {
+      "id": "rq-05",
+      "label": "家居服",
+      "kind": "outfit",
+      "wardrobe": "rq-05",
+      "defaultScene": "rq-05",
+      "scenes": [
+        "rq-05",
+        "home-reading",
+        "home-dining",
+        "library-window-table"
+      ]
+    },
+    {
+      "id": "rq-06",
+      "label": "瑜伽健身",
+      "kind": "outfit",
+      "wardrobe": "rq-06",
+      "defaultScene": "rq-06",
+      "scenes": [
+        "rq-06"
+      ]
+    },
+    {
+      "id": "rq-07",
+      "label": "街拍春装",
+      "kind": "outfit",
+      "wardrobe": "rq-07",
+      "defaultScene": "rq-07",
+      "scenes": [
+        "rq-07",
+        "neighborhood-bakery",
+        "garden-path",
+        "greenhouse-walk",
+        "gallery-visit",
+        "market-stall",
+        "festival-wheel",
+        "riverside-bridge",
+        "harbor-walk",
+        "convenience-store-run",
+        "cafe-side-door",
+        "botanical-path"
+      ]
+    },
+    {
+      "id": "rq-09",
+      "label": "睡衣与睡袍",
+      "kind": "outfit",
+      "wardrobe": "rq-09",
+      "defaultScene": "rq-09",
+      "scenes": [
+        "rq-09"
+      ]
+    },
+    {
+      "id": "rq-10",
+      "label": "晚间约会",
+      "kind": "outfit",
+      "wardrobe": "rq-10",
+      "defaultScene": "rq-10",
+      "scenes": [
+        "rq-10",
+        "lounge",
+        "hotel-foyer",
+        "after-hours-aquarium",
+        "warm-theater-foyer",
+        "festival-wheel",
+        "riverside-bridge",
+        "harbor-walk",
+        "evening-fountain",
+        "by-street-lamp"
+      ]
+    },
+    {
+      "id": "sh-01",
+      "label": "婚礼宾客",
+      "kind": "outfit",
+      "wardrobe": "sh-01",
+      "defaultScene": "sh-01",
+      "scenes": [
+        "sh-01",
+        "hotel-banquet",
+        "evening-fountain",
+        "botanical-path"
+      ]
+    },
+    {
+      "id": "sh-02",
+      "label": "同学会",
+      "kind": "outfit",
+      "wardrobe": "sh-02",
+      "defaultScene": "sh-02",
+      "scenes": [
+        "sh-02",
+        "hotel-foyer",
+        "warm-theater-foyer"
+      ]
+    },
+    {
+      "id": "ss-01",
+      "label": "湿身·白衬衫",
+      "kind": "outfit",
+      "wardrobe": "ss-01",
+      "defaultScene": "ss-01",
+      "scenes": [
+        "ss-01"
+      ]
+    },
+    {
+      "id": "ss-02",
+      "label": "湿身·毛衣",
+      "kind": "outfit",
+      "wardrobe": "ss-02",
+      "defaultScene": "ss-02",
+      "scenes": [
+        "ss-02"
+      ]
+    },
+    {
+      "id": "ss-03",
+      "label": "湿身·连衣裙",
+      "kind": "outfit",
+      "wardrobe": "ss-03",
+      "defaultScene": "ss-03",
+      "scenes": [
+        "ss-03",
+        "evening-fountain"
+      ]
+    },
+    {
+      "id": "ss-04",
+      "label": "湿身·T恤",
+      "kind": "outfit",
+      "wardrobe": "ss-04",
+      "defaultScene": "ss-04",
+      "scenes": [
+        "ss-04"
+      ]
+    },
+    {
+      "id": "ss-05",
+      "label": "湿身·职业装",
+      "kind": "outfit",
+      "wardrobe": "ss-05",
+      "defaultScene": "ss-05",
+      "scenes": [
+        "ss-05",
+        "station-platform"
+      ]
+    },
+    {
+      "id": "yq-01",
+      "label": "温泉浴衣与羽织",
+      "kind": "outfit",
+      "wardrobe": "yq-01",
+      "defaultScene": "yq-01",
+      "scenes": [
+        "yq-01"
+      ]
+    },
+    {
+      "id": "yq-02",
+      "label": "衬衫与居家睡衣",
+      "kind": "outfit",
+      "wardrobe": "yq-02",
+      "defaultScene": "yq-02",
+      "scenes": [
+        "yq-02"
+      ]
+    },
+    {
+      "id": "yq-03",
+      "label": "休闲家居服",
+      "kind": "outfit",
+      "wardrobe": "yq-03",
+      "defaultScene": "yq-03",
+      "scenes": [
+        "yq-03"
+      ]
+    },
+    {
+      "id": "yq-04",
+      "label": "海滩泳装与罩衫",
+      "kind": "outfit",
+      "wardrobe": "yq-04",
+      "defaultScene": "yq-04",
+      "scenes": [
+        "yq-04",
+        "harbor-walk"
+      ]
+    },
+    {
+      "id": "yq-05",
+      "label": "修身连体衣",
+      "kind": "outfit",
+      "wardrobe": "yq-05",
+      "defaultScene": "yq-05",
+      "scenes": [
+        "yq-05"
+      ]
+    },
+    {
+      "id": "yq-06",
+      "label": "瑜伽运动装",
+      "kind": "outfit",
+      "wardrobe": "yq-06",
+      "defaultScene": "yq-06",
+      "scenes": [
+        "yq-06"
+      ]
+    },
+    {
+      "id": "yq-07",
+      "label": "学院风穿搭",
+      "kind": "outfit",
+      "wardrobe": "yq-07",
+      "defaultScene": "yq-07",
+      "scenes": [
+        "yq-07",
+        "library-window-table",
+        "workshop-table",
+        "art-room-sketch"
+      ]
+    },
+    {
+      "id": "zy-02",
+      "label": "警员",
+      "kind": "occupation",
+      "wardrobe": "zy-02",
+      "defaultScene": "zy-02",
+      "scenes": [
+        "zy-02",
+        "community-square",
+        "station-entrance"
+      ]
+    },
+    {
+      "id": "zy-03",
+      "label": "大学教师",
+      "kind": "occupation",
+      "wardrobe": "zy-03",
+      "defaultScene": "zy-03",
+      "scenes": [
+        "zy-03",
+        "campus-classroom",
+        "campus-library",
+        "gallery-visit",
+        "library-window-table",
+        "workshop-table",
+        "art-room-sketch"
+      ]
+    },
+    {
+      "id": "zy-04",
+      "label": "医生",
+      "kind": "occupation",
+      "wardrobe": "zy-04",
+      "defaultScene": "zy-04",
+      "scenes": [
+        "zy-04",
+        "clinic-corridor",
+        "ward-round"
+      ]
+    },
+    {
+      "id": "zy-05",
+      "label": "秘书",
+      "kind": "occupation",
+      "wardrobe": "zy-05",
+      "defaultScene": "zy-05",
+      "scenes": [
+        "zy-05",
+        "office-reception",
+        "meeting-room"
+      ]
+    },
+    {
+      "id": "zy-06",
+      "label": "咖啡店员",
+      "kind": "occupation",
+      "wardrobe": "zy-06",
+      "defaultScene": "zy-06",
+      "scenes": [
+        "zy-06",
+        "cafe-pickup",
+        "cafe-closing",
+        "cafe-side-door"
+      ]
+    },
+    {
+      "id": "office",
+      "label": "办公室职员",
+      "kind": "occupation",
+      "wardrobe": "rq-04",
+      "defaultScene": "office-lobby",
+      "scenes": [
+        "office-lobby",
+        "meeting-room",
+        "commute-rain",
+        "station-platform"
+      ]
+    },
+    {
+      "id": "mini-skirt",
+      "label": "超短裙",
+      "kind": "outfit",
+      "wardrobe": "mini-skirt",
+      "defaultScene": "rq-07",
+      "scenes": [
+        "rq-07",
+        "neighborhood-bakery",
+        "rq-10",
+        "greenhouse-walk",
+        "gallery-visit",
+        "market-stall",
+        "after-hours-aquarium",
+        "festival-wheel",
+        "convenience-store-run",
+        "botanical-path"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "ct-01",
+      "label": "老上海茶馆",
+      "setting": "a Shanghai teahouse with carved screens",
+      "lighting": "day",
+      "poses": [
+        "She pours tea in a long lean over the low table, the slit parting with the stretch.",
+        "She stands smoothing the qipao at her hip, chin lifted.",
+        "She sits demurely on a carved chair, hands folded in her lap."
+      ],
+      "expressions": [
+        "A composed, old-money grace.",
+        "A faint silk-house smile."
+      ]
+    },
+    {
+      "id": "ct-02",
+      "label": "晨间婚房",
+      "setting": "a wedding suite with red drapes and a tea set",
+      "lighting": "day",
+      "poses": [
+        "She kneels at the tea ceremony cushion, back a slow curve.",
+        "She stands adjusting the gold phoenix hairpin, elbow raised wide.",
+        "She holds the red silk veil at her chest, half-turned to the mirror."
+      ],
+      "expressions": [
+        "A bride-morning blush.",
+        "A ceremonial serenity."
+      ]
+    },
+    {
+      "id": "ct-03",
+      "label": "暮春园林亭台",
+      "setting": "a spring pavilion beside a petal-strewn pond",
+      "lighting": "day",
+      "poses": [
+        "She walks the pavilion steps gathering her trailing skirt, arm lifted.",
+        "She leans on the railing feeding the pond, hip canted.",
+        "She stands with sleeves drifting in the breeze, composed."
+      ],
+      "expressions": [
+        "A dreamy petal-season gaze.",
+        "A quiet garden-poem smile."
+      ]
+    },
+    {
+      "id": "ct-04",
+      "label": "黄昏韩屋庭院",
+      "setting": "a hanok courtyard with glowing paper doors at dusk",
+      "lighting": "dusk",
+      "poses": [
+        "She bows in greeting, the jeogori shifting with the lean.",
+        "She carries a tray of tea things, elbows wide.",
+        "She sits on the hanok floor cushion, skirts pooled."
+      ],
+      "expressions": [
+        "A graceful gathering-host warmth.",
+        "A shy hanok evening smile."
+      ]
+    },
+    {
+      "id": "ct-05",
+      "label": "婚宴大厅",
+      "setting": "a red-and-gold banquet hall with round tables",
+      "lighting": "night",
+      "poses": [
+        "She toasts the head table, one arm raised with the cup, back arched.",
+        "She walks the rounds with a tray of cups, hips swaying.",
+        "She pauses between tables, hand at her collarbone, catching breath."
+      ],
+      "expressions": [
+        "A glowing host-bride smile.",
+        "A rounds-worn happy flush."
+      ]
+    },
+    {
+      "id": "ey-01",
+      "label": "香料市场庭院",
+      "setting": "a spice market with lanterns and marigold garlands",
+      "lighting": "day",
+      "poses": [
+        "She gathers the trailing pallu in one hand mid-stride, hip cocked.",
+        "She stands choosing spices at a stall, arm extended.",
+        "She sits on a courtyard step, drape pooling, adjusting her anklet."
+      ],
+      "expressions": [
+        "A warm spice-market laugh.",
+        "A market-day browsing calm."
+      ]
+    },
+    {
+      "id": "ey-02",
+      "label": "灯笼老街",
+      "setting": "a lantern-lit old street under bougainvillea",
+      "lighting": "night",
+      "poses": [
+        "She cycles slowly down the street, aodai panels flying open behind her.",
+        "She walks with a conical hat in hand, panels swaying.",
+        "She pauses at a doorway, panels drifting closed."
+      ],
+      "expressions": [
+        "A serene lantern-street grace.",
+        "A breeze-caught laugh."
+      ]
+    },
+    {
+      "id": "ey-03",
+      "label": "弗拉门戈舞台",
+      "setting": "a tablao stage with footlights and a guitarist",
+      "lighting": "night",
+      "poses": [
+        "She strikes a mid-turn pose, skirt flaring, one arm overhead with a fan.",
+        "She stamps a compas with the train gathered, chest lifted.",
+        "She bows to the tablao lights, train pooling around her."
+      ],
+      "expressions": [
+        "A fierce duende focus.",
+        "A post-faluena, glowing pride."
+      ]
+    },
+    {
+      "id": "ey-04",
+      "label": "夜间摩洛哥庭院",
+      "setting": "a riad courtyard with mosaic walls and lanterns",
+      "lighting": "night",
+      "poses": [
+        "She holds a hip isolate mid-shimmy, arms framing an oval above her head.",
+        "She leans back in a body wave, arms trailing, chest arched to the lanterns.",
+        "She kneels finishing a spin, skirt settling around her."
+      ],
+      "expressions": [
+        "A hypnotic raqs smile.",
+        "A catching-breath, candle-lit glow."
+      ]
+    },
+    {
+      "id": "ey-05",
+      "label": "黄金沙漠绿洲",
+      "setting": "a desert oasis with palm shadows and woven tents",
+      "lighting": "dusk",
+      "poses": [
+        "She stands at the oasis edge, one hand on a tent pole, arm cuffs catching the sun.",
+        "She walks the dune line with the wrap's train trailing.",
+        "She kneels at a woven loom, working the threads."
+      ],
+      "expressions": [
+        "A regal desert gaze.",
+        "A warm tribal-welcome smile."
+      ]
+    },
+    {
+      "id": "fc-01",
+      "label": "周末客厅",
+      "setting": "a living room with a laundry basket by the sofa",
+      "lighting": "day",
+      "poses": [
+        "She strikes a playful pose with one hand on her hip and the other flashing a peace sign beside her cheek, hips cocked.",
+        "She twirls so the pleated skirt flares, laughing over her shoulder.",
+        "She sits sideways on the sofa arm, knees together, adjusting her knee sock."
+      ],
+      "expressions": [
+        "A playful, slightly bashful grin.",
+        "A teasing who-said-I'm-too-old smile."
+      ]
+    },
+    {
+      "id": "fc-02",
+      "label": "黄昏后院",
+      "setting": "a dusk backyard with a scattered badminton set",
+      "lighting": "dusk",
+      "poses": [
+        "She jumps mid-herkie, one leg kicked wide, pom-poms high, chest open.",
+        "She stands catching her breath after the routine, pom resting on one hip.",
+        "She kneels on one knee tying her shoelace, back straight, silhouette clear."
+      ],
+      "expressions": [
+        "A flushed, energized game-day shout.",
+        "A winded, triumphant little laugh."
+      ]
+    },
+    {
+      "id": "fc-03",
+      "label": "烘焙厨房",
+      "setting": "a kitchen with a floured counter and warm oven",
+      "lighting": "day",
+      "poses": [
+        "She curtsies holding her apron hem, bending forward with a smile.",
+        "She stands wiping a plate with a towel tucked at her waist, elbow high.",
+        "She leans over the oven pulling a cookie tray, protected by an oven mitt, knees soft."
+      ],
+      "expressions": [
+        "A theatrical smile.",
+        "A happy homemaker's hum."
+      ]
+    },
+    {
+      "id": "fc-04",
+      "label": "浴后浴室",
+      "setting": "a bathroom with a fogged mirror and a rubber duck",
+      "lighting": "day",
+      "poses": [
+        "She stands wringing her damp hair with both hands, elbows wide, chest forward.",
+        "She leans on the sink adjusting the fogged mirror with one fingertip, hip cocked.",
+        "She wraps her robe belt snug, stepping onto the bath mat."
+      ],
+      "expressions": [
+        "A steam-flushed, nostalgic giggle.",
+        "A shy what-was-I-thinking smile."
+      ]
+    },
+    {
+      "id": "fc-05",
+      "label": "晨间网球场",
+      "setting": "a morning tennis court with a ball basket",
+      "lighting": "day",
+      "poses": [
+        "She mid-serve, racquet arm swung high, chest lifted to the ball toss.",
+        "She waits at the baseline in a ready stance, knees bent, racquet in both hands.",
+        "She walks the sideline picking up balls into a basket at her hip."
+      ],
+      "expressions": [
+        "A focused, competitive edge in her smile.",
+        "A casual mom-on-the-court friendliness."
+      ]
+    },
+    {
+      "id": "fc-06",
+      "label": "家中卡拉 OK",
+      "setting": "a karaoke corner with colored lights and a mic stand",
+      "lighting": "night",
+      "poses": [
+        "She sings into the mic with one arm thrown wide, mid-spin, skirt flaring.",
+        "She winks pointing finger-guns at her audience of one, hip popped.",
+        "She bows an idol's thank-you bow, hands folded at her knee."
+      ],
+      "expressions": [
+        "A full-watt idol performance smile.",
+        "A laughing encore face."
+      ]
+    },
+    {
+      "id": "fc-07",
+      "label": "家庭变装聚会",
+      "setting": "a costume party with lanterns and a drink tray",
+      "lighting": "night",
+      "poses": [
+        "She leans on the sideboard presenting the drink tray with a showgirl's flourish.",
+        "She stands hands-on-hips in a confident costume-party pose, chin lifted.",
+        "She adjusts her bunny ear headband in the hallway mirror, elbow raised."
+      ],
+      "expressions": [
+        "A sultry, committed party hostess look.",
+        "A giggling this-is-so-silly smile."
+      ]
+    },
+    {
+      "id": "fc-08",
+      "label": "居家主题布景",
+      "setting": "a home clinic set with a toy stethoscope",
+      "lighting": "day",
+      "poses": [
+        "She pretends to take a temperature, play-acting with a thermometer, hip cocked.",
+        "She stands hands clasped behind her back in an exaggerated professional stance.",
+        "She sits cross-referencing a blank clipboard, one knee over the other."
+      ],
+      "expressions": [
+        "A mock-solemn bedside-manner smile.",
+        "A bubbly make-believe giggle."
+      ]
+    },
+    {
+      "id": "fc-09",
+      "label": "夏日下午海滩",
+      "setting": "a summer beach with retreating foam",
+      "lighting": "dusk",
+      "poses": [
+        "She stands at the surf line shaking salt water from her hair with both hands, elbows wide, hips leading toward the camera."
+      ],
+      "expressions": [
+        "A sun-squinting, unselfconscious laugh."
+      ]
+    },
+    {
+      "id": "fc-09-2",
+      "label": "夏日下午海滩（取景变体）",
+      "setting": "a beach with mirror-wet sand and a distant lifeguard tower",
+      "lighting": "dusk",
+      "poses": [
+        "She walks out of the waves mid-thigh-deep, one hand smoothing wet hair back, silhouette swaying with each step.",
+        "She kneels on the wet smoothing a beach towel flat, torso in profile, nothing crossing in front of her chest.",
+        "She stands shin-deep in the foam looking down the empty coastline, one hand shading her eyes.",
+        "She stretches on tiptoe at the water's edge, arms overhead, back arching into a long curve.",
+        "She wrings a handful of wet hair, body in three-quarter profile, droplets catching the light.",
+        "She lounges back on a striped beach towel propped on her elbows, knees up, face tipped to the sun.",
+        "She strolls the wet sand barefoot, one hand holding the fluttering sarong, hair streaming back.",
+        "She stands at the snack shack line with a coconut drink, weight parked on one hip.",
+        "She collects shells along the tideline, bending gently, hat brim shadowing her smile."
+      ],
+      "expressions": [
+        "A salt-flushed, dazed beach glow.",
+        "A lazy, sun-warmed smile.",
+        "A quiet, horizon-gazing calm.",
+        "A refreshed after-swim softness.",
+        "A playful over-the-shoulder glance.",
+        "A relaxed, dozing-in-the-sun peace.",
+        "A breezy, holiday-light smile.",
+        "A casual, sun-lazy contentment.",
+        "A soft, beachcombing delight."
+      ]
+    },
+    {
+      "id": "fc-10",
+      "label": "雨中落日海滩",
+      "setting": "a rain-swept sunset beach with amber reflections",
+      "lighting": "dusk",
+      "poses": [
+        "She turns away from the low sun, rain tracing her shoulder.",
+        "She wrings out her wet hair overhead, elbows wide.",
+        "She steps out of the changing tent, one hand at the flap.",
+        "She looks back over her shoulder toward the eye-level camera, her body in three-quarter profile.",
+        "She walks into the wind, gold light catching the rain behind her.",
+        "She lifts both hands to shake the water from her hair.",
+        "She kneels on the wet sand to gather her beach things.",
+        "She opens her arms in the rain beneath the last shaft of sun.",
+        "She wrings the sarong's hem at her hip, shot at waist height, the wet fabric outlining her thighs.",
+        "She strides away along the surf line into the rain."
+      ],
+      "expressions": [
+        "A rain-drenched, dazed squint.",
+        "A flushed, wind-tossed laugh.",
+        "A caught-mid-change, shy smirk.",
+        "A private, just-for-you glance.",
+        "A storm-front bravado grin.",
+        "A mid-shiver, half-laugh expression.",
+        "A wry soaked-to-the-bone smile.",
+        "A free, eyes-closed exhale.",
+        "A playful storm-dance giggle.",
+        "A rain-soaked, happy march."
+      ]
+    },
+    {
+      "id": "fc-11",
+      "label": "私宅夜泳池",
+      "setting": "a night pool with turquoise light and ripples across her skin",
+      "lighting": "night",
+      "poses": [
+        "She stands in the pool as turquoise ripples climb her torso.",
+        "She pushes back her wet hair with both hands at the pool edge.",
+        "She reclines on the shallow pool step, shoulders above the water.",
+        "She sits on the pool edge with one knee bent, palms on the tile.",
+        "She walks up the pool steps with water running off her clothes.",
+        "She wrings her hair by the glass door, her reflection turned inward.",
+        "She floats on her back with her arms spread across the surface.",
+        "She rests an elbow on the pool bar and pours a drink.",
+        "She pauses at the pool rim, turning her head back toward the water."
+      ],
+      "expressions": [
+        "A night-swim, slow smile.",
+        "A breath-catching, dripping grin.",
+        "A lazy, floating half-lidded calm.",
+        "A focused, self-care serenity.",
+        "A rising-from-the-water, confident gaze.",
+        "A caught-between-worlds glance.",
+        "A star-gazing, weightless peace.",
+        "A private midnight-toast smile.",
+        "A night-breeze shiver and smile."
+      ]
+    },
+    {
+      "id": "fc-11-2",
+      "label": "私宅夜泳池（取景变体）",
+      "setting": "a private night pool with turquoise underwater lights",
+      "lighting": "night",
+      "poses": [
+        "She sits at the pool edge toweling her hair, both elbows raised."
+      ],
+      "expressions": [
+        "A post-swim, unhurried softness."
+      ]
+    },
+    {
+      "id": "fc-12",
+      "label": "山间瀑布温泉",
+      "setting": "a mountain onsen beneath a waterfall and drifting steam",
+      "lighting": "day",
+      "poses": [
+        "She stands under the waterfall fringe, wet hair against her shoulders.",
+        "She wades away from the falls, gathering her wet hair overhead.",
+        "She stands at the misty edge holding a towel by one corner.",
+        "She sits on a flat rock with knees together, shoulders turned.",
+        "She tips her head back into the spray, arms spread.",
+        "She wades toward the falls with one hand shading her eyes from spray.",
+        "She leans over the ledge to wring water from her hair.",
+        "She turns halfway in the pool and looks back through the mist.",
+        "She climbs out of the water, bracing one hand on a dark rock.",
+        "She kneels by the offering stone, one hand resting on its edge."
+      ],
+      "expressions": [
+        "A water-beaten, exhilarated squint.",
+        "A breathless, glowing laugh.",
+        "A shy, steam-hidden smile.",
+        "A mist-soaked, faraway calm.",
+        "An eyes-closed, water-blessed exhale.",
+        "A determined, playfully stubborn grin.",
+        "A dripping, refreshed giggle.",
+        "A steam-veiled, come-hither glance.",
+        "A climbing, focused little frown-smile.",
+        "A serene, temple-quiet smile."
+      ]
+    },
+    {
+      "id": "hm-01",
+      "label": "烘焙厨房",
+      "setting": "a kitchen with a floured counter and warm oven",
+      "lighting": "day",
+      "poses": [
+        "She whisks a bowl at hip height, elbow working, hips planted.",
+        "She bends to slide a tray into the oven, knees soft, back long.",
+        "She tastes a spoon mid-air, one hand cupped beneath it."
+      ],
+      "expressions": [
+        "A concentrating, tip-of-tongue focus.",
+        "A delighted little taste."
+      ]
+    },
+    {
+      "id": "hm-02",
+      "label": "后院花园",
+      "setting": "a garden with terracotta pots and a watering can",
+      "lighting": "day",
+      "poses": [
+        "She waters the flowerbed with a tilted can, one hip cocked.",
+        "She kneels planting seedlings, knees together in the soil.",
+        "She stands cradling a full pot at her waist, elbows wide."
+      ],
+      "expressions": [
+        "A sun-warmed, soil-happy smile.",
+        "A serene green-thumb calm."
+      ]
+    },
+    {
+      "id": "hm-03",
+      "label": "缝纫工作间",
+      "setting": "a sewing room with fabric bolts and a sewing machine",
+      "lighting": "day",
+      "poses": [
+        "She pins fabric at a dressmaker's dummy, arm raised, mouth holding a pin.",
+        "She sits at the machine mid-stitch, foot on the pedal, leaning in.",
+        "She wraps the measuring tape around her own waist, both arms back."
+      ],
+      "expressions": [
+        "An absorbed craft-room focus.",
+        "A satisfied seamstress smile."
+      ]
+    },
+    {
+      "id": "na-01",
+      "label": "午后公寓",
+      "setting": "a quiet apartment with a second cup by the chair",
+      "lighting": "day",
+      "poses": [
+        "She curls sideways into the armchair, holding a cushion at her waist.",
+        "She wanders the hallway mid-phone-call, one hand on her nape.",
+        "She kneels at the low table journaling, hair falling forward."
+      ],
+      "expressions": [
+        "A lonely, daydreaming softness.",
+        "A faintly bored pout."
+      ]
+    },
+    {
+      "id": "na-02",
+      "label": "清晨门廊",
+      "setting": "a front doorstep in low morning light",
+      "lighting": "day",
+      "poses": [
+        "She waves from the doorway, one arm high, hips resting on the frame.",
+        "She leans out to blow a kiss, backlit in the doorway.",
+        "She stands hands-in-pockets watching the street, weight on one hip."
+      ],
+      "expressions": [
+        "A lingering goodbye smile.",
+        "A wistful morning gaze."
+      ]
+    },
+    {
+      "id": "na-03",
+      "label": "雾气浴室门口",
+      "setting": "a steamy bathroom doorway with a fogged mirror",
+      "lighting": "day",
+      "poses": [
+        "She pats her damp hair dry with one hand, elbow high and wide.",
+        "She leans on the doorframe to the hallway, one knee bent.",
+        "She steps out barefoot onto the mat, arms reaching for her robe."
+      ],
+      "expressions": [
+        "A pink, freshly-scrubbed glow.",
+        "A shy wrapped-up smile."
+      ]
+    },
+    {
+      "id": "na-04",
+      "label": "高层夜景阳台",
+      "setting": "a high-rise balcony above city lights",
+      "lighting": "night",
+      "poses": [
+        "She leans both forearms on the railing, chest out toward the skyline.",
+        "She stands cradling a warm drink, shoulders curled in.",
+        "She rests her chin on one stacked hand, elbows on the rail."
+      ],
+      "expressions": [
+        "A quiet, city-lights melancholy.",
+        "A peaceful late-night exhale."
+      ]
+    },
+    {
+      "id": "na-05",
+      "label": "暮色雨窗",
+      "setting": "a dusk window seat beside rain-streaked glass",
+      "lighting": "dusk",
+      "poses": [
+        "She kneels on the window seat, forehead near the glass, watching the street.",
+        "She sits curled with knees up, chin on her knees, side-lit by the last light.",
+        "She leans one shoulder on the frame, fingers tracing the raindrops."
+      ],
+      "expressions": [
+        "A soft, waiting-for-someone gaze.",
+        "A rainy-day quiet smile."
+      ]
+    },
+    {
+      "id": "ok-01",
+      "label": "传统旅馆前厅",
+      "setting": "a ryokan reception hall with a wood counter and scroll",
+      "lighting": "day",
+      "poses": [
+        "She bows low in welcome at the counter, one hand at her collar.",
+        "She glides across the tatami with a tray, spine perfectly level.",
+        "She kneels adjusting the scroll, hips settled on her heels."
+      ],
+      "expressions": [
+        "A polished hostess's composed smile.",
+        "A gracefully warm welcome."
+      ]
+    },
+    {
+      "id": "ok-02",
+      "label": "夜间居酒屋",
+      "setting": "an izakaya with lanterns and stacked sake bottles",
+      "lighting": "night",
+      "poses": [
+        "She reaches up to a high shelf for a bottle, one arm stretched, obi waist outlined.",
+        "She leans on the counter pouring sake in a long thin stream, eyes on the glass.",
+        "She laughs wiping a glass with a towel tucked at her waist."
+      ],
+      "expressions": [
+        "A warm, sake-flushed madam's laugh.",
+        "A knowing tavern-keeper's glance."
+      ]
+    },
+    {
+      "id": "ok-03",
+      "label": "银座酒吧",
+      "setting": "a Ginza bar with a chandelier and velvet chairs",
+      "lighting": "night",
+      "poses": [
+        "She settles into a velvet chair crossing her legs, one arm over the backrest.",
+        "She stands greeting a guest mid-bow, hand at her collarbone.",
+        "She raises a cocktail glass toward the light, elbow bent high."
+      ],
+      "expressions": [
+        "A luminous, practiced hostess smile.",
+        "A quietly commanding gaze."
+      ]
+    },
+    {
+      "id": "home",
+      "label": "日光下的开放式客厅",
+      "setting": "a sunlit kitchen and living room with a laundry basket",
+      "lighting": "day",
+      "poses": [
+        "She leans on the kitchen counter, a wooden spoon in one hand.",
+        "She kneels by the laundry basket, sorting clothes in three-quarter profile.",
+        "She kneels by the laundry basket sorting clothes, knees drawn together, torso turned in three-quarter profile, nothing crossing in front of her chest."
+      ],
+      "expressions": [
+        "A quiet, self-assured look.",
+        "A gentle, tired smile."
+      ]
+    },
+    {
+      "id": "rq-02",
+      "label": "榻榻米茶室",
+      "setting": "a tatami room with shoji screens and a tea table",
+      "lighting": "day",
+      "poses": [
+        "She kneels at the low table pouring tea, her spine a slow curve, her arms clear of her chest.",
+        "She rises from a seated bow halfway, one hand braced on the tatami, hips settling back onto her heels.",
+        "She walks along the engawa veranda, one hand gathering the long hem, her silhouette swaying with each step."
+      ],
+      "expressions": [
+        "A composed gaze and a slight smile.",
+        "A serene half-lidded smile."
+      ]
+    },
+    {
+      "id": "rq-03",
+      "label": "暖灯旅馆走廊",
+      "setting": "a ryokan corridor with amber paper lanterns",
+      "lighting": "dusk",
+      "poses": [
+        "She pads barefoot down the corridor holding a small hand towel, hips swaying, her chest leading the frame.",
+        "She pauses at a shoji door sliding it open, one arm extended, her weight sinking onto her back hip.",
+        "She stands wringing a towel with both hands at her front, elbows lifted wide so nothing covers her chest."
+      ],
+      "expressions": [
+        "A soft flushed look.",
+        "A relaxed smile with a lazy warmth."
+      ]
+    },
+    {
+      "id": "entryway",
+      "label": "黄昏时的家中玄关",
+      "setting": "an apartment entryway at dusk, coat on its hook",
+      "lighting": "dusk",
+      "poses": [
+        "She leans back against the entryway wall loosening her hair clip, one heel popped, her arms clear of her chest.",
+        "She steps out of one heel, half-turned toward the light switch, hips canted.",
+        "She kneels to unbuckle a shoe strap, knees together, torso long and upright."
+      ],
+      "expressions": [
+        "A tired, warm glance.",
+        "A small, relaxed smile."
+      ]
+    },
+    {
+      "id": "rq-05",
+      "label": "晨光卧室",
+      "setting": "a morning bedroom with rumpled sheets and curtains",
+      "lighting": "day",
+      "poses": [
+        "She stretches both arms overhead in a morning yawn, her back arching into a deep curve.",
+        "She sits on the bed's edge mid-stretch, one knee crossed over the other.",
+        "She stands at the window adjusting the curtain, hips tilted into the light."
+      ],
+      "expressions": [
+        "A sleepy, unguarded softness.",
+        "A lazily content half-smile."
+      ]
+    },
+    {
+      "id": "rq-06",
+      "label": "居家健身角",
+      "setting": "a home gym with a yoga mat and racked dumbbells",
+      "lighting": "day",
+      "poses": [
+        "She holds a standing forward fold, fingertips to her shins, legs long and apart.",
+        "She balances in warrior pose, arms spread, chest open to the window.",
+        "She kneels on the mat in a seated child's-pose stretch, hips resting on her heels."
+      ],
+      "expressions": [
+        "A focused, softly flushed concentration.",
+        "Half-closed eyes."
+      ]
+    },
+    {
+      "id": "rq-07",
+      "label": "樱花住宅街",
+      "setting": "a residential street scattered with cherry petals",
+      "lighting": "day",
+      "poses": [
+        "She walks toward the market, one hand cupping a loose strand of hair, stride long and easy.",
+        "She pauses mid-step to check her phone, weight parked on one hip.",
+        "She stands shaded by a blooming tree, one hand on the strap of her bag."
+      ],
+      "expressions": [
+        "An unhurried, confident street poise.",
+        "A bright everyday smile."
+      ]
+    },
+    {
+      "id": "lounge",
+      "label": "夜间酒店酒廊",
+      "setting": "a night hotel lounge with crystal glasses and amber lamps",
+      "lighting": "night",
+      "poses": [
+        "She stands beside a low lamp, one hand on the back of a velvet chair, her hip pushed toward the light.",
+        "She turns over her bare shoulder toward the room, chin lifted.",
+        "She crosses the lounge mid-stride, gown trailing, heels clicking."
+      ],
+      "expressions": [
+        "A slow, knowing after-dinner gaze.",
+        "A poised, faintly amused smile."
+      ]
+    },
+    {
+      "id": "rq-09",
+      "label": "床头灯卧室",
+      "setting": "a bedroom lit by a warm bedside lamp",
+      "lighting": "night",
+      "poses": [
+        "She half-reclines against the headboard, one knee drawn up, nothing crossing in front of her chest.",
+        "She sits at the vanity removing one earring, her back a long line to the mirror.",
+        "She leans against the doorframe, one shoulder up, waiting."
+      ],
+      "expressions": [
+        "A shy look, cheeks pink.",
+        "A soft, expectant evening smile."
+      ]
+    },
+    {
+      "id": "rq-10",
+      "label": "晚餐后的街道",
+      "setting": "a night street with glowing shop windows",
+      "lighting": "night",
+      "poses": [
+        "She walks arm-in-arm pace ahead, looking back over her shoulder mid-laugh.",
+        "She pauses at a bright window, one hand brushing the glass.",
+        "She waits under a street lamp, weight on one hip, hand in her pocket."
+      ],
+      "expressions": [
+        "A flushed, happy date-night glow.",
+        "A teasing sideways glance."
+      ]
+    },
+    {
+      "id": "sh-01",
+      "label": "春日婚礼会场",
+      "setting": "a spring wedding venue with a flower arch",
+      "lighting": "day",
+      "poses": [
+        "She applauds mid-ceremony, arms lifted wide, chest open to the arch.",
+        "She strolls the lawn holding champagne, hips easy.",
+        "She poses for the guest photo, hand lightly on the railing."
+      ],
+      "expressions": [
+        "A touched wedding-day sparkle.",
+        "A graceful well-wisher smile."
+      ]
+    },
+    {
+      "id": "sh-02",
+      "label": "餐厅私人包间",
+      "setting": "a private dining room with string lights and classmates",
+      "lighting": "night",
+      "poses": [
+        "She stands mid-toast, glass raised high, back arched with pride.",
+        "She leans over the table laughing at an old story, one hip against it.",
+        "She catches up hands-around-her-glass, chin tilted."
+      ],
+      "expressions": [
+        "A triumphant reunion glow.",
+        "A warm, nostalgic laugh."
+      ]
+    },
+    {
+      "id": "ss-01",
+      "label": "暴雨门廊",
+      "setting": "a rain-soaked porch with a laundry basket",
+      "lighting": "day",
+      "poses": [
+        "She stands on the porch wringing rain from her hem, elbows wide.",
+        "She dashes the last steps with her laundry basket at her hip, mid-stride.",
+        "She leans on the doorframe catching her breath, hair dripping."
+      ],
+      "expressions": [
+        "A soaked, helpless laugh.",
+        "A rain-dashed squint."
+      ]
+    },
+    {
+      "id": "ss-02",
+      "label": "喷水花园",
+      "setting": "a garden with a sprinkler soaking the laundry line",
+      "lighting": "day",
+      "poses": [
+        "She hugs the wet laundry bundle at her waist, shoulders back.",
+        "She turns away from the sprinkler arc, wet hair swinging.",
+        "She wrings the sweater's hem with both hands, elbows out."
+      ],
+      "expressions": [
+        "A surprised garden giggle.",
+        "A soggy, resigned grin."
+      ]
+    },
+    {
+      "id": "ss-03",
+      "label": "傍晚喷泉广场",
+      "setting": "a plaza fountain casting spray in the evening wind",
+      "lighting": "dusk",
+      "poses": [
+        "She steps back from the spray laughing, wet skirt swinging heavy.",
+        "She lifts the soaked hem two-fingered off her thighs, mid-step.",
+        "She stands in the mist rainbow with arms out, chin up."
+      ],
+      "expressions": [
+        "A plaza-fountain delight.",
+        "A misted, evening glow."
+      ]
+    },
+    {
+      "id": "ss-04",
+      "label": "后院水球场景",
+      "setting": "a backyard with burst water balloons",
+      "lighting": "day",
+      "poses": [
+        "She retaliates mid-throw, one arm cocked back with a balloon.",
+        "She surrenders hands-up, dripping, laughing.",
+        "She wrings her tee hem away from her shorts, hip cocked."
+      ],
+      "expressions": [
+        "A full water-war grin.",
+        "A soaked, out-of-breath laugh."
+      ]
+    },
+    {
+      "id": "ss-05",
+      "label": "雨中办公楼入口",
+      "setting": "a rainy office entrance at morning rush",
+      "lighting": "day",
+      "poses": [
+        "She shakes out her umbrella in the lobby, arms up, water arcing off.",
+        "She stands at the elevators wringing her hair, one heel popped.",
+        "She hangs the soaked blazer over her arm, checking her phone dry."
+      ],
+      "expressions": [
+        "A rueful Monday-storm smile.",
+        "A soaked commuter's calm."
+      ]
+    },
+    {
+      "id": "yq-01",
+      "label": "暮色露天温泉",
+      "setting": "an open-air onsen with steam above dark rocks",
+      "lighting": "dusk",
+      "poses": [
+        "She stands at the water's edge testing the temperature with one toe, arms relaxed at her sides.",
+        "She walks the flat rocks toward the bath, holding both towel ends behind her waist.",
+        "She kneels on the deck wringing her wet hair, back curved to the steam."
+      ],
+      "expressions": [
+        "A steam-flushed dazed softness.",
+        "A relaxed, slightly shy smile."
+      ]
+    },
+    {
+      "id": "yq-02",
+      "label": "晴晨卧室",
+      "setting": "a morning bedroom with sun stripes across the bed",
+      "lighting": "day",
+      "poses": [
+        "She kneels on the bed stretching awake, arms overhead, sunlight catching her hair.",
+        "She sits cross-legged folding small laundry, leaning on one hand.",
+        "She stands on tiptoe reaching the top shelf of the wardrobe, shirt hem rising."
+      ],
+      "expressions": [
+        "A freshly-woken, unguarded smile.",
+        "Bright mischievous morning energy."
+      ]
+    },
+    {
+      "id": "yq-03",
+      "label": "周末电视客厅",
+      "setting": "a living room with snacks on the table and the TV on",
+      "lighting": "day",
+      "poses": [
+        "She lies on her stomach across the rug, ankles crossed and kicked up, chin propped on her hands.",
+        "She sits cross-legged with a snack bowl, leaning toward the screen.",
+        "She sprawls sideways into the sofa corner, one arm over her head."
+      ],
+      "expressions": [
+        "Giggly weekend relaxation.",
+        "A lazy absorbed stare at the screen."
+      ]
+    },
+    {
+      "id": "yq-04",
+      "label": "湿沙海滩",
+      "setting": "a summer beach with late daylight on wet sand",
+      "lighting": "dusk",
+      "poses": [
+        "She walks out of the surf wringing salt water from her hair, hips leading.",
+        "She stands shin-deep looking down the coastline, one hand shading her eyes.",
+        "She kneels smoothing a towel flat on the sand, torso in profile."
+      ],
+      "expressions": [
+        "A sun-squinting open laugh.",
+        "A salt-tousled, wind-blown calm."
+      ]
+    },
+    {
+      "id": "yq-05",
+      "label": "镜前阁楼",
+      "setting": "a loft with a tall full-length mirror",
+      "lighting": "day",
+      "poses": [
+        "She turns before the mirror checking her back profile, chin over her shoulder.",
+        "She adjusts a strap at her shoulder, weight on one leg, hip flared.",
+        "She leans on the mirror frame with both arms, chest forward."
+      ],
+      "expressions": [
+        "A self-satisfied little smirk.",
+        "A curious tilt of her head."
+      ]
+    },
+    {
+      "id": "yq-06",
+      "label": "日光瑜伽角",
+      "setting": "a sunlit apartment with a yoga mat and water bottle",
+      "lighting": "day",
+      "poses": [
+        "She holds a downward dog, hips high, heels reaching the mat.",
+        "She balances in tree pose, palms together just below her chest.",
+        "She sits in a deep hip stretch, one leg folded, spine long."
+      ],
+      "expressions": [
+        "A flushed, effortful focus.",
+        "Serene closed-eye breathing."
+      ]
+    },
+    {
+      "id": "yq-07",
+      "label": "周末家庭书房",
+      "setting": "a home study lined with bookshelves",
+      "lighting": "day",
+      "poses": [
+        "She leans against the bookshelf mid-thought, one finger on her lip.",
+        "She stands tidying a shelf on tiptoe, skirt swaying.",
+        "She sits on the desk edge, one leg crossed, book in hand."
+      ],
+      "expressions": [
+        "A playful nostalgic pout.",
+        "A bright bookish smile."
+      ]
+    },
+    {
+      "id": "terminal",
+      "label": "清晨机场廊桥",
+      "setting": "an airport jet bridge with cabin lights and a crew van below",
+      "lighting": "day",
+      "poses": [
+        "She stands mid-turn at the cabin door with one hand on the frame, a few strands of hair stirring in the bridge draft.",
+        "She pulls her rolling case beside her, hips swaying in stride.",
+        "She waits at the crew van with her case, weight parked on one hip, checking her watch."
+      ],
+      "expressions": [
+        "A polite, tired smile.",
+        "A pre-flight checklist calm."
+      ]
+    },
+    {
+      "id": "zy-02",
+      "label": "社区警务站",
+      "setting": "a police box with bicycles parked outside",
+      "lighting": "day",
+      "poses": [
+        "She adjusts her duty belt at her hips with both hands, elbows wide.",
+        "She writes in a patrol log propped on the koban counter, leaning in.",
+        "She stands at the doorway giving directions to a citizen, hand gesturing."
+      ],
+      "expressions": [
+        "A firm, public-service neutral.",
+        "An off-duty softness breaking through."
+      ]
+    },
+    {
+      "id": "zy-03",
+      "label": "大学教职员办公室",
+      "setting": "a faculty office with books and a chalk-marked desk",
+      "lighting": "day",
+      "poses": [
+        "She leans over the desk pointing at a paper, one hand flat beside it.",
+        "She sits on the desk edge, one leg crossed, holding a folder.",
+        "She stands at the white board mid-sentence, marker raised."
+      ],
+      "expressions": [
+        "A patient, office-hours smile.",
+        "A caught-mid-thought marker tap."
+      ]
+    },
+    {
+      "id": "zy-04",
+      "label": "小型诊所",
+      "setting": "a clinic with a stethoscope and a blood-pressure cuff",
+      "lighting": "day",
+      "poses": [
+        "She reads a chart with one arm folded under her elbow, hip cocked.",
+        "She sits on the rolling stool wheeling toward the desk, one foot pushing off.",
+        "She hangs the stethoscope around her neck, both arms up."
+      ],
+      "expressions": [
+        "A composed bedside-manner warmth.",
+        "A focused chart-reading squint."
+      ]
+    },
+    {
+      "id": "zy-05",
+      "label": "暮色高层办公室",
+      "setting": "a high-floor office overlooking the city at dusk",
+      "lighting": "dusk",
+      "poses": [
+        "She stands at the window holding a tablet, weight on one hip.",
+        "She takes dictation seated cross-legged on the executive chair, pad on her knee.",
+        "She crosses the office mid-stride with a coffee tray, silhouette in the window light."
+      ],
+      "expressions": [
+        "A sharp executive-assistant poise.",
+        "An end-of-day private smile."
+      ]
+    },
+    {
+      "id": "zy-06",
+      "label": "街角咖啡店",
+      "setting": "a café espresso bar with steam and chalk menus",
+      "lighting": "day",
+      "poses": [
+        "She leans over the counter handing a cup across, elbows planted.",
+        "She steams milk, one hand on the pitcher, hip resting on the bar.",
+        "She chalks the day's menu, arm raised, on tiptoe."
+      ],
+      "expressions": [
+        "A bright order-up smile.",
+        "A quiet mid-shift hum."
+      ]
+    },
+    {
+      "id": "office-lobby",
+      "label": "办公楼门厅",
+      "setting": "a glass office lobby with a reception desk and bench",
+      "lighting": "day",
+      "poses": [
+        "She walks past the reception desk with her arms relaxed.",
+        "She pauses by the bench, one foot slightly forward."
+      ],
+      "expressions": [
+        "A small composed smile.",
+        "Her gaze shifts toward the entrance."
+      ]
+    },
+    {
+      "id": "commute-rain",
+      "label": "雨天街边等车",
+      "setting": "a covered bus stop with wet pavement and a route sign",
+      "lighting": "day",
+      "poses": [
+        "She waits inside the shelter with one shoulder turned toward the street.",
+        "She glances down the road, one hand resting near her hip."
+      ],
+      "expressions": [
+        "A patient, attentive look.",
+        "Her eyes lift as the bus approaches."
+      ]
+    },
+    {
+      "id": "aircraft-cabin",
+      "label": "客机客舱",
+      "setting": "an aircraft aisle during boarding",
+      "lighting": "day",
+      "poses": [
+        "She stands at the front of the aisle, one palm open in welcome.",
+        "She turns toward a row of seats with one hand on a seatback."
+      ],
+      "expressions": [
+        "A professional welcoming smile.",
+        "A calm, attentive expression."
+      ]
+    },
+    {
+      "id": "crew-lounge",
+      "label": "机组候车区",
+      "setting": "an airport crew waiting area with a bench and glazed doors",
+      "lighting": "day",
+      "poses": [
+        "She pauses by the glass doors with one shoulder toward the curb.",
+        "She sits at the end of the bench, her knees angled toward the aisle."
+      ],
+      "expressions": [
+        "A relaxed half smile.",
+        "She watches the curb attentively."
+      ]
+    },
+    {
+      "id": "campus-classroom",
+      "label": "大学教室讲台",
+      "setting": "a classroom with a lectern and chalkboard",
+      "lighting": "day",
+      "poses": [
+        "She stands beside the lectern with her left hand resting on its edge.",
+        "She turns from the chalkboard, one shoulder leading."
+      ],
+      "expressions": [
+        "An engaged teaching expression.",
+        "A brief encouraging smile."
+      ]
+    },
+    {
+      "id": "campus-library",
+      "label": "大学图书馆阅览区",
+      "setting": "a reading room with bookshelves and a study table",
+      "lighting": "day",
+      "poses": [
+        "She turns a page with her right hand at the end of the study table.",
+        "She walks along the shelves with a closed book at her side."
+      ],
+      "expressions": [
+        "A thoughtful look.",
+        "A quiet, focused expression."
+      ]
+    },
+    {
+      "id": "clinic-corridor",
+      "label": "诊所走廊",
+      "setting": "a clinic corridor with consultation doors",
+      "lighting": "day",
+      "poses": [
+        "She walks along the corridor with a chart held at her left side.",
+        "She pauses outside a consultation door, one hand near the handle."
+      ],
+      "expressions": [
+        "A focused professional look.",
+        "A gentle reassuring smile."
+      ]
+    },
+    {
+      "id": "ward-round",
+      "label": "病房查房",
+      "setting": "a hospital room with a bed and privacy screen",
+      "lighting": "day",
+      "poses": [
+        "She holds a chart at waist height beside the bed.",
+        "She turns toward the doorway with a pen in her right hand."
+      ],
+      "expressions": [
+        "A calm attentive look.",
+        "A brief reassuring smile."
+      ]
+    },
+    {
+      "id": "cafe-pickup",
+      "label": "咖啡店取餐台",
+      "setting": "a café pickup counter with stacked cups and trays",
+      "lighting": "day",
+      "poses": [
+        "She sets a small tray on the counter with one hand under each end.",
+        "She slides a paper cup toward the counter edge with her right hand."
+      ],
+      "expressions": [
+        "A quick welcoming smile.",
+        "A focused, friendly look."
+      ]
+    },
+    {
+      "id": "cafe-closing",
+      "label": "打烊后的咖啡店门口",
+      "setting": "a closed café with stacked chairs and light at the door",
+      "lighting": "night",
+      "poses": [
+        "She rests her left hand on the doorframe and turns back into the café.",
+        "She steps onto the pavement, her near shoulder still turned toward the door."
+      ],
+      "expressions": [
+        "A small relieved smile.",
+        "A quiet end-of-shift expression."
+      ]
+    },
+    {
+      "id": "inn-guest-corridor",
+      "label": "旅馆客房走廊",
+      "setting": "an inn corridor with sliding doors and paper lamps",
+      "lighting": "dusk",
+      "poses": [
+        "She rests her left hand on the sliding-door frame.",
+        "She pauses with her shoulders turned toward the guest rooms."
+      ],
+      "expressions": [
+        "A composed welcoming smile.",
+        "A calm, attentive look."
+      ]
+    },
+    {
+      "id": "inn-courtyard",
+      "label": "旅馆内院",
+      "setting": "an inn courtyard with stepping stones and a veranda",
+      "lighting": "day",
+      "poses": [
+        "She stands on the veranda, her hands lightly joined at her waist.",
+        "She takes a short step along the courtyard path."
+      ],
+      "expressions": [
+        "A restrained warm smile.",
+        "A relaxed, attentive expression."
+      ]
+    },
+    {
+      "id": "izakaya-entrance",
+      "label": "居酒屋门口",
+      "setting": "an izakaya doorway with a short noren curtain",
+      "lighting": "night",
+      "poses": [
+        "She holds one edge of the noren aside with her left hand.",
+        "She turns at the threshold with her arms relaxed."
+      ],
+      "expressions": [
+        "A lively welcoming smile.",
+        "A relaxed, familiar look."
+      ]
+    },
+    {
+      "id": "izakaya-booth",
+      "label": "居酒屋包间",
+      "setting": "an izakaya booth with a set table and warm wall lamps",
+      "lighting": "night",
+      "poses": [
+        "She sets a small tray at the end of the table.",
+        "She stands beside the booth with her right hand on the table edge."
+      ],
+      "expressions": [
+        "A warm, attentive expression.",
+        "A small conversational smile."
+      ]
+    },
+    {
+      "id": "bar-booth",
+      "label": "酒吧卡座区",
+      "setting": "a bar with upholstered booths and low table lamps",
+      "lighting": "night",
+      "poses": [
+        "She stands at the aisle end of a booth, one hand at her side.",
+        "She walks between the booths with a small menu at her left hip."
+      ],
+      "expressions": [
+        "A composed half smile.",
+        "A calm, observant look."
+      ]
+    },
+    {
+      "id": "bar-host-stand",
+      "label": "酒吧迎宾台",
+      "setting": "a bar entrance with a host stand and lit corridor",
+      "lighting": "night",
+      "poses": [
+        "She rests her fingertips on the edge of the host stand.",
+        "She looks back down the corridor with one shoulder turned."
+      ],
+      "expressions": [
+        "A poised welcome.",
+        "A brief professional smile."
+      ]
+    },
+    {
+      "id": "community-square",
+      "label": "社区广场巡查",
+      "setting": "a neighborhood square with benches and a path",
+      "lighting": "day",
+      "poses": [
+        "She walks beside the benches with a relaxed upright posture.",
+        "She pauses along the path, turning her head toward the square."
+      ],
+      "expressions": [
+        "A steady attentive look.",
+        "An approachable, composed expression."
+      ]
+    },
+    {
+      "id": "station-entrance",
+      "label": "警务站门口",
+      "setting": "a community station with glass doors and steps",
+      "lighting": "day",
+      "poses": [
+        "She stands beside the entrance with her arms at her sides.",
+        "She steps down from the doorway, looking toward the path."
+      ],
+      "expressions": [
+        "A neutral professional look.",
+        "A small reassuring smile."
+      ]
+    },
+    {
+      "id": "office-reception",
+      "label": "办公室接待区",
+      "setting": "an office reception with frosted glass and a bench",
+      "lighting": "day",
+      "poses": [
+        "She stands beside the reception counter holding a folder at her side.",
+        "She turns toward the guest bench with an open palm."
+      ],
+      "expressions": [
+        "A crisp professional smile.",
+        "A quietly attentive expression."
+      ]
+    },
+    {
+      "id": "meeting-room",
+      "label": "会议室",
+      "setting": "a glass meeting room with a long table",
+      "lighting": "day",
+      "poses": [
+        "She sets a closed folder on the near end of the table.",
+        "She stands beside a chair with one hand resting on its back."
+      ],
+      "expressions": [
+        "A focused expression.",
+        "A small composed smile."
+      ]
+    },
+    {
+      "id": "home-laundry",
+      "label": "家中洗衣角",
+      "setting": "a utility alcove with a laundry basket and counter",
+      "lighting": "day",
+      "poses": [
+        "She lifts a folded towel from the counter with both hands.",
+        "She turns from the laundry basket, one shoulder angled toward the viewer."
+      ],
+      "expressions": [
+        "A relaxed domestic smile.",
+        "A softly focused look."
+      ]
+    },
+    {
+      "id": "home-dining",
+      "label": "家中餐桌边",
+      "setting": "a dining nook with a wood table and side window",
+      "lighting": "day",
+      "poses": [
+        "She pulls a chair back with her right hand.",
+        "She rests her left hand on the tabletop with one hip turned toward the chair."
+      ],
+      "expressions": [
+        "A quiet natural smile.",
+        "A gently attentive look."
+      ]
+    },
+    {
+      "id": "home-reading",
+      "label": "家中阅读角",
+      "setting": "a reading corner with an armchair and bookshelf",
+      "lighting": "day",
+      "poses": [
+        "She sits with an open book resting on her lap.",
+        "She stands beside the chair and folds one hand over the book cover."
+      ],
+      "expressions": [
+        "A soft absorbed expression.",
+        "She looks up with a small smile."
+      ]
+    },
+    {
+      "id": "neighborhood-bakery",
+      "label": "街角面包店外",
+      "setting": "a bakery entrance with an open door and display",
+      "lighting": "day",
+      "poses": [
+        "She takes a short step from the doorway with her arms relaxed.",
+        "She pauses by the display window with her near shoulder turned."
+      ],
+      "expressions": [
+        "A relaxed street-candid smile.",
+        "A curious glance through the glass."
+      ]
+    },
+    {
+      "id": "garden-path",
+      "label": "社区花园步道",
+      "setting": "a garden path with a low rail and planting beds",
+      "lighting": "day",
+      "poses": [
+        "She walks along the path with one arm swinging slightly.",
+        "She rests one hand on the railing and turns toward the path."
+      ],
+      "expressions": [
+        "An easy outdoor smile.",
+        "A relaxed, thoughtful expression."
+      ]
+    },
+    {
+      "id": "hotel-banquet",
+      "label": "酒店宴会厅",
+      "setting": "a hotel banquet hall with pendant lights and laid tables",
+      "lighting": "night",
+      "poses": [
+        "She walks past the end of a table with her shoulders relaxed.",
+        "She pauses beside a chair with her near shoulder turned."
+      ],
+      "expressions": [
+        "A poised evening smile.",
+        "A calm, social expression."
+      ]
+    },
+    {
+      "id": "hotel-foyer",
+      "label": "酒店晚宴前厅",
+      "setting": "a hotel foyer with wall sconces and a stair rail",
+      "lighting": "night",
+      "poses": [
+        "She pauses at the bottom of the staircase, one hand near the rail.",
+        "She turns at the foyer entrance with one foot slightly forward."
+      ],
+      "expressions": [
+        "A graceful half smile.",
+        "A composed, attentive look."
+      ]
+    },
+    {
+      "id": "greenhouse-walk",
+      "label": "植物温室",
+      "setting": "a greenhouse aisle with a watering can and a plant label in focus",
+      "poses": [
+        "She cups a fallen leaf in her left palm.",
+        "She carries a small basket at her right side.",
+        "She rests one forearm on the near railing."
+      ],
+      "expressions": [
+        "A gentle, small smile.",
+        "A relaxed expression, with her gaze off camera."
+      ],
+      "lighting": "day",
+      "_imgprompt": {
+        "environment": [
+          "greenhouse"
+        ],
+        "actions": [
+          "holding_leaf",
+          "holding_basket",
+          "leaning_on_object"
+        ],
+        "expressions": [
+          "kind_smile",
+          "peaceful"
+        ]
+      },
+      "visibleText": true
+    },
+    {
+      "id": "gallery-visit",
+      "label": "美术馆走廊",
+      "setting": "an art gallery corridor with a wall label and the bench edge in focus",
+      "poses": [
+        "She turns a printed card with her left hand.",
+        "She lowers her glasses in one hand.",
+        "She turns her head back toward the display."
+      ],
+      "expressions": [
+        "A focused look, eyes lowered.",
+        "A quiet look with her gaze drifting to the side."
+      ],
+      "lighting": "day",
+      "_imgprompt": {
+        "environment": [
+          "art gallery"
+        ],
+        "actions": [
+          "holding_card",
+          "holding_eyewear",
+          "looking_back"
+        ],
+        "expressions": [
+          "serious",
+          "serene"
+        ]
+      },
+      "visibleText": true
+    },
+    {
+      "id": "museum-textiles",
+      "label": "博物馆织物展厅",
+      "setting": "a textile gallery with a framed fabric panel and a bench in focus",
+      "poses": [
+        "She turns a printed card with her left hand.",
+        "She lowers her glasses in one hand.",
+        "She steadies a bag at her hip."
+      ],
+      "expressions": [
+        "A quiet look with her gaze drifting to the side.",
+        "A small natural smile."
+      ],
+      "lighting": "day",
+      "_imgprompt": {
+        "environment": [
+          "museum"
+        ],
+        "actions": [
+          "holding_card",
+          "holding_eyewear",
+          "holding_bag"
+        ],
+        "expressions": [
+          "serene",
+          "smile"
+        ]
+      }
+    },
+    {
+      "id": "station-platform",
+      "label": "火车站站台",
+      "setting": "a covered train platform with puddles at the edge and a timetable in focus",
+      "poses": [
+        "She lowers her phone to waist level.",
+        "She steadies a bag at her hip.",
+        "She carries a folded umbrella at her right side."
+      ],
+      "expressions": [
+        "A focused look, eyes lowered.",
+        "A quiet look with her gaze drifting to the side."
+      ],
+      "lighting": "day",
+      "_imgprompt": {
+        "environment": [
+          "train station"
+        ],
+        "actions": [
+          "holding_phone",
+          "holding_bag",
+          "holding_umbrella"
+        ],
+        "expressions": [
+          "serious",
+          "serene"
+        ]
+      },
+      "visibleText": true
+    },
+    {
+      "id": "market-stall",
+      "label": "街边市集摊位",
+      "setting": "a market stall with a fruit crate and paper price tag in focus",
+      "poses": [
+        "She carries a small basket at her right side.",
+        "She reaches toward the front crate with her right hand.",
+        "She steadies a bag at her hip."
+      ],
+      "expressions": [
+        "Her expression brightens in mid-motion.",
+        "A focused look, eyes lowered."
+      ],
+      "lighting": "day",
+      "_imgprompt": {
+        "environment": [
+          "market stall"
+        ],
+        "actions": [
+          "holding_basket",
+          "shopping",
+          "holding_bag"
+        ],
+        "expressions": [
+          "cheerful",
+          "serious"
+        ]
+      },
+      "visibleText": true
+    },
+    {
+      "id": "after-hours-aquarium",
+      "label": "蓝光水族馆",
+      "setting": "a dim aquarium walkway with blue tank reflections on the floor",
+      "poses": [
+        "She rests a shoulder lightly against the glass.",
+        "She lowers her phone to waist level.",
+        "She tucks a strand behind her right ear."
+      ],
+      "expressions": [
+        "Her eyes widen briefly as her gaze lifts.",
+        "A quiet look with her gaze drifting to the side."
+      ],
+      "lighting": "night",
+      "_imgprompt": {
+        "environment": [
+          "aquarium"
+        ],
+        "actions": [
+          "against_glass",
+          "holding_phone",
+          "hair_tucking"
+        ],
+        "expressions": [
+          "surprised",
+          "serene"
+        ]
+      }
+    },
+    {
+      "id": "warm-theater-foyer",
+      "label": "剧院门厅",
+      "setting": "a theater foyer with velvet drapes, amber wall lamps and a polished rail",
+      "poses": [
+        "She turns a printed card with her left hand.",
+        "She steadies a bouquet against her left hip.",
+        "She rests one forearm on the near railing."
+      ],
+      "expressions": [
+        "A gentle, small smile.",
+        "A quiet look with her gaze drifting to the side."
+      ],
+      "lighting": "night",
+      "_imgprompt": {
+        "environment": [
+          "theater"
+        ],
+        "actions": [
+          "holding_card",
+          "holding_bouquet",
+          "leaning_on_object"
+        ],
+        "expressions": [
+          "kind_smile",
+          "serene"
+        ]
+      }
+    },
+    {
+      "id": "festival-wheel",
+      "label": "摩天轮广场",
+      "setting": "a plaza beneath a ferris wheel, colored bulbs reflected in damp pavement",
+      "poses": [
+        "She steadies a compact camera by its strap.",
+        "She holds a chilled can at waist height.",
+        "She takes a short step beside the path."
+      ],
+      "expressions": [
+        "She glances aside with a quiet laugh.",
+        "Her eyes lift with an alert, eager expression."
+      ],
+      "lighting": "night",
+      "_imgprompt": {
+        "environment": [
+          "ferris wheel"
+        ],
+        "actions": [
+          "holding_camera",
+          "holding_can",
+          "walking"
+        ],
+        "expressions": [
+          "giggling",
+          "excited"
+        ]
+      }
+    },
+    {
+      "id": "riverside-bridge",
+      "label": "傍晚河桥",
+      "setting": "a riverside bridge with a dark railing and glints on the water below",
+      "poses": [
+        "She rests one forearm on the near railing.",
+        "She steadies a bag at her hip.",
+        "She takes a short step beside the path."
+      ],
+      "expressions": [
+        "A relaxed expression, with her gaze off camera.",
+        "A quiet look with her gaze drifting to the side."
+      ],
+      "lighting": "night",
+      "_imgprompt": {
+        "environment": [
+          "bridge"
+        ],
+        "actions": [
+          "leaning_on_object",
+          "holding_bag",
+          "walking"
+        ],
+        "expressions": [
+          "peaceful",
+          "serene"
+        ]
+      }
+    },
+    {
+      "id": "harbor-walk",
+      "label": "港口木栈道",
+      "setting": "a harbor boardwalk with mooring ropes and reflections between the boats",
+      "poses": [
+        "She steadies a compact camera by its strap.",
+        "She steadies a bag at her hip.",
+        "She tucks a strand behind her right ear."
+      ],
+      "expressions": [
+        "A quiet look with her gaze drifting to the side.",
+        "A relaxed expression, with her gaze off camera."
+      ],
+      "lighting": "night",
+      "_imgprompt": {
+        "environment": [
+          "harbor"
+        ],
+        "actions": [
+          "holding_camera",
+          "holding_bag",
+          "hair_tucking"
+        ],
+        "expressions": [
+          "serene",
+          "peaceful"
+        ]
+      }
+    },
+    {
+      "id": "evening-fountain",
+      "label": "喷泉台阶",
+      "setting": "fountain steps with droplets along a reflective stone rim",
+      "poses": [
+        "She turns a single flower between her fingers.",
+        "She steadies a bouquet against her left hip.",
+        "She takes a short step beside the path."
+      ],
+      "expressions": [
+        "A small natural smile.",
+        "Her eyes widen briefly as her gaze lifts."
+      ],
+      "lighting": "night",
+      "_imgprompt": {
+        "environment": [
+          "fountain"
+        ],
+        "actions": [
+          "holding_flower",
+          "holding_bouquet",
+          "walking"
+        ],
+        "expressions": [
+          "smile",
+          "surprised"
+        ]
+      }
+    },
+    {
+      "id": "library-window-table",
+      "label": "图书馆窗边桌",
+      "setting": "a library window table with an open book and pencil in focus",
+      "poses": [
+        "She supports the open book with her left hand.",
+        "She looks down and turns a page.",
+        "She makes a short note with her right hand."
+      ],
+      "expressions": [
+        "A focused look, eyes lowered.",
+        "A quiet look with her gaze drifting to the side."
+      ],
+      "lighting": "day",
+      "_imgprompt": {
+        "environment": [
+          "library"
+        ],
+        "actions": [
+          "holding_book",
+          "reading",
+          "writing"
+        ],
+        "expressions": [
+          "serious",
+          "serene"
+        ]
+      }
+    },
+    {
+      "id": "by-street-lamp",
+      "label": "夜街路灯下",
+      "setting": "a narrow street with one lamp and blue reflections in shallow puddles",
+      "poses": [
+        "She steadies a bag at her hip.",
+        "She tucks a strand behind her right ear.",
+        "She holds a chilled can at waist height."
+      ],
+      "expressions": [
+        "A quiet look with her gaze drifting to the side.",
+        "One corner of her mouth lifts as she looks aside."
+      ],
+      "lighting": "night",
+      "_imgprompt": {
+        "environment": [
+          "street lamp"
+        ],
+        "actions": [
+          "holding_bag",
+          "hair_tucking",
+          "holding_can"
+        ],
+        "expressions": [
+          "serene",
+          "smirk"
+        ]
+      }
+    },
+    {
+      "id": "workshop-table",
+      "label": "手作工作室",
+      "setting": "a workshop table with a pencil, ruler and fabric offcuts in focus",
+      "poses": [
+        "She holds a pencil above her open notes.",
+        "She makes a short note with her right hand.",
+        "She turns a printed card with her left hand."
+      ],
+      "expressions": [
+        "A focused look, eyes lowered.",
+        "A small natural smile."
+      ],
+      "lighting": "day",
+      "_imgprompt": {
+        "environment": [
+          "workshop"
+        ],
+        "actions": [
+          "holding_pen",
+          "writing",
+          "holding_card"
+        ],
+        "expressions": [
+          "serious",
+          "smile"
+        ]
+      }
+    },
+    {
+      "id": "convenience-store-run",
+      "label": "便利店冰柜前",
+      "setting": "an aisle with a cold can and a shelf price tag in focus by the cooler",
+      "poses": [
+        "She holds a chilled can at waist height.",
+        "She carries a small basket at her right side.",
+        "She reaches toward the front row with one hand."
+      ],
+      "expressions": [
+        "A small natural smile.",
+        "A focused look, eyes lowered."
+      ],
+      "lighting": "day",
+      "_imgprompt": {
+        "environment": [
+          "convenience store"
+        ],
+        "actions": [
+          "holding_can",
+          "holding_basket",
+          "reaching"
+        ],
+        "expressions": [
+          "smile",
+          "serious"
+        ]
+      },
+      "visibleText": true
+    },
+    {
+      "id": "art-room-sketch",
+      "label": "画室素描台",
+      "setting": "an art room with a sketchbook and pencil in focus at the table edge",
+      "poses": [
+        "She holds a pencil above her open notes.",
+        "She makes a short note with her right hand.",
+        "She lowers her glasses in one hand."
+      ],
+      "expressions": [
+        "A focused look, eyes lowered.",
+        "A gentle, small smile."
+      ],
+      "lighting": "day",
+      "_imgprompt": {
+        "environment": [
+          "art room"
+        ],
+        "actions": [
+          "holding_pen",
+          "writing",
+          "holding_eyewear"
+        ],
+        "expressions": [
+          "serious",
+          "kind_smile"
+        ]
+      }
+    },
+    {
+      "id": "cafe-side-door",
+      "label": "咖啡馆侧门",
+      "setting": "a café side door with a menu card and folded napkins in focus",
+      "poses": [
+        "She balances a small tray at waist height.",
+        "She sets a cup down with her right hand.",
+        "She turns a printed card with her left hand."
+      ],
+      "expressions": [
+        "A gentle, small smile.",
+        "A focused look, eyes lowered."
+      ],
+      "lighting": "day",
+      "_imgprompt": {
+        "environment": [
+          "cafe"
+        ],
+        "actions": [
+          "holding_tray",
+          "holding_cup",
+          "holding_card"
+        ],
+        "expressions": [
+          "kind_smile",
+          "serious"
+        ]
+      },
+      "visibleText": true
+    },
+    {
+      "id": "botanical-path",
+      "label": "植物园步道",
+      "setting": "a botanical garden path with two labeled planters and a low rail in focus",
+      "poses": [
+        "She cups a fallen leaf in her left palm.",
+        "She turns a single flower between her fingers.",
+        "She takes a short step beside the path."
+      ],
+      "expressions": [
+        "Her expression brightens in mid-motion.",
+        "A relaxed expression, with her gaze off camera."
+      ],
+      "lighting": "day",
+      "_imgprompt": {
+        "environment": [
+          "botanical garden"
+        ],
+        "actions": [
+          "holding_leaf",
+          "holding_flower",
+          "walking"
+        ],
+        "expressions": [
+          "cheerful",
+          "peaceful"
+        ]
+      },
+      "visibleText": true
+    }
+  ],
+  "lighting": {
+    "day": [
+      "Soft front daylight, a cool shadow beneath her chin.",
+      "Warm upper-left daylight, cool shadows, a lit shoulder edge.",
+      "Side daylight, soft shadows, a pale edge on her arm.",
+      "Even daylight with a soft, pale edge along her outline.",
+      "Soft frontal daylight and a shadow below her chin.",
+      "High side daylight with cool shadows along her arm.",
+      "Pale reflected daylight lifts the shadows on her face."
+    ],
+    "dusk": [
+      "Low golden side light, long shadows, a warm shoulder rim.",
+      "Golden backlight with a warm rim on her hair.",
+      "Cool dusk light with a warm edge along her outline.",
+      "Low golden light across the scene, soft long shadows.",
+      "Warm low side light with cool fill and soft shadows.",
+      "Pale gold backlight on her hair, blue fill on her face.",
+      "Soft peach side light fading into violet shadows."
+    ],
+    "night": [
+      "Warm side lamp light, deep soft shadows, a thin shoulder rim.",
+      "Amber light pools against cool shadows along her hair.",
+      "Cool evening light, warm side glow, a thin rim.",
+      "Soft lamp backlight, warm fill, a lit edge on her arm.",
+      "Cool ambient light and a warm cheek highlight.",
+      "Soft side light, cool shadows across the far cheek.",
+      "Muted blue bounce light and a thin warm hair rim."
+    ]
+  },
+  "framings": [
+    {
+      "text": "Full-body framing."
+    },
+    {
+      "text": "Cowboy shot."
+    }
+  ],
+  "tierLabels": {
+    "露": "露肤档",
+    "半": "半遮档",
+    "包": "包裹档"
+  },
+  "accessories": [
+    "a pair of thin silver-framed glasses",
+    "a small beauty mark beneath one eye",
+    "subtle dimples at her cheeks",
+    "a delicate pendant necklace",
+    "a slim velvet hair ribbon",
+    "a pair of small pearl stud earrings",
+    "a thin black choker",
+    "a dainty gold bracelet",
+    "neatly manicured nails",
+    "a single hair clip pinning back one side",
+    "soft winged eyeliner",
+    "a small mole at the corner of her lip",
+    "a light silk scarf tied at her neck",
+    "a delicate anklet",
+    "a thin headband pushing back her hair"
+  ],
+  "closers": [
+    "Simplified background shapes with muted colors.",
+    "Quiet background colors and clean silhouettes."
+  ],
+  "presetTrigger": "sagging breasts, breasts apart",
+  "_wardrobeExamples": {
+    "rq-01": [
+      {
+        "level": "露",
+        "name": "家常针织",
+        "text": "a cream ribbed knit cardigan fastened at one hem button, its deep V open to her sternum, sleeves pushed up"
+      },
+      {
+        "level": "半",
+        "name": "家常针织",
+        "text": "a pale-grey boat-neck wool sweater tucked into a linen skirt waistband, one shoulder slipping out"
+      },
+      {
+        "level": "包",
+        "name": "家常针织",
+        "text": "an oatmeal cashmere turtleneck with ribbed sleeves, an ankle skirt and a thin leather belt"
+      },
+      {
+        "level": "露",
+        "name": "围裙家务",
+        "text": "a white cotton shirt buttoned at its two middle buttons, knotted bare at her waist, a flax apron under her bust"
+      },
+      {
+        "level": "半",
+        "name": "围裙家务",
+        "text": "a faded blue linen smock worn open over a white camisole, a navy gingham apron knotted at her hips"
+      },
+      {
+        "level": "包",
+        "name": "围裙家务",
+        "text": "a brick-red cotton house dress with three-quarter sleeves, apron tied square, a wooden spoon in its pocket"
+      },
+      {
+        "level": "露",
+        "name": "家居便装",
+        "text": "a dusty-pink ribbed camisole with matching cotton shorts, one strap slipped down her arm"
+      },
+      {
+        "level": "半",
+        "name": "家居便装",
+        "text": "a cream cotton slip dress to the knee with one side slit, a thin knit cardigan over it"
+      },
+      {
+        "level": "包",
+        "name": "家居便装",
+        "text": "an off-white cotton dress gathered at her narrowest waist by a cloth tie, a knitted shawl on her arm"
+      },
+      {
+        "level": "露",
+        "name": "家常针织·变体",
+        "text": "a misty blue ribbed cardigan with a single button fastened near the hem"
+      }
+    ],
+    "rq-04": [
+      {
+        "level": "露",
+        "name": "通勤衬衫",
+        "text": "an ivory silk blouse opened three buttons into a deep V, a charcoal pencil skirt slit above the knee"
+      },
+      {
+        "level": "半",
+        "name": "通勤衬衫",
+        "text": "a mist-blue poplin blouse with one button open, sleeves rolled to the elbow, a slate pencil skirt"
+      },
+      {
+        "level": "包",
+        "name": "通勤衬衫",
+        "text": "a cream silk blouse buttoned to the collarbone, a charcoal pencil skirt and a narrow belt"
+      },
+      {
+        "level": "露",
+        "name": "西装外套",
+        "text": "a black blazer hanging off one shoulder over a black lace camisole, straight grey trousers on"
+      },
+      {
+        "level": "半",
+        "name": "西装外套",
+        "text": "a charcoal blazer carried on her forearm, a white tee tucked into black flared trousers"
+      },
+      {
+        "level": "包",
+        "name": "双排扣西装套装",
+        "text": "a fitted navy double-breasted blazer with two rows of horn buttons, straight trousers and low heels"
+      },
+      {
+        "level": "露",
+        "name": "下班后软装",
+        "text": "a pale-apricot knit slip dress on thin straps, hem above the knee, a gathered seam at her hip"
+      },
+      {
+        "level": "半",
+        "name": "下班后软装",
+        "text": "a greige fine-knit dress with matching wide-leg knit trousers, a tie cinching her waist"
+      },
+      {
+        "level": "包",
+        "name": "下班后软装",
+        "text": "a camel cashmere cardigan over a matching base layer and straight trousers, house slippers on"
+      },
+      {
+        "level": "露",
+        "name": "通勤衬衫·变体",
+        "text": "a deep forest-green silk blouse with a thin brooch pinned at the collar"
+      }
+    ],
+    "rq-05": [
+      {
+        "level": "露",
+        "name": "睡裙",
+        "text": "a champagne lace-trimmed satin slip on thin straps, eyelash lace at the bust, a satin robe at her elbows"
+      },
+      {
+        "level": "半",
+        "name": "睡裙",
+        "text": "a dusty-rose silk slip to the knee with its neckline eased open, a thin cotton robe over it"
+      },
+      {
+        "level": "包",
+        "name": "睡裙",
+        "text": "a calf-length cream cotton nightdress with a small frilled collar and long piped sleeves"
+      },
+      {
+        "level": "露",
+        "name": "吊带短裤",
+        "text": "a mist-blue silk camisole with matching satin shorts, one strap fallen onto her arm"
+      },
+      {
+        "level": "半",
+        "name": "吊带短裤",
+        "text": "a grey-white ribbed tank over cotton shorts, its hem left outside the waistband"
+      },
+      {
+        "level": "包",
+        "name": "吊带短裤",
+        "text": "a pale-grey knit camisole with matching cropped knit trousers, a cardigan over it"
+      },
+      {
+        "level": "露",
+        "name": "家居长袖",
+        "text": "a milk-tea fine-knit long-sleeve with two buttons open, matching fitted shorts below"
+      },
+      {
+        "level": "半",
+        "name": "家居长袖",
+        "text": "an oatmeal cotton-linen tunic belted loosely at her waist, matching trousers"
+      },
+      {
+        "level": "包",
+        "name": "家居长袖",
+        "text": "a pale-grey lounge set with long cuffed sleeves and matching long trousers"
+      },
+      {
+        "level": "露",
+        "name": "睡裙·变体",
+        "text": "a pale berry satin slip with small embroidered flowers"
+      }
+    ],
+    "rq-06": [
+      {
+        "level": "露",
+        "name": "运动内衣",
+        "text": "a plum high-support sports bra with matching leggings sitting on her hip bones, midriff bare"
+      },
+      {
+        "level": "半",
+        "name": "运动内衣",
+        "text": "a smoke-grey sports bra under a thin quick-dry tank, with matching capri leggings"
+      },
+      {
+        "level": "包",
+        "name": "运动内衣",
+        "text": "a black-and-grey panelled sports bra with matching leggings, a thin windbreaker over it"
+      },
+      {
+        "level": "露",
+        "name": "背心打结",
+        "text": "a white quick-dry tank knotted at its hem leaving bare waist, graphite leggings below"
+      },
+      {
+        "level": "半",
+        "name": "背心打结",
+        "text": "a pale-grey tank tucked into low-rise leggings, a reflective stripe down one hip"
+      },
+      {
+        "level": "包",
+        "name": "背心打结",
+        "text": "a beige quick-dry top with long raglan sleeves, and matching joggers gathered at the ankle"
+      },
+      {
+        "level": "露",
+        "name": "长袖运动装",
+        "text": "a black long-sleeve quick-dry top with a large back cutout, matching leggings"
+      },
+      {
+        "level": "半",
+        "name": "长袖运动装",
+        "text": "a mist-purple long-sleeve top with matching capris and thumbholes at the cuffs"
+      },
+      {
+        "level": "包",
+        "name": "长袖运动装",
+        "text": "a navy tracksuit with the hood down behind her shoulders, matching trousers"
+      },
+      {
+        "level": "露",
+        "name": "运动内衣·变体",
+        "text": "an olive sports set with a white stripe running down each leg"
+      }
+    ],
+    "rq-07": [
+      {
+        "level": "露",
+        "name": "碎花吊带裙",
+        "text": "a cream daisy-print slip dress with a square neck, back open to her waist dimples, crossed thin straps"
+      },
+      {
+        "level": "半",
+        "name": "碎花裙＋飞行夹克",
+        "text": "a pale-blue floral slip dress to the knee under an open short navy bomber with ribbed cuffs"
+      },
+      {
+        "level": "包",
+        "name": "碎花吊带裙",
+        "text": "a long navy floral dress with short puff sleeves gathered at the cuffs, a waist tie and a canvas tote"
+      },
+      {
+        "level": "露",
+        "name": "衬衫裙",
+        "text": "a white poplin shirt dress opened three buttons, belt half tied, a slit above the knee"
+      },
+      {
+        "level": "半",
+        "name": "衬衫裙",
+        "text": "a pale-khaki shirt dress with sleeves rolled twice, a matching thin belt, knee length"
+      },
+      {
+        "level": "包",
+        "name": "衬衫裙",
+        "text": "an ankle-length mist-blue shirt dress with sleeves rolled to the elbows and a pair of loafers"
+      },
+      {
+        "level": "露",
+        "name": "长袖中长裙",
+        "text": "a wine knit wrap dress, V to her sternum, ties at her hip, hem past the knee"
+      },
+      {
+        "level": "半",
+        "name": "长袖中长裙",
+        "text": "an oatmeal knit midi dress with a small high collar, ribbed cuffs and one side slit"
+      },
+      {
+        "level": "包",
+        "name": "叠穿背带裙",
+        "text": "a rust pinafore dress over an ivory blouse, with piped cuffs, a flared midi hem and flat shoes"
+      },
+      {
+        "level": "露",
+        "name": "碎花吊带裙·变体",
+        "text": "a smoke-pink slip dress with white flowers and small covered buttons"
+      }
+    ],
+    "rq-08": [
+      {
+        "level": "露",
+        "name": "黑缎深V露背长裙",
+        "text": "a black satin floor-length gown, deep V to her sternum, back open to the waist, stiletto heels"
+      },
+      {
+        "level": "半",
+        "name": "祖母绿单肩缎面裙",
+        "text": "an emerald satin gown baring one shoulder, a side slit above the knee"
+      },
+      {
+        "level": "包",
+        "name": "香槟长袖船领礼服",
+        "text": "a champagne satin long-sleeve gown with a boat neck and a pearl-clasp clutch"
+      },
+      {
+        "level": "露",
+        "name": "酒红丝绒抹胸鸡尾酒裙",
+        "text": "a wine velvet cocktail dress, strapless, hem above the knee, long gloves on"
+      },
+      {
+        "level": "半",
+        "name": "黑缎露肩A字鸡尾酒裙",
+        "text": "a black satin cocktail dress with an off-shoulder line and an A-line hem at the knee"
+      },
+      {
+        "level": "包",
+        "name": "藏蓝七分袖鸡尾酒裙",
+        "text": "a navy wool-blend dress with three-quarter sleeves, knee length and pearl studs"
+      },
+      {
+        "level": "露",
+        "name": "银色亮片细肩带裙",
+        "text": "a silver sequin gown on thin straps, one diagonal seam across her waist"
+      },
+      {
+        "level": "半",
+        "name": "淡金帽袖百褶长裙",
+        "text": "a pale-gold pleated gown with cap sleeves and a falling hem"
+      },
+      {
+        "level": "包",
+        "name": "深紫高领长袖礼服",
+        "text": "a deep-purple satin gown with a high neck, long sleeves and a matching satin sash"
+      },
+      {
+        "level": "露",
+        "name": "勃艮第红深V褶边裙",
+        "text": "a burgundy gown with fine pleats edging its deep V-neck"
+      },
+      {
+        "level": "露",
+        "name": "绯红挂脖鱼尾裙",
+        "text": "a scarlet halter mermaid gown with an open back, flared hem and gold cuff"
+      },
+      {
+        "level": "露",
+        "name": "钴蓝单肩斜裁裙",
+        "text": "a cobalt-blue satin one-shoulder gown with a thigh slit and silver sandals"
+      },
+      {
+        "level": "露",
+        "name": "铜金交叉吊带裙",
+        "text": "a copper beaded gown with crossed thin straps, a low open back and a slim clutch"
+      },
+      {
+        "level": "露",
+        "name": "李紫抹胸短礼服",
+        "text": "a plum taffeta strapless cocktail dress with an above-knee tulip skirt and matching heels"
+      },
+      {
+        "level": "露",
+        "name": "墨绿深领垂褶裙",
+        "text": "a jade silk gown with a plunging neckline, diagonal waist drape and pointed black heels"
+      },
+      {
+        "level": "露",
+        "name": "珍珠白露背长裙",
+        "text": "a pearl-white crepe gown with thin straps, an open back and crystal drop earrings"
+      },
+      {
+        "level": "半",
+        "name": "雾蓝披肩礼服",
+        "text": "a powder-blue sweetheart gown with a short organza capelet and a silver clutch"
+      },
+      {
+        "level": "半",
+        "name": "石榴红方领裙",
+        "text": "a pomegranate velvet midi dress with a square neckline and fitted elbow sleeves"
+      },
+      {
+        "level": "半",
+        "name": "青铜不对称鸡尾酒裙",
+        "text": "a bronze crepe cocktail dress with one bare shoulder, a knee hem and an angled gathered seam"
+      },
+      {
+        "level": "半",
+        "name": "淡紫挂脖及踝裙",
+        "text": "a lilac high-halter ankle gown with a covered back and a soft pleated skirt"
+      },
+      {
+        "level": "半",
+        "name": "墨蓝心形中长裙",
+        "text": "an ink-blue sweetheart midi dress with short puff sleeves and a folded satin waistband"
+      },
+      {
+        "level": "半",
+        "name": "珊瑚荷叶袖礼服",
+        "text": "a coral silk gown with a modest V-neck, flutter sleeves and a knee slit"
+      },
+      {
+        "level": "半",
+        "name": "灰绿叠纱中长裙",
+        "text": "a sage sleeveless layered tulle midi with a bateau neckline and pale-gold shoes"
+      },
+      {
+        "level": "包",
+        "name": "海军蓝长袖裹身礼服",
+        "text": "a navy long-sleeve wrap gown with a modest crossover collar and a soft waist knot"
+      },
+      {
+        "level": "包",
+        "name": "深绿立领鱼尾礼服",
+        "text": "a forest-green brocade mermaid gown with a stand collar and tapered long sleeves"
+      },
+      {
+        "level": "包",
+        "name": "灰银双排扣礼服裙",
+        "text": "a silver-gray double-breasted tuxedo midi dress with full sleeves and covered buttons"
+      },
+      {
+        "level": "包",
+        "name": "酒红披袖长裙",
+        "text": "a burgundy crepe gown with a high round neckline and long cape sleeves"
+      },
+      {
+        "level": "包",
+        "name": "烟紫长袖百褶礼服",
+        "text": "a smoke-purple long-sleeve gown with a high neck, sash and ankle-length pleated skirt"
+      },
+      {
+        "level": "包",
+        "name": "墨色绣边立领裙",
+        "text": "a black velvet high-neck gown with long sleeves and a narrow embroidered hem"
+      },
+      {
+        "level": "包",
+        "name": "铜棕船领钟形裙",
+        "text": "a copper-brown boat-neck midi dress with full sleeves and a structured bell skirt"
+      }
+    ],
+    "rq-09": [
+      {
+        "level": "露",
+        "name": "娃娃裙睡衣",
+        "text": "a black sheer-mesh babydoll with an eyelash lace band under her bust, a matching robe at her elbows"
+      },
+      {
+        "level": "半",
+        "name": "娃娃裙睡衣",
+        "text": "a lotus-pink satin babydoll to mid-thigh, a thin satin robe over it"
+      },
+      {
+        "level": "包",
+        "name": "娃娃裙睡衣",
+        "text": "a cream cotton nightdress with long sleeves, tiny florals and a hem at the calf"
+      },
+      {
+        "level": "露",
+        "name": "丝绸吊带",
+        "text": "a mist-blue silk slip on thin straps with a side slit to mid-thigh"
+      },
+      {
+        "level": "半",
+        "name": "丝绸吊带",
+        "text": "a pale-grey silk slip to the knee, a matching thin cardigan over it"
+      },
+      {
+        "level": "包",
+        "name": "丝绸吊带",
+        "text": "a deep-blue silk pyjama set buttoned to the top, cuffs and ankles gathered"
+      },
+      {
+        "level": "露",
+        "name": "法兰绒睡衣",
+        "text": "a red-check flannel pyjama top buttoned at two middle buttons, matching shorts"
+      },
+      {
+        "level": "半",
+        "name": "法兰绒睡衣",
+        "text": "a pale-grey flannel set with its top left open over a camisole beneath"
+      },
+      {
+        "level": "包",
+        "name": "法兰绒睡衣",
+        "text": "a milk-tea flannel pyjama set buttoned up, long sleeves and trousers"
+      },
+      {
+        "level": "露",
+        "name": "娃娃裙睡衣·变体",
+        "text": "a wine-colored nightdress with fine satin piping"
+      }
+    ],
+    "rq-10": [
+      {
+        "level": "露",
+        "name": "包身裙",
+        "text": "a wine knit bodycon dress, deep V to her sternum, side slit to mid-thigh, stiletto heels"
+      },
+      {
+        "level": "半",
+        "name": "包身裙",
+        "text": "a black knit bodycon dress with a small round neck, knee length, a cropped trench over it"
+      },
+      {
+        "level": "包",
+        "name": "包身裙",
+        "text": "a slate wool bodycon dress with a high neck, long sleeves and a thin leather belt"
+      },
+      {
+        "level": "露",
+        "name": "缎面吊带",
+        "text": "a champagne satin slip dress on thin straps crossing at the back, hem at the knee"
+      },
+      {
+        "level": "半",
+        "name": "缎面吊带",
+        "text": "an emerald satin slip dress to the ankle, a soft shawl over her arms"
+      },
+      {
+        "level": "包",
+        "name": "缎面吊带",
+        "text": "a black satin midi dress with a fine-knit cardigan, one button closed"
+      },
+      {
+        "level": "露",
+        "name": "针织+百褶",
+        "text": "a white fine-knit turtleneck tucked into a black pleated mini skirt, her waist bare"
+      },
+      {
+        "level": "半",
+        "name": "针织+百褶",
+        "text": "a pale-grey knit top with a matching pleated skirt to the knee and a thin belt"
+      },
+      {
+        "level": "包",
+        "name": "针织+百褶",
+        "text": "a camel cashmere sweater with a chocolate knife-pleated maxi skirt and ankle boots"
+      },
+      {
+        "level": "露",
+        "name": "包身裙·变体",
+        "text": "an ink-black fitted dress with a thin silver pin at the neckline"
+      }
+    ],
+    "rq-02": [
+      {
+        "level": "露",
+        "name": "振袖敞开",
+        "text": "a deep-crimson kimono parted low at the front over a white nagajuban"
+      },
+      {
+        "level": "半",
+        "name": "访问着一肩",
+        "text": "a plum kimono with its collar eased back off one rounded shoulder, a soft obi tied low"
+      },
+      {
+        "level": "包",
+        "name": "正装和服",
+        "text": "a formal navy kimono with a folded collar, a wide gold obi and a floor-length hem"
+      },
+      {
+        "level": "包",
+        "name": "留袖",
+        "text": "a black formal kimono with a gold-painted hem, a wide white obi in a drum knot"
+      },
+      {
+        "level": "半",
+        "name": "色打掛",
+        "text": "a white uchikake slipped off her shoulders over a red kimono, gold embroidery at its hem"
+      },
+      {
+        "level": "露",
+        "name": "浴衣化轻和服",
+        "text": "a light cotton yukata-kimono in pale indigo hanging open, its thin obi untied"
+      },
+      {
+        "level": "半",
+        "name": "小紋",
+        "text": "a small-print komon kimono in charcoal, a half-width obi wound twice at her waist"
+      },
+      {
+        "level": "露",
+        "name": "和服褪肩",
+        "text": "her kimono slipped off both shoulders onto her elbows, a thin white under-layer beneath"
+      },
+      {
+        "level": "包",
+        "name": "访问着",
+        "text": "a muted green houmongi painted with bare branches, a cream obi and a small clutch"
+      },
+      {
+        "level": "露",
+        "name": "振袖·变体",
+        "text": "a deep moss-green kimono with the front panels eased apart"
+      }
+    ],
+    "rq-03": [
+      {
+        "level": "露",
+        "name": "浴衣敞开",
+        "text": "a thin indigo yukata hanging open at the chest, one hand holding it at her sternum"
+      },
+      {
+        "level": "半",
+        "name": "浴衣松系",
+        "text": "a white-and-mint yukata tied with a soft obi, its collar eased wide off both shoulders"
+      },
+      {
+        "level": "包",
+        "name": "厚地浴衣",
+        "text": "a thick patterned yukata wrapped snug with a half-width obi in a tidy bow, wooden geta"
+      },
+      {
+        "level": "半",
+        "name": "浴衣＋羽织",
+        "text": "a deep-red yukata under a charcoal haori jacket, its sleeves pushed to her elbows"
+      },
+      {
+        "level": "露",
+        "name": "浴衣半褪",
+        "text": "her yukata slid down to her elbows, a thin cotton under-robe still tied at her waist"
+      },
+      {
+        "level": "包",
+        "name": "素色浴衣",
+        "text": "a plain cream yukata with a narrow obi knotted at the front, hem at her ankles"
+      },
+      {
+        "level": "半",
+        "name": "湿浴衣",
+        "text": "a damp indigo yukata clinging to her back, its sleeve lifted off one shoulder"
+      },
+      {
+        "level": "露",
+        "name": "腰带解下",
+        "text": "her yukata held shut by one hand, the striped obi trailing from her forearm"
+      },
+      {
+        "level": "包",
+        "name": "浴衣＋巾着",
+        "text": "a pale blue-grey yukata with a lined collar, a small drawstring kinchaku at her wrist"
+      },
+      {
+        "level": "露",
+        "name": "浴衣·变体",
+        "text": "a pale ash-gray yukata with a rolled front edge"
+      }
+    ],
+    "yq-01": [
+      {
+        "level": "露",
+        "name": "浴巾",
+        "text": "a white onsen towel wrapped high under her arms, its corner tucked and slipping"
+      },
+      {
+        "level": "半",
+        "name": "浴衣敞开",
+        "text": "a thin indigo yukata hanging open over one bare shoulder, a narrow obi at her waist"
+      },
+      {
+        "level": "包",
+        "name": "浴衣半褪",
+        "text": "a deep-red yukata with its collar eased back, a wide obi in a soft knot"
+      },
+      {
+        "level": "包",
+        "name": "浴衣＋羽织",
+        "text": "a navy yukata under a charcoal haori, its sleeves folded back at the cuff"
+      },
+      {
+        "level": "半",
+        "name": "浴衣松系",
+        "text": "a white yukata with a striped obi loosened to her hips"
+      },
+      {
+        "level": "露",
+        "name": "浴衣褪至臂弯",
+        "text": "her yukata pushed down to her elbows, the sash still knotted at her waist"
+      },
+      {
+        "level": "包",
+        "name": "厚棉浴衣",
+        "text": "a thick cotton yukata in warm ochre with a half-width obi, wooden geta on"
+      },
+      {
+        "level": "半",
+        "name": "湿浴衣",
+        "text": "a damp grey-blue yukata clinging to her back, one sleeve slid off her shoulder"
+      },
+      {
+        "level": "露",
+        "name": "浴衣＋羽织（灰）",
+        "text": "a pale grey yukata worn open under a deep-green haori, a small towel over her arm"
+      },
+      {
+        "level": "露",
+        "name": "浴衣·变体",
+        "text": "a pale rose yukata with a turned-back front edge"
+      }
+    ],
+    "yq-02": [
+      {
+        "level": "露",
+        "name": "男友衬衫",
+        "text": "a white men's poplin shirt buttoned at one middle button, hem at her upper thighs"
+      },
+      {
+        "level": "半",
+        "name": "男友衬衫",
+        "text": "a pale-blue striped shirt buttoned three deep with matching cotton shorts"
+      },
+      {
+        "level": "包",
+        "name": "男友衬衫",
+        "text": "a white shirt buttoned to the second with grey straight cotton trousers"
+      },
+      {
+        "level": "露",
+        "name": "吊带短裤",
+        "text": "a pale-pink ribbed camisole with matching cotton shorts, one strap down her arm"
+      },
+      {
+        "level": "半",
+        "name": "吊带短裤",
+        "text": "an ivory camisole with pale-grey shorts under a thin cotton cardigan"
+      },
+      {
+        "level": "包",
+        "name": "吊带短裤",
+        "text": "a grey-blue camisole with knee-length cotton trousers and a long-sleeve top"
+      },
+      {
+        "level": "露",
+        "name": "情侣睡衣",
+        "text": "a white fine-check pyjama top buttoned at two buttons, matching shorts"
+      },
+      {
+        "level": "半",
+        "name": "情侣睡衣",
+        "text": "a pale-blue check pyjama set with its top open over a white camisole"
+      },
+      {
+        "level": "包",
+        "name": "情侣睡衣",
+        "text": "a beige check pyjama set buttoned up, long sleeves and piped trouser cuffs"
+      },
+      {
+        "level": "露",
+        "name": "男友衬衫·变体",
+        "text": "a pale apricot poplin shirt with a small flower embroidered on its pocket"
+      }
+    ],
+    "yq-03": [
+      {
+        "level": "露",
+        "name": "蕾丝吊带",
+        "text": "a black lace-trimmed camisole with matching sheer lounge shorts, thin straps"
+      },
+      {
+        "level": "半",
+        "name": "蕾丝吊带",
+        "text": "a cream lace camisole with cotton knee shorts under a thin knit cardigan"
+      },
+      {
+        "level": "包",
+        "name": "蕾丝吊带",
+        "text": "a pale-grey cotton camisole dress with a small round neck, hem at her ankles"
+      },
+      {
+        "level": "露",
+        "name": "一字肩长袖",
+        "text": "a mist-purple off-shoulder long-sleeve cut across her bust, matching cotton shorts"
+      },
+      {
+        "level": "半",
+        "name": "一字肩长袖",
+        "text": "an ivory off-shoulder fine knit with pale-blue denim shorts"
+      },
+      {
+        "level": "包",
+        "name": "一字肩长袖",
+        "text": "a pale-grey off-shoulder long-sleeve with matching cotton trousers, wide cuffs"
+      },
+      {
+        "level": "露",
+        "name": "卫衣运动裤",
+        "text": "a pale-pink zip hoodie pulled open to her chest over a white tank, matching shorts"
+      },
+      {
+        "level": "半",
+        "name": "卫衣运动裤",
+        "text": "a grey-blue hoodie half zipped over a white tee with matching joggers"
+      },
+      {
+        "level": "包",
+        "name": "卫衣运动裤",
+        "text": "a milk-tea sweatshirt with the hood up, ribbed cuffs gathered at the wrists, and matching joggers"
+      },
+      {
+        "level": "露",
+        "name": "蕾丝吊带·变体",
+        "text": "a smoke-pink camisole edged with fine satin piping"
+      }
+    ],
+    "yq-04": [
+      {
+        "level": "露",
+        "name": "两件式",
+        "text": "a mint-green triangle bikini tied at the neck and hip, salt water on her collarbone"
+      },
+      {
+        "level": "半",
+        "name": "两件式",
+        "text": "a lemon-yellow bandeau bikini with a fine pleat at its top edge, high-cut below"
+      },
+      {
+        "level": "包",
+        "name": "两件式",
+        "text": "a coral two-piece under a matching short swim skirt, a drawstring at the waist"
+      },
+      {
+        "level": "露",
+        "name": "连体",
+        "text": "a cream deep-U one-piece cut away at the sides, skimming her narrowest waist"
+      },
+      {
+        "level": "半",
+        "name": "连体",
+        "text": "a smoke-purple one-shoulder swimsuit, its strap crossing her chest, a low back"
+      },
+      {
+        "level": "包",
+        "name": "连体",
+        "text": "a navy high-cut one-piece with a matching sarong knotted at her hips"
+      },
+      {
+        "level": "露",
+        "name": "罩衫叠穿",
+        "text": "a white linen shirt buttoned at one hem over a bikini, blown flat against her"
+      },
+      {
+        "level": "半",
+        "name": "罩衫叠穿",
+        "text": "an ivory crochet cover-up over a matching two-piece, its hem just past her hips"
+      },
+      {
+        "level": "包",
+        "name": "罩衫叠穿",
+        "text": "a milk-tea long crochet cover skirt, a wide straw hat and flat sandals"
+      },
+      {
+        "level": "露",
+        "name": "两件式·变体",
+        "text": "a champagne bikini with small metal rings at the straps"
+      }
+    ],
+    "yq-05": [
+      {
+        "level": "露",
+        "name": "亮面连体",
+        "text": "a glossy black bodysuit with a deep U neck, the fabric pulling a highlight across her chest"
+      },
+      {
+        "level": "半",
+        "name": "亮面连体",
+        "text": "a glossy navy bodysuit with a small round neck and matching straight trousers"
+      },
+      {
+        "level": "包",
+        "name": "亮面连体",
+        "text": "a matte black long-sleeve bodysuit with matching wide-leg trousers"
+      },
+      {
+        "level": "露",
+        "name": "罗纹连体",
+        "text": "a mocha ribbed bodysuit with a square neck and matching leggings"
+      },
+      {
+        "level": "半",
+        "name": "罗纹连体",
+        "text": "a grey-purple ribbed bodysuit with sheer black sleeves and matching capris"
+      },
+      {
+        "level": "包",
+        "name": "罗纹连体",
+        "text": "an oatmeal ribbed long-sleeve bodysuit with matching knit trousers"
+      },
+      {
+        "level": "露",
+        "name": "高领连体",
+        "text": "a black turtleneck bodysuit with a large back cutout, low-rise straight jeans"
+      },
+      {
+        "level": "半",
+        "name": "高领连体",
+        "text": "a cream turtleneck bodysuit with dark-blue straight jeans and a thin belt"
+      },
+      {
+        "level": "包",
+        "name": "高领连体",
+        "text": "a charcoal turtleneck bodysuit with matching wide trousers under a long trench"
+      },
+      {
+        "level": "露",
+        "name": "亮面连体·变体",
+        "text": "a glossy wine-red bodysuit with a fine chain at the neckline"
+      }
+    ],
+    "yq-06": [
+      {
+        "level": "露",
+        "name": "运动内衣",
+        "text": "a seafoam sports bra with matching hip-hugging leggings, midriff bare"
+      },
+      {
+        "level": "半",
+        "name": "运动内衣",
+        "text": "a pale-grey sports bra under a thin tank with matching capris"
+      },
+      {
+        "level": "包",
+        "name": "运动内衣",
+        "text": "a black sports bra with matching nine-tenths leggings under a thin windbreaker"
+      },
+      {
+        "level": "露",
+        "name": "短背心",
+        "text": "a white tank knotted below her ribs leaving her waist bare, pale-grey leggings"
+      },
+      {
+        "level": "半",
+        "name": "短背心",
+        "text": "a mist-blue tank tucked into matching low-rise leggings"
+      },
+      {
+        "level": "包",
+        "name": "短背心",
+        "text": "a beige short-sleeve quick-dry top with matching joggers"
+      },
+      {
+        "level": "露",
+        "name": "长袖运动装",
+        "text": "a black long-sleeve quick-dry top with side cutouts, matching leggings"
+      },
+      {
+        "level": "半",
+        "name": "长袖运动装",
+        "text": "a lilac long-sleeve top with matching capris and thumbholes at the cuffs"
+      },
+      {
+        "level": "包",
+        "name": "长袖运动装",
+        "text": "a navy tracksuit with the hood hanging behind her shoulders"
+      },
+      {
+        "level": "露",
+        "name": "运动内衣·变体",
+        "text": "a coral sports set with a narrow white stripe down each leg"
+      }
+    ],
+    "yq-07": [
+      {
+        "level": "露",
+        "name": "学院感",
+        "text": "a navy fine-knit cardigan buttoned at two lower buttons over a knotted white shirt"
+      },
+      {
+        "level": "半",
+        "name": "学院感",
+        "text": "a beige cardigan over a white shirt and a knee-length pleated skirt, mid-calf socks"
+      },
+      {
+        "level": "包",
+        "name": "学院感",
+        "text": "a buttoned charcoal cardigan with an ankle-length ash-gray skirt with crisp box pleats"
+      },
+      {
+        "level": "露",
+        "name": "中性版",
+        "text": "an oatmeal cardigan worn open over a white tee tucked into khaki straight trousers"
+      },
+      {
+        "level": "半",
+        "name": "中性版",
+        "text": "a grey-blue cardigan over a white tee and dark straight trousers"
+      },
+      {
+        "level": "包",
+        "name": "中性版",
+        "text": "a camel knit jacket over a matching turtleneck and trousers"
+      },
+      {
+        "level": "露",
+        "name": "端庄版",
+        "text": "a wine cardigan with one button closed over a silk camisole, dark knee skirt"
+      },
+      {
+        "level": "半",
+        "name": "端庄版",
+        "text": "a mist-purple cardigan with a matching midi skirt and a thin belt"
+      },
+      {
+        "level": "包",
+        "name": "端庄版",
+        "text": "a deep-green cardigan buttoned up with a long skirt and loafers"
+      },
+      {
+        "level": "露",
+        "name": "学院感·变体",
+        "text": "a moss-green cardigan with a matching check skirt"
+      }
+    ],
+    "na-01": [
+      {
+        "level": "露",
+        "name": "家居衬衫",
+        "text": "a white men's cotton shirt buttoned at two buttons, hem at her upper thighs"
+      },
+      {
+        "level": "半",
+        "name": "家居衬衫",
+        "text": "a pale-blue striped shirt buttoned three deep with grey cotton shorts"
+      },
+      {
+        "level": "包",
+        "name": "家居衬衫",
+        "text": "a cream long-sleeve shirt buttoned to the second with matching cotton trousers"
+      },
+      {
+        "level": "露",
+        "name": "吊带裙",
+        "text": "a pale-grey silk slip dress on thin straps, side slit to her thigh"
+      },
+      {
+        "level": "半",
+        "name": "吊带裙",
+        "text": "a beige cotton slip dress to the knee under a thin cardigan"
+      },
+      {
+        "level": "包",
+        "name": "吊带裙",
+        "text": "a navy cotton long dress with a small round neck, hem at her ankles"
+      },
+      {
+        "level": "露",
+        "name": "家居套装",
+        "text": "a dusty-pink ribbed tank with matching shorts, thin straps"
+      },
+      {
+        "level": "半",
+        "name": "家居套装",
+        "text": "an oatmeal knit top with matching knee-length trousers"
+      },
+      {
+        "level": "包",
+        "name": "家居套装",
+        "text": "a pale-grey lounge set with long sleeves and trousers, cotton slippers on"
+      },
+      {
+        "level": "露",
+        "name": "家居衬衫·变体",
+        "text": "a pale apricot shirt with fine piping along the cuffs"
+      }
+    ],
+    "na-02": [
+      {
+        "level": "露",
+        "name": "睡袍+蕾丝",
+        "text": "a champagne silk robe loosely belted over a black lace camisole and shorts"
+      },
+      {
+        "level": "半",
+        "name": "睡袍+蕾丝",
+        "text": "a pale-grey silk robe over an ivory slip dress to the knee"
+      },
+      {
+        "level": "包",
+        "name": "睡袍+蕾丝",
+        "text": "a navy heavy satin robe buttoned up, long sleeves, hem at her ankles"
+      },
+      {
+        "level": "露",
+        "name": "开衫+睡裙",
+        "text": "a thin knit cardigan closed at one button over a pink slip dress"
+      },
+      {
+        "level": "半",
+        "name": "开衫+睡裙",
+        "text": "a beige cardigan with a matching knee-length nightdress, fleece slippers"
+      },
+      {
+        "level": "包",
+        "name": "开衫+睡裙",
+        "text": "a grey-blue long-sleeve cardigan with a matching long nightdress"
+      },
+      {
+        "level": "露",
+        "name": "家居袍",
+        "text": "a pale-grey cotton-linen robe hanging open over a white tank and shorts"
+      },
+      {
+        "level": "半",
+        "name": "家居袍",
+        "text": "an ivory cotton robe with its belt untied over a matching long dress"
+      },
+      {
+        "level": "包",
+        "name": "家居袍",
+        "text": "a milk-tea cotton robe buttoned up with matching trousers"
+      },
+      {
+        "level": "露",
+        "name": "睡袍·变体",
+        "text": "a pale berry robe with satin piping"
+      }
+    ],
+    "na-03": [
+      {
+        "level": "露",
+        "name": "浴巾",
+        "text": "a white towel wrapped under her arms, its tucked edge slipping at the top"
+      },
+      {
+        "level": "半",
+        "name": "浴巾＋吊带",
+        "text": "a smaller towel around her hips, a thin white camisole over bare shoulders"
+      },
+      {
+        "level": "包",
+        "name": "浴袍",
+        "text": "a white hotel robe belted at her waist, its collar standing open at her neck"
+      },
+      {
+        "level": "露",
+        "name": "浴袍敞开",
+        "text": "a cream robe hanging open over a matching slip, its belt trailing behind her"
+      },
+      {
+        "level": "半",
+        "name": "浴袍搭肩",
+        "text": "a grey waffle robe hooked on one shoulder, a towel wrapped at her waist"
+      },
+      {
+        "level": "包",
+        "name": "厚浴袍",
+        "text": "a thick ivory robe buttoned to her throat, cuffs and hem piped"
+      },
+      {
+        "level": "露",
+        "name": "湿发吊带",
+        "text": "a thin white slip clinging damp to her back, a towel over one shoulder"
+      },
+      {
+        "level": "半",
+        "name": "家居长衫",
+        "text": "a pale-grey cotton caftan belted low, its neckline opened a hand's width"
+      },
+      {
+        "level": "包",
+        "name": "成套家居服",
+        "text": "a milk-tea cotton lounge set with long sleeves and matching trousers"
+      },
+      {
+        "level": "露",
+        "name": "浴袍·变体",
+        "text": "a blush cotton robe with its cuffs turned back to the forearms"
+      }
+    ],
+    "na-04": [
+      {
+        "level": "露",
+        "name": "薄睡裙",
+        "text": "a black sheer nightdress pressed flat against her by the night wind, thin straps"
+      },
+      {
+        "level": "半",
+        "name": "薄睡裙",
+        "text": "a pale-grey chiffon nightdress to the knee under a thin cotton cardigan"
+      },
+      {
+        "level": "包",
+        "name": "薄睡裙",
+        "text": "a navy cotton long nightdress with a small round neck, hem at her ankles"
+      },
+      {
+        "level": "露",
+        "name": "吊带短裤",
+        "text": "an ivory ribbed camisole with matching satin shorts, bare feet on cool tile"
+      },
+      {
+        "level": "半",
+        "name": "吊带短裤",
+        "text": "a mist-blue camisole with matching knee-length trousers under a thin shirt"
+      },
+      {
+        "level": "包",
+        "name": "吊带短裤",
+        "text": "a charcoal camisole with matching trousers under a knit cardigan"
+      },
+      {
+        "level": "露",
+        "name": "绗缝袍",
+        "text": "a lotus-pink quilted robe hanging open over a silk slip dress"
+      },
+      {
+        "level": "半",
+        "name": "绗缝袍",
+        "text": "a milk-tea quilted robe with its belt untied over matching pyjamas"
+      },
+      {
+        "level": "包",
+        "name": "绗缝袍",
+        "text": "a navy quilted long robe buttoned up with matching trousers"
+      },
+      {
+        "level": "露",
+        "name": "薄睡裙·变体",
+        "text": "a sheer smoke-purple nightdress with a small bow on each strap"
+      }
+    ],
+    "na-05": [
+      {
+        "level": "露",
+        "name": "薄绸吊带裙",
+        "text": "a pale blue-grey silk slip dress pressed to the cold window, thin straps"
+      },
+      {
+        "level": "半",
+        "name": "薄绸吊带裙",
+        "text": "an ivory silk slip dress to the knee under a thin knit cardigan"
+      },
+      {
+        "level": "包",
+        "name": "薄绸吊带裙",
+        "text": "a navy silk long dress with covered shoulders, hem at her ankles"
+      },
+      {
+        "level": "露",
+        "name": "针织+半裙",
+        "text": "a white fine-knit cropped top with a matching knee skirt, its hem at her waist"
+      },
+      {
+        "level": "半",
+        "name": "针织+半裙",
+        "text": "a pale-grey knit top with a matching midi skirt and a thin belt"
+      },
+      {
+        "level": "包",
+        "name": "针织+半裙",
+        "text": "a camel turtleneck knit with a deep-brown long skirt"
+      },
+      {
+        "level": "露",
+        "name": "毛衣裙",
+        "text": "a wine fine-knit dress, V to her sternum, hem at the knee"
+      },
+      {
+        "level": "半",
+        "name": "毛衣裙",
+        "text": "an oatmeal knit dress with matching leg warmers, knee length"
+      },
+      {
+        "level": "包",
+        "name": "毛衣裙",
+        "text": "a charcoal long-sleeve knit dress with a high neck, hem at her ankles"
+      },
+      {
+        "level": "露",
+        "name": "薄绸吊带裙·变体",
+        "text": "a mist-green slip dress with a fine side pleat"
+      }
+    ],
+    "hm-01": [
+      {
+        "level": "露",
+        "name": "罩衫+围裙",
+        "text": "a thin printed cotton smock worn open over a white camisole, a beige apron under her bust"
+      },
+      {
+        "level": "半",
+        "name": "罩衫+围裙",
+        "text": "a pale-blue cotton-linen smock with a navy gingham apron, sleeves at her elbows"
+      },
+      {
+        "level": "包",
+        "name": "罩衫+围裙",
+        "text": "a brick-red cotton smock with a matching apron, a wooden spoon in its pocket"
+      },
+      {
+        "level": "露",
+        "name": "衬衫+围裙",
+        "text": "a white shirt buttoned at two middle buttons, knotted bare at her waist, a flax apron"
+      },
+      {
+        "level": "半",
+        "name": "衬衫+围裙",
+        "text": "a pale-grey shirt with a cream apron, sleeves rolled twice"
+      },
+      {
+        "level": "包",
+        "name": "衬衫+围裙",
+        "text": "a striped long-sleeve shirt with a deep-blue apron, buttoned to the second"
+      },
+      {
+        "level": "露",
+        "name": "家居裙+围裙",
+        "text": "a pale-pink cotton slip dress with a short matching apron"
+      },
+      {
+        "level": "半",
+        "name": "家居裙+围裙",
+        "text": "an ivory house dress to the knee, a linen apron tied at her waist"
+      },
+      {
+        "level": "包",
+        "name": "家居裙+围裙",
+        "text": "a navy cotton long dress with a matching long apron"
+      },
+      {
+        "level": "露",
+        "name": "罩衫·变体",
+        "text": "a lemon-print smock with a white linen apron"
+      }
+    ],
+    "hm-02": [
+      {
+        "level": "露",
+        "name": "吊带+短裤",
+        "text": "a white ribbed tank with matching denim shorts, garden gloves to her wrists"
+      },
+      {
+        "level": "半",
+        "name": "吊带+短裤",
+        "text": "a pale-grey tank with dark-blue straight denim shorts, a straw hat"
+      },
+      {
+        "level": "包",
+        "name": "吊带+短裤",
+        "text": "a beige short-sleeve top with khaki work trousers"
+      },
+      {
+        "level": "露",
+        "name": "打结衬衫+牛仔",
+        "text": "a checked shirt knotted below her ribs with matching denim trousers, cuffs rolled"
+      },
+      {
+        "level": "半",
+        "name": "打结衬衫+牛仔",
+        "text": "a pale-blue shirt with dark-blue straight jeans and a leather belt"
+      },
+      {
+        "level": "包",
+        "name": "打结衬衫+牛仔",
+        "text": "an ivory shirt with sleeves rolled to the forearms, moss-green corduroy trousers and canvas shoes"
+      },
+      {
+        "level": "露",
+        "name": "长袖园艺装",
+        "text": "a pale-green long-sleeve gardening shirt open two buttons, matching shorts"
+      },
+      {
+        "level": "半",
+        "name": "长袖园艺装",
+        "text": "a khaki gardening shirt with matching trousers and a sun hat"
+      },
+      {
+        "level": "包",
+        "name": "长袖园艺装",
+        "text": "a navy all-in-one gardening apron dress, a trowel in its pocket"
+      },
+      {
+        "level": "露",
+        "name": "吊带·变体",
+        "text": "an apricot tank top and shorts with a long topstitched seam"
+      }
+    ],
+    "hm-03": [
+      {
+        "level": "露",
+        "name": "垂坠罩衫",
+        "text": "a pale-grey draped smock slipping off one shoulder over a white camisole"
+      },
+      {
+        "level": "半",
+        "name": "垂坠罩衫",
+        "text": "an ivory smock with a matching knee skirt, wide cuffs"
+      },
+      {
+        "level": "包",
+        "name": "垂坠罩衫",
+        "text": "a navy long-sleeve smock with matching trousers"
+      },
+      {
+        "level": "露",
+        "name": "高领毛衣",
+        "text": "a cream fine-knit turtleneck cropped at her waist, dark fitted trousers"
+      },
+      {
+        "level": "半",
+        "name": "高领毛衣",
+        "text": "a pale-grey turtleneck with a matching midi skirt, a tape measure round her neck"
+      },
+      {
+        "level": "包",
+        "name": "高领毛衣",
+        "text": "an oatmeal long-sleeve turtleneck with deep-brown wide trousers"
+      },
+      {
+        "level": "露",
+        "name": "开衫+牛仔裙",
+        "text": "a camel cardigan buttoned at two lower buttons over a white camisole, slit denim skirt"
+      },
+      {
+        "level": "半",
+        "name": "开衫+牛仔裙",
+        "text": "a grey-blue cardigan with a matching long denim skirt, buttoned to mid"
+      },
+      {
+        "level": "包",
+        "name": "开衫+牛仔裙",
+        "text": "a buttoned deep-brown cardigan with a long indigo denim skirt, contrast topstitching and flat shoes"
+      },
+      {
+        "level": "露",
+        "name": "垂坠罩衫·变体",
+        "text": "a mist-purple smock with a pleat at the shoulder"
+      }
+    ],
+    "sh-01": [
+      {
+        "level": "露",
+        "name": "宾客礼服",
+        "text": "a champagne satin guest dress cut low at the back to her waist, knee length, heels"
+      },
+      {
+        "level": "半",
+        "name": "宾客礼服",
+        "text": "a mist-pink satin midi dress baring one shoulder, a diagonal seam at her waist"
+      },
+      {
+        "level": "包",
+        "name": "宾客礼服",
+        "text": "a pale blue-grey satin long dress with covered shoulders, hem at her ankles"
+      },
+      {
+        "level": "露",
+        "name": "蕾丝中长裙",
+        "text": "a white lace slip midi dress, its lining ending above the knee, a small hat pin"
+      },
+      {
+        "level": "半",
+        "name": "蕾丝中长裙",
+        "text": "an ivory lace midi dress with short sleeves and a fine satin sash at her waist"
+      },
+      {
+        "level": "包",
+        "name": "蕾丝中长裙",
+        "text": "a navy lace long-sleeve midi dress with a small round neck"
+      },
+      {
+        "level": "露",
+        "name": "端庄长裙",
+        "text": "a wine chiffon long dress on thin straps, a matching shawl over her arms"
+      },
+      {
+        "level": "半",
+        "name": "端庄长裙",
+        "text": "a pale-gold pleated long dress with short sleeves, hem at her ankles"
+      },
+      {
+        "level": "包",
+        "name": "端庄长裙",
+        "text": "a deep-green satin long dress, high neck and long sleeves, a small hat"
+      },
+      {
+        "level": "露",
+        "name": "宾客礼服·变体",
+        "text": "a pale lilac dress with fine beads along its back"
+      }
+    ],
+    "sh-02": [
+      {
+        "level": "露",
+        "name": "紧身裙",
+        "text": "a black knit bodycon dress with a deep U neck, hem above the knee, stiletto heels"
+      },
+      {
+        "level": "半",
+        "name": "紧身裙",
+        "text": "a wine bodycon dress with a small round neck, knee length"
+      },
+      {
+        "level": "包",
+        "name": "紧身裙",
+        "text": "a navy wool dress with three-quarter sleeves, knee length"
+      },
+      {
+        "level": "露",
+        "name": "衬衫+半裙",
+        "text": "an ivory silk blouse opened three buttons, tucked into a charcoal pencil skirt"
+      },
+      {
+        "level": "半",
+        "name": "衬衫+半裙",
+        "text": "a mist-blue blouse with a matching midi skirt, sleeves at her elbows"
+      },
+      {
+        "level": "包",
+        "name": "衬衫+半裙",
+        "text": "a cream high-neck blouse with a deep-brown long skirt"
+      },
+      {
+        "level": "露",
+        "name": "套装裙",
+        "text": "a pale-grey fine-check suit worn open over a black camisole, matching short skirt"
+      },
+      {
+        "level": "半",
+        "name": "套装裙",
+        "text": "a beige skirt suit with one button closed, knee length"
+      },
+      {
+        "level": "包",
+        "name": "套装裙",
+        "text": "a charcoal suit buttoned up with a matching long skirt"
+      },
+      {
+        "level": "露",
+        "name": "紧身裙·变体",
+        "text": "a moss-green fitted dress with a fine chain at the neckline"
+      }
+    ],
+    "fc-01": [
+      {
+        "level": "露",
+        "name": "水手服系",
+        "text": "a navy sailor top knotted below her ribs, a grey pleated mini skirt and knee socks"
+      },
+      {
+        "level": "半",
+        "name": "水手服系",
+        "text": "a pale-blue sailor top buttoned to her chest with a matching pleated knee skirt"
+      },
+      {
+        "level": "包",
+        "name": "水手服系",
+        "text": "a navy sailor top buttoned up under a beige knit cardigan and a long pleated skirt"
+      },
+      {
+        "level": "露",
+        "name": "针织校服系",
+        "text": "a grey-check pleated mini skirt with a knotted white shirt and an open navy cardigan"
+      },
+      {
+        "level": "半",
+        "name": "针织校服系",
+        "text": "a beige cardigan over a white shirt and knee-length pleated skirt, mid-calf socks"
+      },
+      {
+        "level": "包",
+        "name": "针织校服系",
+        "text": "a navy cardigan buttoned up over a white shirt, a long pleated skirt and loafers"
+      },
+      {
+        "level": "露",
+        "name": "运动校服系",
+        "text": "a white gym top with navy sports shorts cut high at the side"
+      },
+      {
+        "level": "半",
+        "name": "运动校服系",
+        "text": "a white gym top with matching knee-length track trousers"
+      },
+      {
+        "level": "包",
+        "name": "运动校服系",
+        "text": "a navy tracksuit with long sleeves and a white stripe at the cuffs"
+      },
+      {
+        "level": "露",
+        "name": "水手服·变体",
+        "text": "a moss-green sailor top with a fine-check skirt"
+      }
+    ],
+    "fc-02": [
+      {
+        "level": "露",
+        "name": "拉拉队制服",
+        "text": "a wine sleeveless cheer top with a deep V and a matching pleated mini skirt, pom-poms"
+      },
+      {
+        "level": "半",
+        "name": "拉拉队制服",
+        "text": "a navy cheer top with a matching pleated knee skirt and white mid-calf socks"
+      },
+      {
+        "level": "包",
+        "name": "拉拉队制服",
+        "text": "a wine long-sleeve cheer sweater with matching trousers and trainers"
+      },
+      {
+        "level": "露",
+        "name": "队服+外套",
+        "text": "a white cheer top with a matching pleated short skirt, the team jacket on her shoulders"
+      },
+      {
+        "level": "半",
+        "name": "队服+外套",
+        "text": "a white cheer top with a navy skirt, the team jacket half zipped"
+      },
+      {
+        "level": "包",
+        "name": "队服+外套",
+        "text": "a navy team tracksuit fully zipped with matching trousers"
+      },
+      {
+        "level": "露",
+        "name": "训练服",
+        "text": "a pale-grey cropped tank knotted below her ribs with matching tight shorts"
+      },
+      {
+        "level": "半",
+        "name": "训练服",
+        "text": "a white tee tucked into matching sports shorts, a strip of waist showing"
+      },
+      {
+        "level": "包",
+        "name": "训练服",
+        "text": "a grey-blue long-sleeve training top with matching trousers"
+      },
+      {
+        "level": "露",
+        "name": "制服·变体",
+        "text": "a royal-blue cheer top and matching skirt with a white stripe at the hem"
+      }
+    ],
+    "fc-03": [
+      {
+        "level": "露",
+        "name": "法式女仆",
+        "text": "a black satin maid dress with a square neck low at her bust, lace beneath it, a small apron"
+      },
+      {
+        "level": "半",
+        "name": "法式女仆",
+        "text": "a black short-sleeve maid dress with a square neck and an apron tied at her waist"
+      },
+      {
+        "level": "包",
+        "name": "法式女仆",
+        "text": "a black long-sleeve maid dress with a small high collar, a full apron and headpiece"
+      },
+      {
+        "level": "露",
+        "name": "短袖女仆",
+        "text": "a pale-blue maid dress with its square neck opened two buttons, apron under her bust"
+      },
+      {
+        "level": "半",
+        "name": "短袖女仆",
+        "text": "an ivory maid dress with a deep-blue apron, hem at the knee"
+      },
+      {
+        "level": "包",
+        "name": "短袖女仆",
+        "text": "a grey-blue short-sleeve maid dress with a matching long apron"
+      },
+      {
+        "level": "露",
+        "name": "长袖家政",
+        "text": "a beige housekeeper dress worn open over a white camisole with a short apron"
+      },
+      {
+        "level": "半",
+        "name": "长袖家政",
+        "text": "a pale-grey housekeeper dress with a matching apron, hem at the knee"
+      },
+      {
+        "level": "包",
+        "name": "长袖家政",
+        "text": "a navy long-sleeve housekeeper dress buttoned up with a long apron and flat shoes"
+      },
+      {
+        "level": "露",
+        "name": "女仆·变体",
+        "text": "a deep wine satin maid dress with a black satin apron"
+      }
+    ],
+    "fc-04": [
+      {
+        "level": "露",
+        "name": "校园泳装",
+        "text": "a white school swimsuit with a name-tag panel, its straps pressing into her shoulders"
+      },
+      {
+        "level": "半",
+        "name": "校园泳装",
+        "text": "a navy school swimsuit with a U-shaped back and a matching short swim skirt"
+      },
+      {
+        "level": "包",
+        "name": "校园泳装",
+        "text": "a navy school swimsuit under a white robe, its front closing only to her waist"
+      },
+      {
+        "level": "露",
+        "name": "竞技连体",
+        "text": "a black racing swimsuit with crossed racerback straps, high-cut above her hip bones"
+      },
+      {
+        "level": "半",
+        "name": "竞技连体",
+        "text": "a deep-blue racing swimsuit with narrow straps and a contrast panel at one side"
+      },
+      {
+        "level": "包",
+        "name": "竞技连体",
+        "text": "a grey-blue racing swimsuit under a matching zip surf top, zip to her chest"
+      },
+      {
+        "level": "露",
+        "name": "浴袍叠穿",
+        "text": "a white towel robe with its belt loosely tied over a school swimsuit, hair still dripping"
+      },
+      {
+        "level": "半",
+        "name": "浴袍叠穿",
+        "text": "a pale-grey robe hanging open over a navy one-piece, a towel over her shoulder"
+      },
+      {
+        "level": "包",
+        "name": "浴袍叠穿",
+        "text": "an ivory thick robe buttoned up with a matching swim cap and slippers"
+      },
+      {
+        "level": "露",
+        "name": "校园泳装·变体",
+        "text": "a swimsuit with pale-blue stripes and a small cloth label at the hip"
+      }
+    ],
+    "fc-05": [
+      {
+        "level": "露",
+        "name": "网球裙套装",
+        "text": "a white tennis tank with a deep V and a matching pleated mini skirt, visor pulled low"
+      },
+      {
+        "level": "半",
+        "name": "网球裙套装",
+        "text": "a pale-blue tennis top with a matching pleated knee skirt and a wristband"
+      },
+      {
+        "level": "包",
+        "name": "网球裙套装",
+        "text": "a white long-sleeve tennis top with a knee-length pleated skirt and white knee socks"
+      },
+      {
+        "level": "露",
+        "name": "马球+裙",
+        "text": "a white tennis polo buttoned at two buttons with a khaki pleated short skirt"
+      },
+      {
+        "level": "半",
+        "name": "马球+裙",
+        "text": "a pale-grey polo with a matching pleated knee skirt, a ball bag at her wrist"
+      },
+      {
+        "level": "包",
+        "name": "马球+裙",
+        "text": "a navy polo buttoned up with a matching long skirt"
+      },
+      {
+        "level": "露",
+        "name": "长袖防晒装",
+        "text": "a white long-sleeve sun top with a mesh back panel and a matching short skirt"
+      },
+      {
+        "level": "半",
+        "name": "长袖防晒装",
+        "text": "a beige long-sleeve sun top with a matching knee skirt"
+      },
+      {
+        "level": "包",
+        "name": "长袖防晒装",
+        "text": "a pale-grey long-sleeve sun jacket with matching trousers, brim pulled low"
+      },
+      {
+        "level": "露",
+        "name": "网球裙·变体",
+        "text": "a mint-green tennis tank and a matching skirt with a white hem stripe"
+      }
+    ],
+    "fc-06": [
+      {
+        "level": "露",
+        "name": "打歌服",
+        "text": "a sequinned stage bustier with a matching pleated mini skirt and trailing satin ribbons"
+      },
+      {
+        "level": "半",
+        "name": "打歌服",
+        "text": "a two-tone stage top with puff sleeves and a bow at her waist, matching short skirt"
+      },
+      {
+        "level": "包",
+        "name": "打歌服",
+        "text": "a high-neck stage jacket with a long pleated skirt and knee-high boots"
+      },
+      {
+        "level": "露",
+        "name": "练习室服",
+        "text": "a white cropped tank knotted at the front with matching tight shorts"
+      },
+      {
+        "level": "半",
+        "name": "练习室服",
+        "text": "a pale-grey tee tucked into matching sports shorts"
+      },
+      {
+        "level": "包",
+        "name": "练习室服",
+        "text": "a navy rehearsal set with long sleeves and trousers"
+      },
+      {
+        "level": "露",
+        "name": "舞台外套",
+        "text": "a cropped sequin jacket worn open over a black camisole with a matching short skirt"
+      },
+      {
+        "level": "半",
+        "name": "舞台外套",
+        "text": "a white stage jacket with a matching knee skirt"
+      },
+      {
+        "level": "包",
+        "name": "舞台外套",
+        "text": "a wine stage jacket buttoned up with matching trousers"
+      },
+      {
+        "level": "露",
+        "name": "打歌服·变体",
+        "text": "a champagne-gold stage bodice with a row of crystals along its hem"
+      }
+    ],
+    "fc-07": [
+      {
+        "level": "露",
+        "name": "缎面兔女郎",
+        "text": "a black satin bunny suit with a strapless front, cut tight, sheer black stockings, white cuffs"
+      },
+      {
+        "level": "半",
+        "name": "缎面兔女郎",
+        "text": "a wine satin bunny suit with a heart-shaped neckline and a matching short skirt"
+      },
+      {
+        "level": "包",
+        "name": "缎面兔女郎",
+        "text": "a long-sleeve bunny-ear lounge set with a high neck, matching trousers and a pom tail"
+      },
+      {
+        "level": "露",
+        "name": "丝绒款",
+        "text": "a deep-green velvet bunny suit with a low V and matching sheer stockings"
+      },
+      {
+        "level": "半",
+        "name": "丝绒款",
+        "text": "a black velvet bunny suit with satin gloves and a knee skirt"
+      },
+      {
+        "level": "包",
+        "name": "丝绒款",
+        "text": "a grey-blue velvet long-sleeve set buttoned up with matching trousers"
+      },
+      {
+        "level": "露",
+        "name": "家居套装",
+        "text": "a pale-pink knit bunny-ear top with matching shorts"
+      },
+      {
+        "level": "半",
+        "name": "家居套装",
+        "text": "an ivory knit top with matching knee-length trousers"
+      },
+      {
+        "level": "包",
+        "name": "家居套装",
+        "text": "a navy lounge set with long sleeves and trousers, a bunny-ear headband on"
+      },
+      {
+        "level": "露",
+        "name": "兔女郎·变体",
+        "text": "a deep-purple costume with a silver satin bow"
+      }
+    ],
+    "fc-08": [
+      {
+        "level": "露",
+        "name": "紧身护士裙",
+        "text": "a white nurse dress with a square low neck and a seam open at one hip, a red-cross clip"
+      },
+      {
+        "level": "半",
+        "name": "紧身护士裙",
+        "text": "a pale-blue nurse dress with a round neck, hem at the knee"
+      },
+      {
+        "level": "包",
+        "name": "紧身护士裙",
+        "text": "a white long nurse dress buttoned to the second with flat shoes"
+      },
+      {
+        "level": "露",
+        "name": "粉护士裙+围裙",
+        "text": "a pink nurse dress opened two buttons with a heart-print apron under her bust"
+      },
+      {
+        "level": "半",
+        "name": "粉护士裙+围裙",
+        "text": "a pink nurse dress with a white apron, hem at the knee"
+      },
+      {
+        "level": "包",
+        "name": "粉护士裙+围裙",
+        "text": "a pale-grey nurse tunic with long sleeves and matching trousers"
+      },
+      {
+        "level": "露",
+        "name": "长袖护士罩衫",
+        "text": "a white long-sleeve nurse tunic worn open over a pale-blue camisole and short skirt"
+      },
+      {
+        "level": "半",
+        "name": "长袖护士罩衫",
+        "text": "a pale-blue long-sleeve tunic with a matching knee skirt, a stethoscope round her neck"
+      },
+      {
+        "level": "包",
+        "name": "长袖护士罩衫",
+        "text": "a white long-sleeve tunic buttoned up with matching trousers, a cap in her hair"
+      },
+      {
+        "level": "露",
+        "name": "护士裙·变体",
+        "text": "a mint-green nurse dress with a white satin neckline border"
+      }
+    ],
+    "zy-01": [
+      {
+        "level": "露",
+        "name": "制服裙",
+        "text": "a midnight-blue airline uniform skirt hemmed above the knee with a back slit, a silk scarf"
+      },
+      {
+        "level": "半",
+        "name": "制服外套",
+        "text": "a fitted airline jacket over a white blouse open one button, a knee pencil skirt"
+      },
+      {
+        "level": "包",
+        "name": "长风衣",
+        "text": "a full-length airline coat buttoned over her uniform, a cap under her arm"
+      },
+      {
+        "level": "露",
+        "name": "衬衫松领",
+        "text": "a white uniform blouse open two buttons with a navy neck scarf left untied"
+      },
+      {
+        "level": "半",
+        "name": "制服马甲",
+        "text": "a navy uniform waistcoat over a white blouse with a pencil skirt"
+      },
+      {
+        "level": "包",
+        "name": "制服裤装",
+        "text": "a navy uniform blouse buttoned up with matching straight uniform trousers"
+      },
+      {
+        "level": "露",
+        "name": "换装中",
+        "text": "her uniform jacket hanging off one shoulder over a white camisole, skirt unzipped"
+      },
+      {
+        "level": "半",
+        "name": "服务围裙",
+        "text": "a navy uniform dress with a small service apron tied at her waist"
+      },
+      {
+        "level": "包",
+        "name": "冬季大衣",
+        "text": "a navy uniform overcoat belted at the waist with a cabin-crew scarf"
+      },
+      {
+        "level": "露",
+        "name": "制服裙·变体",
+        "text": "a charcoal uniform skirt and matching jacket with a fine gold pin at the collar"
+      }
+    ],
+    "zy-02": [
+      {
+        "level": "露",
+        "name": "勤务衬衫",
+        "text": "a duty shirt straining at its buttons, the tie loosened, a duty belt at her hip"
+      },
+      {
+        "level": "半",
+        "name": "勤务衬衫+裙",
+        "text": "a fitted duty shirt with sleeves rolled and a pencil skirt, the jacket over her arm"
+      },
+      {
+        "level": "包",
+        "name": "全套制服",
+        "text": "a full duty jacket and trousers with her cap on, standard issue"
+      },
+      {
+        "level": "露",
+        "name": "衬衫敞开",
+        "text": "a duty shirt unbuttoned at the top with a white undershirt showing, duty belt on"
+      },
+      {
+        "level": "半",
+        "name": "防刺马甲",
+        "text": "a duty vest over a light-blue shirt with matching trousers"
+      },
+      {
+        "level": "包",
+        "name": "正装礼服",
+        "text": "a formal dress uniform with a buttoned jacket and a skirt to the knee, peaked cap"
+      },
+      {
+        "level": "露",
+        "name": "便装外勤",
+        "text": "a plain-clothes shirt knotted at her waist with dark jeans, a badge clipped on"
+      },
+      {
+        "level": "半",
+        "name": "雨衣",
+        "text": "a navy duty raincoat hanging open over her shirt and tie, cap dripping"
+      },
+      {
+        "level": "包",
+        "name": "外勤装备",
+        "text": "a duty jacket zipped up with a high-vis vest and utility trousers"
+      },
+      {
+        "level": "露",
+        "name": "勤务衬衫·变体",
+        "text": "a pale-blue duty shirt with a silver pin at the collar"
+      }
+    ],
+    "zy-03": [
+      {
+        "level": "露",
+        "name": "衬衫+铅笔裙",
+        "text": "a fitted blouse with its top buttons undone, reading glasses low, a tight pencil skirt"
+      },
+      {
+        "level": "半",
+        "name": "衬衫+中长裙",
+        "text": "a soft blouse tucked into a midi skirt, sleeves rolled, chalk dust on her fingers"
+      },
+      {
+        "level": "包",
+        "name": "两件套",
+        "text": "a buttoned-up twinset with a long skirt and her hair pinned back"
+      },
+      {
+        "level": "露",
+        "name": "开衫",
+        "text": "a thin cardigan closed at one button over a camisole and a dark skirt"
+      },
+      {
+        "level": "半",
+        "name": "针织马甲",
+        "text": "a knit vest over a white shirt with a pleated skirt and a thin belt"
+      },
+      {
+        "level": "包",
+        "name": "高领+长裙",
+        "text": "a high-neck blouse buttoned to the collar with a long wool skirt"
+      },
+      {
+        "level": "露",
+        "name": "课后",
+        "text": "a blouse with its sleeves pushed up and two buttons open, a skirt slit at the side"
+      },
+      {
+        "level": "半",
+        "name": "风衣",
+        "text": "a belted trench over a blouse and skirt, a book under her arm"
+      },
+      {
+        "level": "包",
+        "name": "套装",
+        "text": "a tweed skirt suit buttoned up with matching low heels"
+      },
+      {
+        "level": "露",
+        "name": "衬衫·变体",
+        "text": "a deep teal blouse with a fine pin at the collar"
+      }
+    ],
+    "zy-04": [
+      {
+        "level": "露",
+        "name": "白袍敞开",
+        "text": "a white coat open over a slim sheath dress, the coat's drape framing her figure"
+      },
+      {
+        "level": "半",
+        "name": "白袍+衬衫",
+        "text": "a white coat over a round-neck blouse and a knee skirt, a name badge clipped"
+      },
+      {
+        "level": "包",
+        "name": "全长白袍",
+        "text": "a full-length white coat buttoned over scrubs, hair in a tidy low tie"
+      },
+      {
+        "level": "露",
+        "name": "内里连衣裙",
+        "text": "a white coat hanging open over a fitted V-neck dress, a stethoscope at her neck"
+      },
+      {
+        "level": "半",
+        "name": "刷手服",
+        "text": "a white coat over a short-sleeve scrub top and matching trousers"
+      },
+      {
+        "level": "包",
+        "name": "全套刷手服",
+        "text": "a long-sleeve scrub set buttoned to the neck with a white coat over it"
+      },
+      {
+        "level": "露",
+        "name": "值班后",
+        "text": "a white coat off her shoulders over a camisole, the coat sleeves at her elbows"
+      },
+      {
+        "level": "半",
+        "name": "手术帽",
+        "text": "a scrub set with a surgical cap and a mask hanging at her neck"
+      },
+      {
+        "level": "包",
+        "name": "查房",
+        "text": "a white coat buttoned up with a shirt beneath, a clipboard in hand"
+      },
+      {
+        "level": "露",
+        "name": "连衣裙·变体",
+        "text": "a deep green sheath dress with a thin chain at the neckline"
+      }
+    ],
+    "zy-05": [
+      {
+        "level": "露",
+        "name": "铅笔裙连体",
+        "text": "a tight pencil one-piece with a back slit to mid-thigh, sheer stockings, a lanyard"
+      },
+      {
+        "level": "半",
+        "name": "裙套装",
+        "text": "a fitted skirt suit with the jacket open over a silk blouse"
+      },
+      {
+        "level": "包",
+        "name": "高领连衣裙",
+        "text": "a modest high-neck dress with a cardigan and her hair in a bun"
+      },
+      {
+        "level": "露",
+        "name": "衬衫+裙",
+        "text": "a silk blouse opened three buttons tucked into a pencil skirt, sleeves at her elbows"
+      },
+      {
+        "level": "半",
+        "name": "马甲套装",
+        "text": "a fitted waistcoat over a white blouse with a matching midi skirt"
+      },
+      {
+        "level": "包",
+        "name": "三件套",
+        "text": "a navy three-piece suit with the waistcoat buttoned and straight trousers"
+      },
+      {
+        "level": "露",
+        "name": "加班",
+        "text": "a blouse with its collar open and a skirt unzipped at the back, heels kicked off"
+      },
+      {
+        "level": "半",
+        "name": "针织裙",
+        "text": "a fine-knit wrap dress with a tie at her waist and a thin belt"
+      },
+      {
+        "level": "包",
+        "name": "长外套",
+        "text": "a long camel coat over a blouse and trousers, a leather bag on her arm"
+      },
+      {
+        "level": "露",
+        "name": "铅笔裙·变体",
+        "text": "a charcoal pencil dress with a fine brooch at the shoulder"
+      }
+    ],
+    "zy-06": [
+      {
+        "level": "露",
+        "name": "波洛衫+围裙",
+        "text": "a fitted café polo with an apron tied snug beneath her chest, a short denim skirt"
+      },
+      {
+        "level": "半",
+        "name": "衬衫+围裙",
+        "text": "a soft café shirt with sleeves cuffed and a swing skirt to the knee, apron tied slack"
+      },
+      {
+        "level": "包",
+        "name": "罩衫",
+        "text": "a full café smock over a long-sleeve tee and comfortable trousers"
+      },
+      {
+        "level": "露",
+        "name": "衬衫打结",
+        "text": "a white café shirt knotted at her waist with a denim apron and matching shorts"
+      },
+      {
+        "level": "半",
+        "name": "针织＋腰围裙",
+        "text": "a grey ribbed knit top tucked into a flared midi skirt, a tan waist apron gathered below its ties"
+      },
+      {
+        "level": "包",
+        "name": "条纹衬衫",
+        "text": "a striped long-sleeve shirt buttoned up with a full apron and trousers"
+      },
+      {
+        "level": "露",
+        "name": "打烊后",
+        "text": "her apron untied and hanging at her hip over a tank top and jeans"
+      },
+      {
+        "level": "半",
+        "name": "打烊叠穿＋斜挎包",
+        "text": "a green check shirt open over a white tee, with a slim crossbody strap and the bag at her left hip"
+      },
+      {
+        "level": "包",
+        "name": "工装围裙",
+        "text": "a tan canvas apron tied at the waist over a high-neck tee and straight dark denim trousers"
+      },
+      {
+        "level": "露",
+        "name": "波洛衫·变体",
+        "text": "a forest-green polo with a small embroidered leaf at the chest"
+      }
+    ],
+    "ok-01": [
+      {
+        "level": "露",
+        "name": "和服低领",
+        "text": "a refined grey kimono whose collar drifts low across her chest, a white under-layer showing"
+      },
+      {
+        "level": "半",
+        "name": "纹付和服",
+        "text": "an elegant crested kimono with the obi loosely held, sleeves pinned back for work"
+      },
+      {
+        "level": "包",
+        "name": "正式纹付",
+        "text": "a formal montsuki kimono fully proper with a stiff obi and an okami's hair bun"
+      },
+      {
+        "level": "露",
+        "name": "和服褪肩",
+        "text": "her kimono eased off one shoulder with the obi still tied, a thin under-robe beneath"
+      },
+      {
+        "level": "半",
+        "name": "羽织",
+        "text": "a deep-indigo kimono under a haori with its sleeves tied back with a cord"
+      },
+      {
+        "level": "包",
+        "name": "工作和服",
+        "text": "a practical navy work kimono with a snug obi and a white collar band"
+      },
+      {
+        "level": "露",
+        "name": "夏和服",
+        "text": "a thin summer kimono opened at the chest, a folding fan in her hand"
+      },
+      {
+        "level": "半",
+        "name": "半幅帯",
+        "text": "a patterned kimono with a half-width obi knotted at the front"
+      },
+      {
+        "level": "包",
+        "name": "访问着",
+        "text": "a black houmongi with a gold-painted obi and a small clutch"
+      },
+      {
+        "level": "露",
+        "name": "和服·变体",
+        "text": "a deep plum kimono with a fine gold thread border along its collar"
+      }
+    ],
+    "ok-02": [
+      {
+        "level": "露",
+        "name": "和服敞开",
+        "text": "a boldly patterned kimono pulled wide at the front, a red under-robe straining over her chest"
+      },
+      {
+        "level": "半",
+        "name": "和服挽袖",
+        "text": "a deep-navy kimono with its sleeves tied back with a cord, obi snug"
+      },
+      {
+        "level": "包",
+        "name": "工作和服",
+        "text": "a proper dark kimono with a modest work apron over it"
+      },
+      {
+        "level": "露",
+        "name": "单肩",
+        "text": "her kimono slipped off one shoulder with the obi knotted at her hip"
+      },
+      {
+        "level": "半",
+        "name": "短羽织",
+        "text": "a short haori over a kimono with the sleeves pushed up"
+      },
+      {
+        "level": "包",
+        "name": "围裙和服",
+        "text": "a dark kimono with a full-length work apron and a towel over her arm"
+      },
+      {
+        "level": "露",
+        "name": "夏浴衣",
+        "text": "a thin cotton yukata open at the chest with a narrow obi untied"
+      },
+      {
+        "level": "半",
+        "name": "棉麻和服",
+        "text": "a cotton kimono with a striped obi tied at the front"
+      },
+      {
+        "level": "包",
+        "name": "长羽织",
+        "text": "a long haori over a kimono with a proper collar and flat sandals"
+      },
+      {
+        "level": "露",
+        "name": "和服·变体",
+        "text": "a charcoal patterned kimono with a red cord tied across the obi"
+      }
+    ],
+    "ok-03": [
+      {
+        "level": "露",
+        "name": "黑蕾丝露背",
+        "text": "a black lace dress with a deep plunging back and opera gloves"
+      },
+      {
+        "level": "半",
+        "name": "包裹裙",
+        "text": "an elegant wrap dress in midnight blue with a pearl choker"
+      },
+      {
+        "level": "包",
+        "name": "套装裙",
+        "text": "a formal suit dress with three-quarter sleeves and pearls"
+      },
+      {
+        "level": "露",
+        "name": "缎面礼服",
+        "text": "a black satin gown with a slit at the knee and a thin fur stole"
+      },
+      {
+        "level": "半",
+        "name": "丝绒裙",
+        "text": "a deep-wine velvet dress with a square neck and a small brooch"
+      },
+      {
+        "level": "包",
+        "name": "套装",
+        "text": "a charcoal skirt suit with a silk blouse buttoned up"
+      },
+      {
+        "level": "露",
+        "name": "吊带长裙",
+        "text": "a champagne slip gown with a lace edge at the neckline"
+      },
+      {
+        "level": "半",
+        "name": "单肩裙",
+        "text": "a navy one-shoulder dress with a gathered seam at her waist"
+      },
+      {
+        "level": "包",
+        "name": "长袖礼服",
+        "text": "a deep-green long-sleeve gown with a high neck and pearl studs"
+      },
+      {
+        "level": "露",
+        "name": "黑蕾丝·变体",
+        "text": "a deep plum lace dress with matching lace cuffs"
+      }
+    ],
+    "ct-01": [
+      {
+        "level": "露",
+        "name": "侧开衩",
+        "text": "an emerald silk qipao with its side slit opening past her thigh, a clasped mandarin collar"
+      },
+      {
+        "level": "半",
+        "name": "中开衩",
+        "text": "a plum qipao with a moderate slit and delicate frog-button fastenings"
+      },
+      {
+        "level": "包",
+        "name": "长袖刺绣",
+        "text": "a long-sleeve embroidered qipao with a knee-length hem, for a formal tea ceremony"
+      },
+      {
+        "level": "露",
+        "name": "无袖",
+        "text": "a black sleeveless qipao cut close with a slit at the hip and a gold clasp"
+      },
+      {
+        "level": "半",
+        "name": "短袖",
+        "text": "a pale-blue short-sleeve qipao with a shallow slit and floral embroidery"
+      },
+      {
+        "level": "包",
+        "name": "长款",
+        "text": "a deep-wine long qipao with a high collar and slits at the calf"
+      },
+      {
+        "level": "露",
+        "name": "薄纱袖",
+        "text": "a sheer-sleeved qipao in ink blue with a low back and a hip slit"
+      },
+      {
+        "level": "半",
+        "name": "棉麻",
+        "text": "a cotton-linen qipao in sage green with a short slit and piped edges"
+      },
+      {
+        "level": "包",
+        "name": "织锦",
+        "text": "a gold-thread brocade qipao with a knee hem, a matching jacket over her arm"
+      },
+      {
+        "level": "露",
+        "name": "旗袍·变体",
+        "text": "a midnight-blue qipao with fine piping along its side slit"
+      }
+    ],
+    "ct-02": [
+      {
+        "level": "露",
+        "name": "秀禾敞开",
+        "text": "an embroidered xiuhe jacket open at the collar, red silk trousers fitted at her hips"
+      },
+      {
+        "level": "半",
+        "name": "秀禾扣结",
+        "text": "a xiuhe jacket buttoned with a gold frog knot over a pleated silk skirt"
+      },
+      {
+        "level": "包",
+        "name": "全套秀禾",
+        "text": "a full embroidered xiuhe set closed to the throat with a wedding cape"
+      },
+      {
+        "level": "露",
+        "name": "单肩",
+        "text": "a red xiuhe jacket slipped off one shoulder over a fitted silk camisole"
+      },
+      {
+        "level": "半",
+        "name": "短外套",
+        "text": "a cropped xiuhe jacket with gold embroidery over a long red skirt"
+      },
+      {
+        "level": "包",
+        "name": "全套礼服",
+        "text": "a full xiuhe robe with wide sleeves, a red sash and embroidered shoes"
+      },
+      {
+        "level": "露",
+        "name": "内里",
+        "text": "the red silk under-robe alone with its collar open, the xiuhe jacket over her arm"
+      },
+      {
+        "level": "半",
+        "name": "混搭",
+        "text": "a xiuhe jacket over a modern red slip skirt, a gold hairpin in her hair"
+      },
+      {
+        "level": "包",
+        "name": "唐装",
+        "text": "a high-collar tang-style jacket buttoned up with matching wide trousers"
+      },
+      {
+        "level": "露",
+        "name": "秀禾·变体",
+        "text": "a deep crimson xiuhe jacket with pearl frog buttons"
+      }
+    ],
+    "ct-03": [
+      {
+        "level": "露",
+        "name": "齐胸襦裙",
+        "text": "a chest-high ruqun in layered gauze, the breast band strained under the sheer drape"
+      },
+      {
+        "level": "半",
+        "name": "齐腰襦裙",
+        "text": "a two-piece ruqun with a modest chest line and a full pleated skirt"
+      },
+      {
+        "level": "包",
+        "name": "袄裙",
+        "text": "a full formal aoqun with wide sleeves and a floor-length skirt"
+      },
+      {
+        "level": "露",
+        "name": "交领",
+        "text": "a cross-collar top opened wide over a chest band, ribbons trailing at her waist"
+      },
+      {
+        "level": "半",
+        "name": "窄袖",
+        "text": "a waist-high ruqun with a narrow sash and a flowing skirt"
+      },
+      {
+        "level": "包",
+        "name": "大袖",
+        "text": "a wide-sleeve beizi over a high-collar top and a long skirt"
+      },
+      {
+        "level": "露",
+        "name": "薄纱外披",
+        "text": "a sheer outer robe over a low-cut chest band, its sleeves falling off her arms"
+      },
+      {
+        "level": "半",
+        "name": "褙子",
+        "text": "a long beizi over a fitted top and a pleated skirt"
+      },
+      {
+        "level": "包",
+        "name": "圆领袍",
+        "text": "a round-collar robe with a leather belt and riding boots"
+      },
+      {
+        "level": "露",
+        "name": "襦裙·变体",
+        "text": "a pale rose gauze ruqun with silver-edged ribbons"
+      }
+    ],
+    "ct-04": [
+      {
+        "level": "露",
+        "name": "短上衣",
+        "text": "a hanbok jeogori cropped high at the waist with a low chima, the ribbon bow straining"
+      },
+      {
+        "level": "半",
+        "name": "淡色韩服",
+        "text": "a soft pastel jeogori and a full chima with the hem at her ankles"
+      },
+      {
+        "level": "包",
+        "name": "礼服",
+        "text": "a formal ceremonial hanbok fully layered with an overcoat"
+      },
+      {
+        "level": "露",
+        "name": "单肩",
+        "text": "her jeogori eased off one shoulder, the chima tied high across her chest"
+      },
+      {
+        "level": "半",
+        "name": "短裙",
+        "text": "a short jeogori with a matching midi chima and a thin sash"
+      },
+      {
+        "level": "包",
+        "name": "长袍",
+        "text": "a long durumagi coat over a jeogori and chima"
+      },
+      {
+        "level": "露",
+        "name": "薄纱",
+        "text": "a sheer-sleeved jeogori over a chest band, the chima low on her hips"
+      },
+      {
+        "level": "半",
+        "name": "日常",
+        "text": "a cotton jeogori with a plain chima and cloth shoes"
+      },
+      {
+        "level": "包",
+        "name": "婚礼",
+        "text": "a green wedding jeogori with a red chima and a formal headpiece"
+      },
+      {
+        "level": "露",
+        "name": "韩服·变体",
+        "text": "a deep rose jeogori with a gold cord at the front"
+      }
+    ],
+    "ct-05": [
+      {
+        "level": "露",
+        "name": "开洞领",
+        "text": "a champagne-gold toast dress with a deep keyhole neckline and a thigh slit"
+      },
+      {
+        "level": "半",
+        "name": "一字肩",
+        "text": "a red toast dress with an off-shoulder neckline and a modest slit"
+      },
+      {
+        "level": "包",
+        "name": "满绣长袖",
+        "text": "a long-sleeve fully beaded toast dress, floor length"
+      },
+      {
+        "level": "露",
+        "name": "缎面",
+        "text": "a wine satin toast dress with a draped cowl neck and a slit at the knee"
+      },
+      {
+        "level": "半",
+        "name": "丝绒",
+        "text": "a deep-red velvet toast dress with a sweetheart neckline and cap sleeves"
+      },
+      {
+        "level": "包",
+        "name": "旗袍式",
+        "text": "a gold-embroidered qipao-style toast dress with a high collar, ankle length"
+      },
+      {
+        "level": "露",
+        "name": "吊带",
+        "text": "a rose-gold slip gown with a lace edge and a bare back"
+      },
+      {
+        "level": "半",
+        "name": "单肩",
+        "text": "a crimson one-shoulder gown with a gathered waist"
+      },
+      {
+        "level": "包",
+        "name": "长袖缎面",
+        "text": "a burgundy long-sleeve satin gown with a high neck"
+      },
+      {
+        "level": "露",
+        "name": "敬酒服·变体",
+        "text": "a pearl-white toast dress with crystals around its keyhole neckline"
+      }
+    ],
+    "ey-01": [
+      {
+        "level": "露",
+        "name": "低披",
+        "text": "a silk sari draped low off one shoulder over a cropped choli, midriff bare"
+      },
+      {
+        "level": "半",
+        "name": "常规披",
+        "text": "a soft sari with a modest choli and the drape pinned at her shoulder"
+      },
+      {
+        "level": "包",
+        "name": "庙宇",
+        "text": "a full traditional sari with a shawl wrap and long sleeves for the temple"
+      },
+      {
+        "level": "露",
+        "name": "薄纱",
+        "text": "a sheer chiffon sari in marigold with a halter choli"
+      },
+      {
+        "level": "半",
+        "name": "丝绸",
+        "text": "a magenta silk sari with a short-sleeve blouse and gold edging"
+      },
+      {
+        "level": "包",
+        "name": "棉纱丽",
+        "text": "a cotton sari in indigo with a full blouse and a pleated drape"
+      },
+      {
+        "level": "露",
+        "name": "露腰",
+        "text": "a bandhani sari tied below her navel with a high-cut choli"
+      },
+      {
+        "level": "半",
+        "name": "半披",
+        "text": "a green sari with its pallu over one shoulder and a fitted blouse"
+      },
+      {
+        "level": "包",
+        "name": "婚礼",
+        "text": "a red bridal sari with gold embroidery and a draped veil"
+      },
+      {
+        "level": "露",
+        "name": "纱丽·变体",
+        "text": "a deep teal silk sari with a worked silver border"
+      }
+    ],
+    "ey-02": [
+      {
+        "level": "露",
+        "name": "高开衩",
+        "text": "a fitted white aodai with side slits open to her waist over silk trousers"
+      },
+      {
+        "level": "半",
+        "name": "常规开衩",
+        "text": "a pastel aodai with moderate slits and flowing trousers"
+      },
+      {
+        "level": "包",
+        "name": "长衫",
+        "text": "a formal long aodai with a high collar and wide panels"
+      },
+      {
+        "level": "露",
+        "name": "薄纱",
+        "text": "a sheer black aodai over a camisole and silk trousers, slits at the waist"
+      },
+      {
+        "level": "半",
+        "name": "刺绣",
+        "text": "an ivory aodai with embroidered flowers and a knee-length slit"
+      },
+      {
+        "level": "包",
+        "name": "深蓝",
+        "text": "a deep-blue aodai buttoned to the collar with wide trousers"
+      },
+      {
+        "level": "露",
+        "name": "短上衣",
+        "text": "a cropped aodai top over low-slung silk trousers, slits at the ribs"
+      },
+      {
+        "level": "半",
+        "name": "丝绒",
+        "text": "a burgundy velvet aodai with a modest slit and a matching headpiece"
+      },
+      {
+        "level": "包",
+        "name": "礼服",
+        "text": "a gold-embroidered formal aodai with a long panel and plain trousers"
+      },
+      {
+        "level": "露",
+        "name": "奥黛·变体",
+        "text": "a pale jade aodai with fine piping along the side slits"
+      }
+    ],
+    "ey-03": [
+      {
+        "level": "露",
+        "name": "心形领",
+        "text": "a flamenco dress with a deep sweetheart neckline and a ruffled train in one fist"
+      },
+      {
+        "level": "半",
+        "name": "两件式",
+        "text": "a two-piece flamenco set with a fringed shawl and a mid-length skirt"
+      },
+      {
+        "level": "包",
+        "name": "长尾裙",
+        "text": "a full bata de cola with long sleeves and the train flowing behind her"
+      },
+      {
+        "level": "露",
+        "name": "荷叶边",
+        "text": "a red flamenco dress with a fitted bodice and ruffles at the hip"
+      },
+      {
+        "level": "半",
+        "name": "波点",
+        "text": "a black polka-dot flamenco dress with short sleeves and a tied waist"
+      },
+      {
+        "level": "包",
+        "name": "长袖",
+        "text": "a deep-green flamenco gown with long sleeves and a high neck"
+      },
+      {
+        "level": "露",
+        "name": "露背",
+        "text": "a black flamenco dress with a low back and a wide ruffled skirt"
+      },
+      {
+        "level": "半",
+        "name": "披肩",
+        "text": "a fringed shawl over a fitted top and a ruffled skirt"
+      },
+      {
+        "level": "包",
+        "name": "练习裙",
+        "text": "a plain practice skirt with a fitted top and her hair in a low bun"
+      },
+      {
+        "level": "露",
+        "name": "弗拉门戈·变体",
+        "text": "a deep wine dress with black lace around the ruffles"
+      }
+    ],
+    "ey-04": [
+      {
+        "level": "露",
+        "name": "贝德莱",
+        "text": "a bedlah with a fringed sequinned bra-top, a coin hip scarf and a sheer skirt"
+      },
+      {
+        "level": "半",
+        "name": "珠饰两件",
+        "text": "a beaded two-piece set with a full sheer overlay skirt"
+      },
+      {
+        "level": "包",
+        "name": "baladi 长袍",
+        "text": "a folkloric baladi dress with long sleeves, a hip scarf tied over it"
+      },
+      {
+        "level": "露",
+        "name": "单肩",
+        "text": "a one-shoulder sequin top with a low hip scarf and a slit skirt"
+      },
+      {
+        "level": "半",
+        "name": "长裙",
+        "text": "a fitted beaded top with a long flowing skirt and a fringed belt"
+      },
+      {
+        "level": "包",
+        "name": "galabeya",
+        "text": "a full-length galabeya with a beaded belt over it"
+      },
+      {
+        "level": "露",
+        "name": "流苏",
+        "text": "a fringed bra-top with a matching belt and a sheer panel skirt"
+      },
+      {
+        "level": "半",
+        "name": "纱裙",
+        "text": "a beaded top with a layered chiffon skirt and bare arms"
+      },
+      {
+        "level": "包",
+        "name": "练习装",
+        "text": "a fitted practice top with a long skirt and a coin belt"
+      },
+      {
+        "level": "露",
+        "name": "贝德莱·变体",
+        "text": "a deep emerald bedlah with gold bead fringe"
+      }
+    ],
+    "ey-05": [
+      {
+        "level": "露",
+        "name": "珠饰皮",
+        "text": "a tribal two-piece of beaded leather straps and a low cloth wrap, gold cuffs stacked"
+      },
+      {
+        "level": "半",
+        "name": "织纹",
+        "text": "a woven tribal top with beadwork and a full wrap skirt with slits"
+      },
+      {
+        "level": "包",
+        "name": "长袍",
+        "text": "a full draped desert robe with an embroidered belt and a headscarf"
+      },
+      {
+        "level": "露",
+        "name": "单肩",
+        "text": "a beaded one-shoulder top with a low wrap skirt and stacked bracelets"
+      },
+      {
+        "level": "半",
+        "name": "织纹马甲",
+        "text": "a woven vest over a plain top and a long wrap skirt"
+      },
+      {
+        "level": "包",
+        "name": "靛蓝长袍",
+        "text": "a long indigo robe with silver embroidery and a wide belt"
+      },
+      {
+        "level": "露",
+        "name": "露腰",
+        "text": "a beaded crop top with a hip wrap and coin fringe at her waist"
+      },
+      {
+        "level": "半",
+        "name": "披巾",
+        "text": "a fringed shawl over a fitted top and a layered skirt"
+      },
+      {
+        "level": "包",
+        "name": "头巾",
+        "text": "a full robe with a headscarf and a heavy silver necklace"
+      },
+      {
+        "level": "露",
+        "name": "部落·变体",
+        "text": "a bronze beaded top with braided cord straps"
+      }
+    ],
+    "ss-01": [
+      {
+        "level": "露",
+        "name": "白衬衫湿透",
+        "text": "a white button-down soaked translucent and plastered to her chest, sleeves clinging"
+      },
+      {
+        "level": "半",
+        "name": "衬衫半湿",
+        "text": "a grey shirt rain-darkened and clinging over a camisole beneath"
+      },
+      {
+        "level": "包",
+        "name": "雨衣",
+        "text": "a full raincoat buttoned over her dry clothes, hood up"
+      },
+      {
+        "level": "露",
+        "name": "白T",
+        "text": "a white tee soaked through and stuck to her over a thin bra"
+      },
+      {
+        "level": "半",
+        "name": "衬衫湿前襟",
+        "text": "a blue shirt wet at the front with its collar open"
+      },
+      {
+        "level": "包",
+        "name": "风衣",
+        "text": "a belted olive trench coat with its collar turned up and rain beading along the shoulders"
+      },
+      {
+        "level": "露",
+        "name": "薄衬衫",
+        "text": "a thin white shirt drenched and clinging to her waist"
+      },
+      {
+        "level": "半",
+        "name": "针织外搭",
+        "text": "a wet shirt under a knit cardigan, both darkened by rain"
+      },
+      {
+        "level": "包",
+        "name": "雨披",
+        "text": "a long rain poncho over her clothes, water beading on it"
+      },
+      {
+        "level": "露",
+        "name": "白衬衫·变体",
+        "text": "a soaked pale-blue shirt with water dripping from the cuffs"
+      }
+    ],
+    "ss-02": [
+      {
+        "level": "露",
+        "name": "针织湿透",
+        "text": "a knit sweater soaked heavy and clinging, water dripping from its ribbed hem"
+      },
+      {
+        "level": "半",
+        "name": "开衫",
+        "text": "a cardigan wet at the shoulders with the blouse beneath clinging"
+      },
+      {
+        "level": "包",
+        "name": "雨衣",
+        "text": "a proper rain poncho belted, mostly dry"
+      },
+      {
+        "level": "露",
+        "name": "薄针织",
+        "text": "a fine-knit top drenched and molded to her waist"
+      },
+      {
+        "level": "半",
+        "name": "开衫敞开",
+        "text": "a wet cardigan hanging open over a soaked camisole"
+      },
+      {
+        "level": "包",
+        "name": "防雨外套",
+        "text": "a hooded rain jacket zipped up, dry beneath"
+      },
+      {
+        "level": "露",
+        "name": "高领针织",
+        "text": "a soaked turtleneck clinging to her chest and ribs"
+      },
+      {
+        "level": "半",
+        "name": "毛衣+裙",
+        "text": "a wet sweater over a clinging skirt, both darkened"
+      },
+      {
+        "level": "包",
+        "name": "长外套",
+        "text": "a long waterproof coat with the hood up and dry shoulders"
+      },
+      {
+        "level": "露",
+        "name": "毛衣·变体",
+        "text": "an oatmeal knit top with a water-heavy hem"
+      }
+    ],
+    "ss-03": [
+      {
+        "level": "露",
+        "name": "吊带裙",
+        "text": "a sundress soaked and clinging to her silhouette, the skirt plastered to her thighs"
+      },
+      {
+        "level": "半",
+        "name": "喷雾",
+        "text": "a midi dress spotted with spray at the chest and shoulders, hem heavy"
+      },
+      {
+        "level": "包",
+        "name": "风衣",
+        "text": "a full trench coat held as a shield, the dress mostly dry beneath"
+      },
+      {
+        "level": "露",
+        "name": "薄纱裙",
+        "text": "a sheer summer dress drenched and transparent at the hem"
+      },
+      {
+        "level": "半",
+        "name": "棉裙",
+        "text": "a cotton dress wet at the front, its skirt weighted down"
+      },
+      {
+        "level": "包",
+        "name": "雨衣",
+        "text": "a long raincoat buttoned to the throat"
+      },
+      {
+        "level": "露",
+        "name": "针织裙",
+        "text": "a fine-knit dress soaked and molded to her hips"
+      },
+      {
+        "level": "半",
+        "name": "衬衫裙",
+        "text": "a wet shirt dress with its belt untied"
+      },
+      {
+        "level": "包",
+        "name": "披风",
+        "text": "a waterproof cape over the dress with the hood up"
+      },
+      {
+        "level": "露",
+        "name": "吊带裙·变体",
+        "text": "a pale mint sundress with straps darkened by water"
+      }
+    ],
+    "ss-04": [
+      {
+        "level": "露",
+        "name": "T恤湿透",
+        "text": "a cotton tee soaked translucent and clinging to her chest over shorts"
+      },
+      {
+        "level": "半",
+        "name": "背心",
+        "text": "a tank top rain-darkened over a sports bra, shorts dripping"
+      },
+      {
+        "level": "包",
+        "name": "雨装",
+        "text": "a full rain suit zipped to the chin, dry"
+      },
+      {
+        "level": "露",
+        "name": "白T",
+        "text": "a white tee drenched and stuck to her, water beading down"
+      },
+      {
+        "level": "半",
+        "name": "湿背心",
+        "text": "a wet tank over a thin bra with soaked shorts"
+      },
+      {
+        "level": "包",
+        "name": "雨衣",
+        "text": "a hooded rain jacket over dry clothes"
+      },
+      {
+        "level": "露",
+        "name": "薄T",
+        "text": "a thin tee soaked through at the chest and shoulders"
+      },
+      {
+        "level": "半",
+        "name": "T恤+牛仔",
+        "text": "a wet tee over clinging denim shorts"
+      },
+      {
+        "level": "包",
+        "name": "防风衣",
+        "text": "a zipped windbreaker with the hood up"
+      },
+      {
+        "level": "露",
+        "name": "T恤·变体",
+        "text": "a gray tee with a hem heavy with water"
+      }
+    ],
+    "ss-05": [
+      {
+        "level": "露",
+        "name": "衬衫+铅笔裙",
+        "text": "a blouse soaked translucent and plastered over her pencil skirt, a limp blazer in hand"
+      },
+      {
+        "level": "半",
+        "name": "衬衫+西装",
+        "text": "a blouse wet at the shoulders and back, the blazer still on and dark with rain"
+      },
+      {
+        "level": "包",
+        "name": "雨衣",
+        "text": "a long raincoat buttoned over her dry suit, umbrella folded dripping"
+      },
+      {
+        "level": "露",
+        "name": "白衬衫",
+        "text": "a white work shirt drenched and clinging, its collar open"
+      },
+      {
+        "level": "半",
+        "name": "西装外套",
+        "text": "a wet blazer over a damp blouse, sleeves pushed up"
+      },
+      {
+        "level": "包",
+        "name": "双排扣通勤风衣",
+        "text": "a belted charcoal double-breasted trench over her suit, collar up and rain beading on the shoulders"
+      },
+      {
+        "level": "露",
+        "name": "丝衬衫",
+        "text": "a silk blouse soaked and stuck to her waist"
+      },
+      {
+        "level": "半",
+        "name": "衬衫+裙",
+        "text": "a wet shirt tucked into a damp skirt, both darkened"
+      },
+      {
+        "level": "包",
+        "name": "雨衣+套装",
+        "text": "a rain jacket over a full suit, trousers dry"
+      },
+      {
+        "level": "露",
+        "name": "衬衫·变体",
+        "text": "a pale gray blouse with dripping cuffs"
+      }
+    ],
+    "fc-09": [
+      {
+        "level": "露",
+        "name": "细绳三角",
+        "text": "a black string micro-bikini, thin triangles straining, strings cutting into her hips"
+      },
+      {
+        "level": "露",
+        "name": "深U三角",
+        "text": "a watermelon-red micro-bikini with a plunging deep-U front and narrow cups"
+      },
+      {
+        "level": "露",
+        "name": "金环款",
+        "text": "a white micro-bikini joined by small gold rings and beaded strings"
+      },
+      {
+        "level": "半",
+        "name": "高叉连体",
+        "text": "a deep-teal high-cut one-piece scooped above her hip bones"
+      },
+      {
+        "level": "露",
+        "name": "挖腰连体",
+        "text": "a wine-red cutout one-piece with side cutouts baring her hips, crossed back straps"
+      },
+      {
+        "level": "露",
+        "name": "落日橙三角",
+        "text": "a burnt-orange triangle bikini, its thin cups clinging with seawater"
+      },
+      {
+        "level": "露",
+        "name": "热带三角",
+        "text": "a tropical-print triangle bikini with thin ties at her nape and hips"
+      },
+      {
+        "level": "半",
+        "name": "挂脖+纱笼",
+        "text": "a tied halter bikini top with a sheer sarong knotted low at one hip"
+      },
+      {
+        "level": "包",
+        "name": "钩针罩衫",
+        "text": "an open-front crocheted cover-up shirt over a simple swimsuit"
+      },
+      {
+        "level": "包",
+        "name": "连体+罩裙",
+        "text": "a navy one-piece under an airy knee-length beach wrap, sun hat and sandals"
+      }
+    ],
+    "fc-10": [
+      {
+        "level": "露",
+        "name": "白半透",
+        "text": "a sheer white micro-bikini soaked translucent, its strings pressing fine lines into her"
+      },
+      {
+        "level": "露",
+        "name": "松结",
+        "text": "a watermelon-red micro-bikini with the side knot loosened, one string at her hip"
+      },
+      {
+        "level": "露",
+        "name": "换装中",
+        "text": "a new navy micro-bikini with the old soaked white one dripping from her elbow"
+      },
+      {
+        "level": "露",
+        "name": "炭灰细绳",
+        "text": "a charcoal-grey string micro-bikini, its thin triangles darkened and clinging with rain"
+      },
+      {
+        "level": "半",
+        "name": "深U连体",
+        "text": "a deep-sapphire deep-U one-piece, the back scooped to her waist dimples"
+      },
+      {
+        "level": "露",
+        "name": "橄榄细绳",
+        "text": "an olive-green string micro-bikini with rain beading off every edge"
+      },
+      {
+        "level": "露",
+        "name": "柠檬黄三角",
+        "text": "a lemon-yellow triangle bikini, rain-flattened, its nape knot loosened and trailing"
+      },
+      {
+        "level": "露",
+        "name": "挖腰连体",
+        "text": "a rust-red cutout one-piece with its side cutouts beaded with rain"
+      },
+      {
+        "level": "半",
+        "name": "纱笼+比基尼",
+        "text": "a sheer sarong knotted low at one hip over a minimal bikini, plastered transparent"
+      },
+      {
+        "level": "半",
+        "name": "亚麻衬衫+连体",
+        "text": "a high-cut sapphire one-piece under an open linen shirt, both soaked"
+      }
+    ],
+    "fc-11": [
+      {
+        "level": "露",
+        "name": "亮面款",
+        "text": "a smoke-purple glossy micro-bikini, translucent at the edges where water soaked it"
+      },
+      {
+        "level": "露",
+        "name": "松结",
+        "text": "a wine-red micro-bikini with the top knot loosened, one string trailing in the water"
+      },
+      {
+        "level": "露",
+        "name": "黑细绳",
+        "text": "a black string micro-bikini, pool light rippling across the wet fabric"
+      },
+      {
+        "level": "露",
+        "name": "鸽灰三角",
+        "text": "a dove-grey triangle bikini with its nape ties undone, held by a towel at her back"
+      },
+      {
+        "level": "半",
+        "name": "罩衫+比基尼",
+        "text": "a sheer cover-up shirt open over a minimal bikini, both plastered wet"
+      },
+      {
+        "level": "半",
+        "name": "高叉连体",
+        "text": "a sapphire high-cut one-piece, water streaming off her on the top step"
+      },
+      {
+        "level": "露",
+        "name": "镜面",
+        "text": "a white micro-bikini seen in the glass door, a soaked back view and a mirror front"
+      },
+      {
+        "level": "露",
+        "name": "松边带",
+        "text": "a watermelon-red string bikini with the side ties loosened, strings floating at her hips"
+      },
+      {
+        "level": "半",
+        "name": "深U+衬衫",
+        "text": "a deep-U plunging one-piece under an open shirt, the pool glow tracing its V"
+      },
+      {
+        "level": "包",
+        "name": "连体+浴袍",
+        "text": "a charcoal one-piece under a belted robe the water dragged open to the waist knot"
+      }
+    ],
+    "fc-12": [
+      {
+        "level": "露",
+        "name": "薄荷绿",
+        "text": "a mint-green triangle micro-bikini, the spray plastering the fabric transparent"
+      },
+      {
+        "level": "半",
+        "name": "落肩连体",
+        "text": "a wine-red one-piece with its straps slipped down to her upper arms"
+      },
+      {
+        "level": "半",
+        "name": "比基尼+浴巾",
+        "text": "a sage-green micro-bikini under a soaked bath towel, its tuck loosened at one corner"
+      },
+      {
+        "level": "露",
+        "name": "黑挂脖三角",
+        "text": "a black halter triangle bikini, strings darkened and clinging from the mineral water"
+      },
+      {
+        "level": "半",
+        "name": "高叉连体",
+        "text": "a pearl-grey high-cut one-piece, spray misting rainbow light across the wet fabric"
+      },
+      {
+        "level": "露",
+        "name": "热带三角",
+        "text": "a tropical triangle bikini, both ties loosened by the falls and trailing"
+      },
+      {
+        "level": "半",
+        "name": "罩衫+比基尼",
+        "text": "a sheer cover-up alone over a minimal bikini, soaked and clinging"
+      },
+      {
+        "level": "露",
+        "name": "白细绳",
+        "text": "a white string micro-bikini pressed flat and translucent by the falls"
+      },
+      {
+        "level": "半",
+        "name": "深U连体",
+        "text": "a champagne deep-U one-piece stretched by the current, one strap fallen onto her upper arm"
+      },
+      {
+        "level": "包",
+        "name": "连体+浴衣",
+        "text": "a navy one-piece under a yukata soaked open below the belt, the sash still knotted"
+      }
+    ]
+  }
+}
