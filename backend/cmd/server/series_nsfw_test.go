@@ -165,6 +165,15 @@ func TestSeriesNSFWRecipeCoverage(t *testing.T) {
 						if !exposed {
 							t.Errorf("%s 池穿搭 %s 的 %s 档没写清露点: %q", mode, look.ID, tier, text)
 						}
+						// 形制/面料/剪裁是三个独立随机位，拼接后不许出现同词硬重复
+						// （"lace lace bra"）或材质撞车（"fishnet" 形制 + 渔网面料）。
+						body := strings.TrimSpace(strings.Split(text, ", paired with ")[0])
+						if word := seriesTestDupWord(body); word != "" {
+							t.Errorf("%s 池穿搭 %s 套装叠词 %q: %q", mode, look.ID, word, text)
+						}
+						if material := seriesTestMaterialDup(body); material != "" {
+							t.Errorf("%s 池穿搭 %s 套装材质重复 %q: %q", mode, look.ID, material, text)
+						}
 					}
 				}
 			}
@@ -238,6 +247,41 @@ func TestSeriesNSFWGenerate(t *testing.T) {
 			}
 		}
 	}
+}
+
+var seriesTestMaterials = []string{"lace", "mesh", "fishnet", "satin", "silk", "leather",
+	"vinyl", "cotton", "nylon", "chiffon", "jersey", "knit", "crepe", "velvet", "twill",
+	"linen", "microfiber", "lycra", "poplin", "patent", "denim", "wool"}
+
+// seriesTestDupWord 抓相邻重复词（"lace lace"、"her her"）。
+func seriesTestDupWord(text string) string {
+	fields := strings.Fields(strings.NewReplacer(",", " ", ".", " ").Replace(text))
+	for i := 1; i < len(fields); i++ {
+		if fields[i] == fields[i-1] {
+			return fields[i] + " " + fields[i]
+		}
+	}
+	return ""
+}
+
+// seriesTestMaterialDup 抓中间隔了别的词、但同一材质说了两遍的情况。
+func seriesTestMaterialDup(text string) string {
+	seen := map[string]bool{}
+	fields := strings.FieldsFunc(strings.ToLower(text), func(r rune) bool {
+		return r == ' ' || r == ',' || r == '.' || r == '-'
+	})
+	for _, field := range fields {
+		for _, material := range seriesTestMaterials {
+			if field != material {
+				continue
+			}
+			if seen[material] {
+				return material
+			}
+			seen[material] = true
+		}
+	}
+	return ""
 }
 
 func seriesTestAnyContains(text string, items []string) bool {
