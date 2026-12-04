@@ -36,6 +36,13 @@ const (
 	seriesPresetTriggerID = -1
 )
 
+// 档位是 PG 与 NSFW 共用的一组键名，但 NSFW 只有「露」「半」两档：
+// 露点要求下不存在包裹档，前端 Open 的 NSFW 档位集合也据此生成。
+var (
+	seriesLevels = []string{"露", "半", "包"}
+	nsfwLevels   = []string{"露", "半"}
+)
+
 type seriesOption struct {
 	ID    string `json:"id"`
 	Label string `json:"label"`
@@ -111,11 +118,9 @@ func (wardrobe seriesWardrobe) nsfwRecipe(recipeID string) (seriesWardrobeRecipe
 	if len(recipe.Shapes) == 0 || len(recipe.Colors) == 0 || len(recipe.Fabrics) == 0 {
 		return seriesWardrobeRecipe{}, nil
 	}
-	cuts := wardrobe.NSFW.Families[recipe.Family]
-	if len(cuts) == 0 {
-		cuts = wardrobe.Families[recipe.Family]
-	}
-	return recipe, cuts
+	// 不再回落到 PG 的 cut：NSFW 套装必须由 NSFW 池自己说清露在哪里，
+	// 缺数据就显式失败，免得「选了 NSFW 却出 PG 装扮」。
+	return recipe, wardrobe.NSFW.Families[recipe.Family]
 }
 
 func (wardrobe seriesWardrobe) outfits(recipeID, level string, nsfw bool) []seriesOutfit {
@@ -123,12 +128,13 @@ func (wardrobe seriesWardrobe) outfits(recipeID, level string, nsfw bool) []seri
 	cutsByLevel := wardrobe.Families[recipe.Family]
 	if nsfw {
 		nsfwRecipe, nsfwCuts := wardrobe.nsfwRecipe(recipeID)
-		if len(nsfwCuts[level]) > 0 || ((level == "" || level == "random") && len(nsfwCuts) > 0) {
+		if len(nsfwRecipe.Shapes) > 0 {
+			// 整套切到 NSFW 池，不做逐档回落：指定档位没有数据就该报缺套装。
 			recipe, cutsByLevel = nsfwRecipe, nsfwCuts
 		}
 	}
 	var outfits []seriesOutfit
-	for _, tier := range []string{"露", "半", "包"} {
+	for _, tier := range seriesLevels {
 		if level != "" && level != "random" && level != tier {
 			continue
 		}
@@ -196,18 +202,22 @@ type seriesPool struct {
 	Negative      string              `json:"negative"`
 	NSFWNegative  string              `json:"nsfwNegative"`
 	NSFWPoses     map[string][]string `json:"nsfwPoses"`
-	Faces         []seriesFace        `json:"faces"`
-	Hair          []string            `json:"hair"`
-	Eyes          []string            `json:"eyes"`
-	Skin          []string            `json:"skin"`
-	Bodies        []seriesBody        `json:"bodies"`
-	TierLabels    map[string]string   `json:"tierLabels"`
-	Accessories   []string            `json:"accessories"`
-	Looks         []seriesLook        `json:"looks"`
-	Scenes        []seriesScene       `json:"scenes"`
-	Lighting      map[string][]string `json:"lighting"`
-	Framings      []seriesFraming     `json:"framings"`
-	Closers       []string            `json:"closers"`
+	// NSFWExpressions 与 NSFWPropLines 是 NSFW 专用的整体替换池：表情不跟场景走
+	// （场景只是背景板），道具句自带完整语法，避免与套装句拼接出错。
+	NSFWExpressions []string            `json:"nsfwExpressions"`
+	NSFWPropLines   []string            `json:"nsfwPropLines"`
+	Faces           []seriesFace        `json:"faces"`
+	Hair            []string            `json:"hair"`
+	Eyes            []string            `json:"eyes"`
+	Skin            []string            `json:"skin"`
+	Bodies          []seriesBody        `json:"bodies"`
+	TierLabels      map[string]string   `json:"tierLabels"`
+	Accessories     []string            `json:"accessories"`
+	Looks           []seriesLook        `json:"looks"`
+	Scenes          []seriesScene       `json:"scenes"`
+	Lighting        map[string][]string `json:"lighting"`
+	Framings        []seriesFraming     `json:"framings"`
+	Closers         []string            `json:"closers"`
 }
 
 var loadSeriesPool = sync.OnceValues(func() (seriesPool, error) {
@@ -272,9 +282,12 @@ type seriesRequest struct {
 	LookID        string     `json:"lookId"`
 	ClothingLevel string     `json:"clothingLevel"`
 	NSFW          bool       `json:"nsfw"`
-	SceneID       string     `json:"sceneId"`
-	Count         int        `json:"count"`
-	TriggerIDs    []int64    `json:"triggerIds"`
+	// PoseSource 决定 NSFW 打开时取哪套姿势：空或 "nsfw" 用专用池，
+	// "normal" 退回场景自带姿势池。
+	PoseSource string  `json:"poseSource"`
+	SceneID    string  `json:"sceneId"`
+	Count      int     `json:"count"`
+	TriggerIDs []int64 `json:"triggerIds"`
 }
 
 // seriesResult 携带「为什么没凑够」的现场数据：前端据此说明瓶颈在组合空间
@@ -384,7 +397,7 @@ func (pool seriesPool) lookOptions(wardrobe seriesWardrobe, scope seriesMode) ([
 		}
 		recipe := wardrobe.Recipes[look.Wardrobe]
 		_, nsfwCuts := wardrobe.nsfwRecipe(look.Wardrobe)
-		for _, level := range []string{"露", "半", "包"} {
+		for _, level := range seriesLevels {
 			if len(wardrobe.Families[recipe.Family][level]) > 0 {
 				option.ClothingLevels = append(option.ClothingLevels, level)
 			}
@@ -638,6 +651,13 @@ func (pool seriesPool) generate(input seriesRequest, triggers string) (seriesRes
 	if level != "" && level != "random" && pool.TierLabels[level] == "" {
 		return seriesResult{}, errors.New("请选择有效的衣服程度")
 	}
+	// NSFW 只有露、半两档：包裹档在 NSFW 语境下不存在，显式拒绝而不是静默降级。
+	if input.NSFW && level != "" && level != "random" && !slices.Contains(nsfwLevels, level) {
+		return seriesResult{}, errors.New("NSFW 只支持露与半两档")
+	}
+	if !input.NSFW && input.PoseSource == "nsfw" {
+		return seriesResult{}, errors.New("NSFW 姿势需要先打开 NSFW")
+	}
 	wardrobe, err := loadSeriesWardrobe()
 	if err != nil {
 		return seriesResult{}, errors.New("无法读取穿搭规则")
@@ -685,8 +705,16 @@ func (pool seriesPool) generate(input seriesRequest, triggers string) (seriesRes
 	lights := pool.Lighting[scene.Lighting]
 	negative := pool.Negative
 	poses := scene.Poses
-	if input.NSFW && len(pool.NSFWPoses[scene.ID]) > 0 {
+	if input.NSFW && input.PoseSource != "normal" && len(pool.NSFWPoses[scene.ID]) > 0 {
 		poses = pool.NSFWPoses[scene.ID]
+	}
+	expressions := scene.Expressions
+	if input.NSFW && len(pool.NSFWExpressions) > 0 {
+		expressions = pool.NSFWExpressions
+	}
+	propLines := []string(nil)
+	if input.NSFW {
+		propLines = pool.NSFWPropLines
 	}
 	if input.NSFW && pool.NSFWNegative != "" {
 		negative = pool.NSFWNegative
@@ -697,9 +725,11 @@ func (pool seriesPool) generate(input seriesRequest, triggers string) (seriesRes
 		negative = strings.Join(tags, ", ")
 	}
 	poseCount, lightCount := len(poses), len(lights)
-	frameCount, expressionCount := len(pool.Framings), len(scene.Expressions)
+	frameCount, expressionCount := len(pool.Framings), len(expressions)
+	propCount := len(propLines)
+	propFactor := max(propCount, 1)
 	closerCount := len(pool.Closers)
-	rounds := poseCount * lightCount * frameCount * expressionCount * closerCount
+	rounds := poseCount * lightCount * frameCount * expressionCount * closerCount * propFactor
 	shots := mathrand.Perm(rounds)
 	result := seriesResult{Rounds: rounds, Outfits: len(outfits), Entries: make([]jsonEntry, 0, input.Count)}
 	seen := make(map[string]bool)
@@ -711,7 +741,8 @@ func (pool seriesPool) generate(input seriesRequest, triggers string) (seriesRes
 			light := (shot/poseCount + pose) % lightCount
 			frame := (shot/(poseCount*lightCount) + pose + light) % frameCount
 			expression := (shot/(poseCount*lightCount*frameCount) + pose) % expressionCount
-			closer := (shot/(poseCount*lightCount*frameCount*expressionCount) + frame) % closerCount
+			prop := (shot/(poseCount*lightCount*frameCount*expressionCount) + expression) % propFactor
+			closer := (shot/(poseCount*lightCount*frameCount*expressionCount*propFactor) + frame) % closerCount
 			shotFraming := pool.Framings[frame]
 			bodyForShot := bodyText
 			outfitForShot := outfit.Text
@@ -726,8 +757,11 @@ func (pool seriesPool) generate(input seriesRequest, triggers string) (seriesRes
 				style = scene.Style
 			}
 			parts := []string{style, shotFraming.Text, lights[light], subject, bodyForShot,
-				"She wears " + outfitForShot + ".", poses[pose], scene.Expressions[expression],
+				"She wears " + outfitForShot + ".", poses[pose], expressions[expression],
 				"Set in " + scene.Setting + "."}
+			if propCount > 0 {
+				parts = append(parts, propLines[prop])
+			}
 			closing := pool.Closers[closer]
 			if triggers != "" {
 				closing += " " + triggers

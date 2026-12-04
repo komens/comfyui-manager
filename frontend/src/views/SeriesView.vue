@@ -15,6 +15,11 @@ const clothingLevels = [
   { value: 'random', label: '随机' },
 ] as const
 type ClothingLevel = typeof clothingLevels[number]['value']
+const poseSources = [
+  { value: '', label: '跟随 NSFW' },
+  { value: 'normal', label: '普通姿势' },
+  { value: 'nsfw', label: 'NSFW 姿势' },
+] as const
 type Look = Option & {
   kind: LookKind
   defaultScene: string
@@ -62,6 +67,7 @@ const lookId = ref('random')
 const sceneId = ref('random')
 const clothingLevel = ref<ClothingLevel>('random')
 const nsfw = ref(false)
+const poseSource = ref<'' | 'normal' | 'nsfw'>('')
 const count = ref<number | undefined>(10)
 const triggerIds = ref<number[]>([])
 
@@ -74,10 +80,12 @@ const scenes = computed(() => {
 const sceneLooks = computed(() =>
   matchingLooks.value.filter(look => sceneId.value === 'random' || look.scenes.includes(sceneId.value)))
 const nsfwClothingLevels = computed(() => sceneLooks.value.flatMap(look => look.nsfwClothingLevels ?? []))
-const availableClothingLevels = computed(() => [
-  ...sceneLooks.value.flatMap(look => look.clothingLevels),
-  ...(nsfw.value ? nsfwClothingLevels.value : []),
-])
+// NSFW 打开时档位只认 NSFW 池自己声明的那些：常规档位（尤其「包」）在露点语境下
+// 不存在，混进来会让后端静默回落到常规套装。
+const availableClothingLevels = computed(() =>
+  nsfw.value
+    ? nsfwClothingLevels.value
+    : sceneLooks.value.flatMap(look => look.clothingLevels))
 const clothingLevelAvailable = computed(() =>
   clothingLevel.value === 'random' || availableClothingLevels.value.includes(clothingLevel.value))
 const hasNSFWContent = computed(() =>
@@ -129,7 +137,14 @@ watch(scenes, available => {
   if (reconciling) return
   if (sceneId.value !== 'random' && !available.some(scene => scene.id === sceneId.value)) sceneId.value = 'random'
 }, { flush: 'sync' })
-watch([mode, personId, faceId, bodyId, kind, lookId, sceneId, clothingLevel, nsfw, count, triggerIds], () => {
+// 切到 NSFW 后「包」这类常规档位会失效，残留的旧选择要退回随机，免得看着可选却生成失败。
+watch([availableClothingLevels, nsfw], () => {
+  if (clothingLevel.value !== 'random' && !availableClothingLevels.value.includes(clothingLevel.value)) {
+    clothingLevel.value = 'random'
+  }
+  if (!nsfw.value && poseSource.value === 'nsfw') poseSource.value = ''
+})
+watch([mode, personId, faceId, bodyId, kind, lookId, sceneId, clothingLevel, nsfw, poseSource, count, triggerIds], () => {
   preview.value = undefined
   imported.value = undefined
   error.value = ''
@@ -205,6 +220,7 @@ async function generate() {
         personId: personId.value,
         faceId: faceId.value, bodyId: bodyId.value, lookId: lookId.value,
         sceneId: sceneId.value, clothingLevel: clothingLevel.value, nsfw: nsfw.value,
+        poseSource: poseSource.value,
         count: count.value, triggerIds: triggerIds.value,
       }),
     })
@@ -350,7 +366,12 @@ async function importPreview() {
                 <el-option :value="false" label="常规" />
                 <el-option :value="true" label="NSFW" />
               </el-select>
-              <small v-if="nsfw && !hasNSFWContent" class="muted nsfw-help">当前组合使用通用穿搭和姿势</small>
+              <small v-if="nsfw && !hasNSFWContent" class="muted nsfw-help">当前组合没有 NSFW 套装或专用姿势</small>
+            </el-form-item>
+            <el-form-item v-if="nsfw" label="姿势来源">
+              <el-select v-model="poseSource" aria-label="姿势来源">
+                <el-option v-for="item in poseSources" :key="item.value" :value="item.value" :label="item.label" />
+              </el-select>
             </el-form-item>
             <el-form-item label="LoRA 触发词" class="wide-field">
               <div class="trigger-selection">
